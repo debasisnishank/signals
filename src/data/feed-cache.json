@@ -1,12 +1,12 @@
 {
   "tech": {
-    "fetchedAt": "2026-11-29T06:39:21.236Z",
+    "fetchedAt": "2026-11-29T15:25:14.660Z",
     "repos": [
       {
         "name": "Marvisak/VIctory",
         "description": "An attempt at running GTA VI on PC",
         "language": "Rust",
-        "stars": 14212,
+        "stars": 14301,
         "url": "https://github.com/Marvisak/VIctory",
         "created": "2026-11-23T21:47:25Z",
         "topics": []
@@ -15,7 +15,7 @@
         "name": "erkamyaman/rust-anything",
         "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
         "language": "Rust",
-        "stars": 11228,
+        "stars": 11419,
         "url": "https://github.com/erkamyaman/rust-anything",
         "created": "2026-11-16T12:10:36Z",
         "topics": [
@@ -29,7 +29,7 @@
         "name": "huami1314/GestaltX",
         "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
         "language": "Swift",
-        "stars": 9107,
+        "stars": 9127,
         "url": "https://github.com/huami1314/GestaltX",
         "created": "2026-11-09T05:15:48Z",
         "topics": []
@@ -38,7 +38,7 @@
         "name": "xcl-dev/xcl",
         "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
         "language": "Rust",
-        "stars": 8816,
+        "stars": 8844,
         "url": "https://github.com/xcl-dev/xcl",
         "created": "2026-11-20T20:03:21Z",
         "topics": [
@@ -52,7 +52,7 @@
         "name": "trustno1-coder/VIctory-NVIDIA",
         "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
         "language": "Rust",
-        "stars": 7436,
+        "stars": 8416,
         "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
         "created": "2026-11-25T23:35:29Z",
         "topics": [
@@ -66,7 +66,7 @@
         "name": "4lwayz/portwatch-vi",
         "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
         "language": "JavaScript",
-        "stars": 7381,
+        "stars": 7511,
         "url": "https://github.com/4lwayz/portwatch-vi",
         "created": "2026-11-21T23:16:41Z",
         "topics": []
@@ -75,7 +75,7 @@
         "name": "XinaTian/MROffice",
         "description": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
         "language": "TypeScript",
-        "stars": 5612,
+        "stars": 5769,
         "url": "https://github.com/XinaTian/MROffice",
         "created": "2026-11-10T17:54:07Z",
         "topics": [
@@ -89,7 +89,7 @@
         "name": "deepseek-ai/chat-demo",
         "description": "Chat Demo",
         "language": "TypeScript",
-        "stars": 5550,
+        "stars": 5555,
         "url": "https://github.com/deepseek-ai/chat-demo",
         "created": "2026-11-12T08:08:19Z",
         "topics": []
@@ -112,7 +112,7 @@
         "name": "quartzdev666/windows-pdf-editor",
         "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
         "language": "Python",
-        "stars": 1772,
+        "stars": 1773,
         "url": "https://github.com/quartzdev666/windows-pdf-editor",
         "created": "2026-11-27T15:09:07Z",
         "topics": [
@@ -126,7 +126,7 @@
         "name": "Codelab781/windows-clipboard-sync-manager",
         "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
         "language": "C#",
-        "stars": 1725,
+        "stars": 1727,
         "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
         "created": "2026-11-27T15:29:52Z",
         "topics": [
@@ -196,7 +196,7 @@
         "name": "flint63-code/gitdesk-windows",
         "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
         "language": "C#",
-        "stars": 1425,
+        "stars": 1428,
         "url": "https://github.com/flint63-code/gitdesk-windows",
         "created": "2026-11-27T15:14:35Z",
         "topics": [
@@ -238,10 +238,19 @@
     "posts": [
       {
         "source": "showhn",
+        "title": "RK3588 QEMU emulator running unmodified Armbian images",
+        "url": "https://github.com/petabyt/clanker-rkqemu",
+        "points": 49,
+        "comments": 18,
+        "discussion": "https://news.ycombinator.com/item?id=50685105",
+        "created": "2026-11-29T04:52:21.000Z"
+      },
+      {
+        "source": "showhn",
         "title": "Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
         "url": "https://github.com/Zabaca/peat",
-        "points": 66,
-        "comments": 12,
+        "points": 85,
+        "comments": 14,
         "discussion": "https://news.ycombinator.com/item?id=50682897",
         "created": "2026-11-28T22:39:20.000Z"
       },
@@ -249,8 +258,8 @@
         "source": "showhn",
         "title": "Venndetta, daily Venn diagram puzzles about real-world data",
         "url": "https://trost.co/venndetta/",
-        "points": 47,
-        "comments": 20,
+        "points": 57,
+        "comments": 21,
         "discussion": "https://news.ycombinator.com/item?id=50682432",
         "created": "2026-11-28T21:47:13.000Z"
       },
@@ -258,8 +267,8 @@
         "source": "showhn",
         "title": "Archive95, an independent archive of the early web",
         "url": "https://archive95.net/",
-        "points": 94,
-        "comments": 13,
+        "points": 131,
+        "comments": 17,
         "discussion": "https://news.ycombinator.com/item?id=50682132",
         "created": "2026-11-28T21:17:51.000Z"
       },
@@ -267,28 +276,19 @@
         "source": "showhn",
         "title": "I made a tiny live replica of SFO",
         "url": "https://tinysfo.com/",
-        "points": 412,
-        "comments": 121,
+        "points": 514,
+        "comments": 156,
         "discussion": "https://news.ycombinator.com/item?id=50681616",
         "created": "2026-11-28T20:19:37.000Z"
       },
       {
         "source": "showhn",
-        "title": "Pippin – Message your agents from any device",
-        "url": "https://pippin.chat",
-        "points": 39,
-        "comments": 23,
-        "discussion": "https://news.ycombinator.com/item?id=50680411",
-        "created": "2026-11-28T18:17:58.000Z"
-      },
-      {
-        "source": "showhn",
-        "title": "Luciole Mono – terminal font designed for legibility",
-        "url": "https://scriptor-pro.github.io/luciole-mono/",
-        "points": 167,
-        "comments": 66,
-        "discussion": "https://news.ycombinator.com/item?id=50677091",
-        "created": "2026-11-28T12:50:15.000Z"
+        "title": "I spent $715 on Fable 5.2 tokens to make this painting from code",
+        "url": "https://elliotbonneville.com/a-715-painting/",
+        "points": 31,
+        "comments": 30,
+        "discussion": "https://news.ycombinator.com/item?id=50681407",
+        "created": "2026-11-28T19:55:00.000Z"
       },
       {
         "source": "launchhn",
@@ -328,27 +328,45 @@
       },
       {
         "source": "hn",
-        "title": "Farewell",
-        "url": "https://github.com/p-e-w/heretic/issues/601",
-        "points": 1101,
-        "comments": 425,
-        "discussion": "https://news.ycombinator.com/item?id=50676672",
-        "created": "2026-11-28T11:42:26.000Z"
+        "title": "PocketBase has moved off GitHub",
+        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+        "points": 370,
+        "comments": 184,
+        "discussion": "https://news.ycombinator.com/item?id=50682659",
+        "created": "2026-11-28T22:12:15.000Z"
       },
       {
         "source": "hn",
-        "title": "PocketBase has moved off GitHub",
-        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-        "points": 280,
-        "comments": 120,
-        "discussion": "https://news.ycombinator.com/item?id=50682659",
-        "created": "2026-11-28T22:12:15.000Z"
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "points": 310,
+        "comments": 142,
+        "discussion": "https://news.ycombinator.com/item?id=50686688",
+        "created": "2026-11-29T10:46:31.000Z"
+      },
+      {
+        "source": "hn",
+        "title": "Hacker Laws",
+        "url": "https://github.com/dwmkerr/hacker-laws",
+        "points": 91,
+        "comments": 14,
+        "discussion": "https://news.ycombinator.com/item?id=50684792",
+        "created": "2026-11-29T03:42:13.000Z"
+      },
+      {
+        "source": "hn",
+        "title": "Borland's DOS compilers, rebuilt from their own binaries",
+        "url": "https://github.com/abedegno/borland-reborn",
+        "points": 62,
+        "comments": 14,
+        "discussion": "https://news.ycombinator.com/item?id=50687448",
+        "created": "2026-11-29T12:51:39.000Z"
       },
       {
         "source": "lobsters",
         "title": "How WinHelp files work",
         "url": "https://quin.fyi/posts/how-winhelp-files-work.html",
-        "points": 23,
+        "points": 24,
         "comments": 8,
         "discussion": "https://lobste.rs/s/w4kxiz/how_winhelp_files_work",
         "created": "2026-11-26T06:39:00.543Z"
@@ -6830,7 +6848,7 @@
         "name": "erkamyaman/rust-anything",
         "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
         "language": "Rust",
-        "stars": 11228,
+        "stars": 11419,
         "url": "https://github.com/erkamyaman/rust-anything",
         "created": "2026-11-16T12:10:36Z",
         "topics": [
@@ -6939,7 +6957,7 @@
         "name": "huami1314/GestaltX",
         "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
         "language": "Swift",
-        "stars": 9107,
+        "stars": 9127,
         "url": "https://github.com/huami1314/GestaltX",
         "created": "2026-11-09T05:15:48Z",
         "topics": [],
@@ -7246,7 +7264,7 @@
         "name": "deepseek-ai/chat-demo",
         "description": "Chat Demo",
         "language": "TypeScript",
-        "stars": 5550,
+        "stars": 5555,
         "url": "https://github.com/deepseek-ai/chat-demo",
         "created": "2026-11-12T08:08:19Z",
         "topics": [],
@@ -7736,7 +7754,7 @@
         "name": "Marvisak/VIctory",
         "description": "An attempt at running GTA VI on PC",
         "language": "Rust",
-        "stars": 14212,
+        "stars": 14301,
         "url": "https://github.com/Marvisak/VIctory",
         "created": "2026-11-23T21:47:25Z",
         "topics": [],
@@ -7874,7 +7892,7 @@
         "name": "xcl-dev/xcl",
         "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
         "language": "Rust",
-        "stars": 8816,
+        "stars": 8844,
         "url": "https://github.com/xcl-dev/xcl",
         "created": "2026-11-20T20:03:21Z",
         "topics": [
@@ -7920,7 +7938,7 @@
         "name": "XinaTian/MROffice",
         "description": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
         "language": "TypeScript",
-        "stars": 5612,
+        "stars": 5769,
         "url": "https://github.com/XinaTian/MROffice",
         "created": "2026-11-10T17:54:07Z",
         "topics": [
@@ -8216,7 +8234,7 @@
         "name": "4lwayz/portwatch-vi",
         "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
         "language": "JavaScript",
-        "stars": 7381,
+        "stars": 7511,
         "url": "https://github.com/4lwayz/portwatch-vi",
         "created": "2026-11-21T23:16:41Z",
         "topics": [],
@@ -8320,7 +8338,7 @@
         "name": "trustno1-coder/VIctory-NVIDIA",
         "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
         "language": "Rust",
-        "stars": 7436,
+        "stars": 8416,
         "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
         "created": "2026-11-25T23:35:29Z",
         "topics": [
@@ -8371,7 +8389,7 @@
         "name": "flint63-code/gitdesk-windows",
         "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
         "language": "C#",
-        "stars": 1425,
+        "stars": 1428,
         "url": "https://github.com/flint63-code/gitdesk-windows",
         "created": "2026-11-27T15:14:35Z",
         "topics": [
@@ -8473,7 +8491,7 @@
         "name": "quartzdev666/windows-pdf-editor",
         "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
         "language": "Python",
-        "stars": 1772,
+        "stars": 1773,
         "url": "https://github.com/quartzdev666/windows-pdf-editor",
         "created": "2026-11-27T15:09:07Z",
         "topics": [
@@ -8507,7 +8525,7 @@
         "name": "Codelab781/windows-clipboard-sync-manager",
         "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
         "language": "C#",
-        "stars": 1725,
+        "stars": 1727,
         "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
         "created": "2026-11-27T15:29:52Z",
         "topics": [
@@ -13075,7 +13093,7 @@
         "source": "lobsters",
         "title": "How WinHelp files work",
         "url": "https://quin.fyi/posts/how-winhelp-files-work.html",
-        "points": 23,
+        "points": 24,
         "comments": 8,
         "discussion": "https://lobste.rs/s/w4kxiz/how_winhelp_files_work",
         "created": "2026-11-26T06:39:00.543Z",
@@ -13262,8 +13280,8 @@
         "source": "showhn",
         "title": "Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
         "url": "https://github.com/Zabaca/peat",
-        "points": 66,
-        "comments": 12,
+        "points": 85,
+        "comments": 14,
         "discussion": "https://news.ycombinator.com/item?id=50682897",
         "created": "2026-11-28T22:39:20.000Z",
         "firstSeen": "2026-11-29",
@@ -13273,8 +13291,8 @@
         "source": "showhn",
         "title": "Venndetta, daily Venn diagram puzzles about real-world data",
         "url": "https://trost.co/venndetta/",
-        "points": 47,
-        "comments": 20,
+        "points": 57,
+        "comments": 21,
         "discussion": "https://news.ycombinator.com/item?id=50682432",
         "created": "2026-11-28T21:47:13.000Z",
         "firstSeen": "2026-11-29",
@@ -13284,8 +13302,8 @@
         "source": "showhn",
         "title": "Archive95, an independent archive of the early web",
         "url": "https://archive95.net/",
-        "points": 94,
-        "comments": 13,
+        "points": 131,
+        "comments": 17,
         "discussion": "https://news.ycombinator.com/item?id=50682132",
         "created": "2026-11-28T21:17:51.000Z",
         "firstSeen": "2026-11-29",
@@ -13295,8 +13313,8 @@
         "source": "showhn",
         "title": "I made a tiny live replica of SFO",
         "url": "https://tinysfo.com/",
-        "points": 412,
-        "comments": 121,
+        "points": 514,
+        "comments": 156,
         "discussion": "https://news.ycombinator.com/item?id=50681616",
         "created": "2026-11-28T20:19:37.000Z",
         "firstSeen": "2026-11-29",
@@ -13317,95 +13335,150 @@
         "source": "hn",
         "title": "PocketBase has moved off GitHub",
         "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-        "points": 280,
-        "comments": 120,
+        "points": 370,
+        "comments": 184,
         "discussion": "https://news.ycombinator.com/item?id=50682659",
         "created": "2026-11-28T22:12:15.000Z",
+        "firstSeen": "2026-11-29",
+        "lastSeen": "2026-11-29"
+      },
+      "https://news.ycombinator.com/item?id=50685105": {
+        "source": "showhn",
+        "title": "RK3588 QEMU emulator running unmodified Armbian images",
+        "url": "https://github.com/petabyt/clanker-rkqemu",
+        "points": 49,
+        "comments": 18,
+        "discussion": "https://news.ycombinator.com/item?id=50685105",
+        "created": "2026-11-29T04:52:21.000Z",
+        "firstSeen": "2026-11-29",
+        "lastSeen": "2026-11-29"
+      },
+      "https://news.ycombinator.com/item?id=50681407": {
+        "source": "showhn",
+        "title": "I spent $715 on Fable 5.2 tokens to make this painting from code",
+        "url": "https://elliotbonneville.com/a-715-painting/",
+        "points": 31,
+        "comments": 30,
+        "discussion": "https://news.ycombinator.com/item?id=50681407",
+        "created": "2026-11-28T19:55:00.000Z",
+        "firstSeen": "2026-11-29",
+        "lastSeen": "2026-11-29"
+      },
+      "https://news.ycombinator.com/item?id=50686688": {
+        "source": "hn",
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "points": 310,
+        "comments": 142,
+        "discussion": "https://news.ycombinator.com/item?id=50686688",
+        "created": "2026-11-29T10:46:31.000Z",
+        "firstSeen": "2026-11-29",
+        "lastSeen": "2026-11-29"
+      },
+      "https://news.ycombinator.com/item?id=50684792": {
+        "source": "hn",
+        "title": "Hacker Laws",
+        "url": "https://github.com/dwmkerr/hacker-laws",
+        "points": 91,
+        "comments": 14,
+        "discussion": "https://news.ycombinator.com/item?id=50684792",
+        "created": "2026-11-29T03:42:13.000Z",
+        "firstSeen": "2026-11-29",
+        "lastSeen": "2026-11-29"
+      },
+      "https://news.ycombinator.com/item?id=50687448": {
+        "source": "hn",
+        "title": "Borland's DOS compilers, rebuilt from their own binaries",
+        "url": "https://github.com/abedegno/borland-reborn",
+        "points": 62,
+        "comments": 14,
+        "discussion": "https://news.ycombinator.com/item?id=50687448",
+        "created": "2026-11-29T12:51:39.000Z",
         "firstSeen": "2026-11-29",
         "lastSeen": "2026-11-29"
       }
     }
   },
   "reading": {
-    "fetchedAt": "2026-11-29T06:39:21.236Z",
+    "fetchedAt": "2026-11-29T15:25:14.660Z",
     "hn": [
       {
         "title": "Audible removes download option for purchased audiobooks",
         "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-        "points": 1271,
-        "comments": 476,
+        "points": 1410,
+        "comments": 526,
         "discussion": "https://news.ycombinator.com/item?id=50676723"
-      },
-      {
-        "title": "Farewell",
-        "url": "https://github.com/p-e-w/heretic/issues/601",
-        "points": 1101,
-        "comments": 425,
-        "discussion": "https://news.ycombinator.com/item?id=50676672"
-      },
-      {
-        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "points": 956,
-        "comments": 374,
-        "discussion": "https://news.ycombinator.com/item?id=50676390"
       },
       {
         "title": "Silently degrading the model's capabilities is sabotage",
         "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-        "points": 771,
-        "comments": 314,
+        "points": 944,
+        "comments": 368,
         "discussion": "https://news.ycombinator.com/item?id=50678901"
-      },
-      {
-        "title": "Show HN: I made a tiny live replica of SFO",
-        "url": "https://tinysfo.com/",
-        "points": 412,
-        "comments": 121,
-        "discussion": "https://news.ycombinator.com/item?id=50681616"
       },
       {
         "title": "Gmail \"Send as\" ends January 2027",
         "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-        "points": 372,
-        "comments": 213,
+        "points": 514,
+        "comments": 276,
         "discussion": "https://news.ycombinator.com/item?id=50681509"
       },
       {
-        "title": "The importance of understanding what the fuck is going on",
-        "url": "https://blog.jsbarretto.com/post/understanding",
-        "points": 281,
-        "comments": 171,
-        "discussion": "https://news.ycombinator.com/item?id=50682381"
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "url": "https://tinysfo.com/",
+        "points": 513,
+        "comments": 156,
+        "discussion": "https://news.ycombinator.com/item?id=50681616"
+      },
+      {
+        "title": "Attention Kmart shoppers – music played over the store PA",
+        "url": "https://www.attentionshoppers.net/",
+        "points": 405,
+        "comments": 105,
+        "discussion": "https://news.ycombinator.com/item?id=50684400"
       },
       {
         "title": "PocketBase has moved off GitHub",
         "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-        "points": 280,
-        "comments": 120,
+        "points": 370,
+        "comments": 183,
         "discussion": "https://news.ycombinator.com/item?id=50682659"
+      },
+      {
+        "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+        "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+        "points": 340,
+        "comments": 273,
+        "discussion": "https://news.ycombinator.com/item?id=50686093"
+      },
+      {
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "points": 309,
+        "comments": 139,
+        "discussion": "https://news.ycombinator.com/item?id=50686688"
       },
       {
         "title": "Computer Disease (2020)",
         "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-        "points": 231,
-        "comments": 88,
+        "points": 255,
+        "comments": 104,
         "discussion": "https://news.ycombinator.com/item?id=50679708"
       },
       {
-        "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-        "points": 185,
-        "comments": 115,
-        "discussion": "https://news.ycombinator.com/item?id=50680175"
+        "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+        "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+        "points": 198,
+        "comments": 91,
+        "discussion": "https://news.ycombinator.com/item?id=50683972"
       }
     ],
     "lobsters": [
       {
         "title": "Knuth: Moratorium on Bug Reports",
         "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-        "points": 40,
-        "comments": 4,
+        "points": 67,
+        "comments": 18,
         "discussion": "https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports",
         "tags": [
           "art"
@@ -13414,8 +13487,8 @@
       {
         "title": "Atari Homebrew Awards Cancelled",
         "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-        "points": 49,
-        "comments": 21,
+        "points": 65,
+        "comments": 30,
         "discussion": "https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled",
         "tags": [
           "games",
@@ -13423,20 +13496,19 @@
         ]
       },
       {
-        "title": "So, I rewrote my game in C3",
-        "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
-        "points": 35,
-        "comments": 26,
-        "discussion": "https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3",
+        "title": "Go proposal tracker",
+        "url": "https://antonz.org/go-proposals/",
+        "points": 9,
+        "comments": 2,
+        "discussion": "https://lobste.rs/s/rrfyeb/go_proposal_tracker",
         "tags": [
-          "games",
-          "zig"
+          "go"
         ]
       },
       {
         "title": "BugStage - Git web server and discussions board for single-maintainers",
         "url": "https://bugstage.dev",
-        "points": 9,
+        "points": 35,
         "comments": 2,
         "discussion": "https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions",
         "tags": [
@@ -13444,31 +13516,30 @@
         ]
       },
       {
-        "title": "Native regions: a borrow-checked sublanguage inside Clojure",
-        "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
-        "points": 8,
-        "comments": 4,
-        "discussion": "https://lobste.rs/s/vx6ovd/native_regions_borrow_checked",
+        "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
+        "url": "https://leanpub.com/quantum-computing-for-software-engineers",
+        "points": 5,
+        "comments": 0,
+        "discussion": "https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for",
         "tags": [
-          "clojure",
-          "programming"
+          "compsci"
         ]
       },
       {
-        "title": "Optimistic Update vs. Immediate Intent",
-        "url": "https://romshark.github.io/ux-immediate-intent/",
-        "points": 22,
-        "comments": 3,
-        "discussion": "https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent",
+        "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+        "url": "https://danilafe.com/blog/verifiable_language/",
+        "points": 8,
+        "comments": 4,
+        "discussion": "https://lobste.rs/s/rybx0k/so_you_want_build_mainstream_formally",
         "tags": [
-          "web"
+          "plt"
         ]
       },
       {
         "title": "How I came to write THAT paper with Leslie Lamport",
         "url": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
-        "points": 4,
-        "comments": 1,
+        "points": 15,
+        "comments": 2,
         "discussion": "https://lobste.rs/s/h1pcxa/how_i_came_write_paper_with_leslie_lamport",
         "tags": [
           "formalmethods",
@@ -13476,80 +13547,105 @@
         ]
       },
       {
-        "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
-        "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
-        "points": 41,
-        "comments": 10,
-        "discussion": "https://lobste.rs/s/rfgkyl/story_about_minecraft_bukkit_gpl_2020",
-        "tags": [
-          "culture"
-        ]
-      },
-      {
-        "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
-        "url": "https://yawn.net/blog/mte-for-mastodon/",
-        "points": 9,
-        "comments": 1,
-        "discussion": "https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit",
-        "tags": [
-          "security"
-        ]
-      },
-      {
         "title": "Verified Garbage: An experimental formally verified cryptography library",
         "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
-        "points": 5,
-        "comments": 0,
+        "points": 14,
+        "comments": 9,
         "discussion": "https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally",
         "tags": [
           "assembly",
           "cryptography",
           "formalmethods"
         ]
+      },
+      {
+        "title": "Minimum Square Partridge Packing with MiniZinc",
+        "url": "https://zayenz.se/blog/post/minimizing-partridge-packing/",
+        "points": 3,
+        "comments": 0,
+        "discussion": "https://lobste.rs/s/sou4rd/minimum_square_partridge_packing_with",
+        "tags": [
+          "programming"
+        ]
+      },
+      {
+        "title": "Native regions: a borrow-checked sublanguage inside Clojure",
+        "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+        "points": 12,
+        "comments": 4,
+        "discussion": "https://lobste.rs/s/vx6ovd/native_regions_borrow_checked",
+        "tags": [
+          "clojure",
+          "programming"
+        ]
       }
     ],
     "devto": [
       {
-        "title": "One Developer, Five Roles",
-        "url": "https://dev.to/thethirdcup/one-developer-five-roles-43id",
-        "points": 40,
-        "comments": 14,
-        "discussion": "https://dev.to/thethirdcup/one-developer-five-roles-43id",
-        "tags": [
-          "discuss",
-          "webdev",
-          "career"
-        ]
-      },
-      {
-        "title": "30 minutes, they said 😅",
-        "url": "https://dev.to/necoz/30-minutes-they-said-1h0h",
-        "points": 39,
-        "comments": 12,
-        "discussion": "https://dev.to/necoz/30-minutes-they-said-1h0h",
-        "tags": [
-          "devlife",
-          "humor",
-          "community"
-        ]
-      },
-      {
-        "title": "What If Every AI Model Was a Pokémon? I Built It.",
-        "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
-        "points": 29,
-        "comments": 9,
-        "discussion": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
+        "title": "Five seconds or thirty? What the AI video cost curve really looks like",
+        "url": "https://dev.to/chet103cc/five-seconds-or-thirty-what-the-ai-video-cost-curve-really-looks-like-2n8a",
+        "points": 68,
+        "comments": 5,
+        "discussion": "https://dev.to/chet103cc/five-seconds-or-thirty-what-the-ai-video-cost-curve-really-looks-like-2n8a",
         "tags": [
           "ai",
-          "showdev",
-          "nextjs"
+          "seedance",
+          "video"
+        ]
+      },
+      {
+        "title": "How much does Seedance 2.5 cost per second? The monthly-plan maths",
+        "url": "https://dev.to/chet103cc/how-much-does-seedance-25-cost-per-second-the-monthly-plan-maths-h90",
+        "points": 66,
+        "comments": 5,
+        "discussion": "https://dev.to/chet103cc/how-much-does-seedance-25-cost-per-second-the-monthly-plan-maths-h90",
+        "tags": [
+          "ai",
+          "seedance",
+          "video"
+        ]
+      },
+      {
+        "title": "AI product video for e-commerce: what a 10-second clip really costs",
+        "url": "https://dev.to/chet103cc/ai-product-video-for-e-commerce-what-a-10-second-clip-really-costs-4kgn",
+        "points": 66,
+        "comments": 5,
+        "discussion": "https://dev.to/chet103cc/ai-product-video-for-e-commerce-what-a-10-second-clip-really-costs-4kgn",
+        "tags": [
+          "seedance",
+          "ai",
+          "api"
+        ]
+      },
+      {
+        "title": "How to brief an AI video model: the six lines that decide the render",
+        "url": "https://dev.to/chet103cc/how-to-brief-an-ai-video-model-the-six-lines-that-decide-the-render-2hlj",
+        "points": 61,
+        "comments": 5,
+        "discussion": "https://dev.to/chet103cc/how-to-brief-an-ai-video-model-the-six-lines-that-decide-the-render-2hlj",
+        "tags": [
+          "video",
+          "ai",
+          "seedance"
+        ]
+      },
+      {
+        "title": "🐾 DEV Pet Corner #8: Show Us Your Pets!",
+        "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0",
+        "points": 42,
+        "comments": 5,
+        "discussion": "https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0",
+        "tags": [
+          "discuss",
+          "community",
+          "watercooler"
         ]
       },
       {
         "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
         "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
-        "points": 22,
-        "comments": 4,
+        "points": 39,
+        "comments": 6,
         "discussion": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
         "tags": [
           "ai",
@@ -13558,23 +13654,23 @@
         ]
       },
       {
-        "title": "C# 15 Unpacked: Closed Hierarchies, the Members-Only Club for Your Classes",
-        "url": "https://dev.to/georgekobaidze/c-15-unpacked-closed-hierarchies-the-members-only-club-for-your-classes-58dc",
-        "points": 20,
-        "comments": 5,
-        "discussion": "https://dev.to/georgekobaidze/c-15-unpacked-closed-hierarchies-the-members-only-club-for-your-classes-58dc",
+        "title": "🍲 Welcome to the OSS Potluck Party! 🎉",
+        "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
+        "points": 36,
+        "comments": 17,
+        "discussion": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
         "tags": [
-          "microsoft",
-          "dotnet",
-          "csharp"
+          "opensource",
+          "discuss",
+          "watercooler"
         ]
       },
       {
-        "title": "Day 94: A State File Is Not the Cloud and an Empty String That Deleted Something",
-        "url": "https://dev.to/ndcodes/day-94-a-state-file-is-not-the-cloud-and-an-empty-string-that-deleted-something-hia",
-        "points": 19,
-        "comments": 7,
-        "discussion": "https://dev.to/ndcodes/day-94-a-state-file-is-not-the-cloud-and-an-empty-string-that-deleted-something-hia",
+        "title": "Day 95: An Empty List That Is True and an Empty List That Is Not",
+        "url": "https://dev.to/ndcodes/day-95-an-empty-list-that-is-true-and-an-empty-list-that-is-not-1edd",
+        "points": 24,
+        "comments": 1,
+        "discussion": "https://dev.to/ndcodes/day-95-an-empty-list-that-is-true-and-an-empty-list-that-is-not-1edd",
         "tags": [
           "devops",
           "terraform",
@@ -13582,57 +13678,33 @@
         ]
       },
       {
+        "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
+        "url": "https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7",
+        "points": 21,
+        "comments": 7,
+        "discussion": "https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7",
+        "tags": [
+          "discuss",
+          "ai",
+          "agents"
+        ]
+      },
+      {
         "title": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.",
         "url": "https://dev.to/deavgprime/your-agent-said-done-the-contract-wasnt-searchable-yet-h2e",
-        "points": 15,
-        "comments": 3,
+        "points": 16,
+        "comments": 4,
         "discussion": "https://dev.to/deavgprime/your-agent-said-done-the-contract-wasnt-searchable-yet-h2e",
         "tags": [
           "ai",
           "agents",
           "testing"
         ]
-      },
-      {
-        "title": "Building An AI Chat Interface In Public: Live Travel & Maps, a 3D Chemistry Lab, Async Media, and How We Cut Startup Payloads by 99%",
-        "url": "https://dev.to/arpa/building-an-ai-chat-interface-in-public-live-travel-maps-a-3d-chemistry-lab-async-media-and-25gf",
-        "points": 9,
-        "comments": 1,
-        "discussion": "https://dev.to/arpa/building-an-ai-chat-interface-in-public-live-travel-maps-a-3d-chemistry-lab-async-media-and-25gf",
-        "tags": [
-          "ai",
-          "showdev",
-          "webdev"
-        ]
-      },
-      {
-        "title": "I put a ghost on Kiro's Approve button",
-        "url": "https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0",
-        "points": 8,
-        "comments": 2,
-        "discussion": "https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0",
-        "tags": [
-          "kiro",
-          "ai",
-          "security"
-        ]
-      },
-      {
-        "title": "Native WebMCP or a Polyfill? Build a Comparison You Can Trust",
-        "url": "https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n",
-        "points": 8,
-        "comments": 5,
-        "discussion": "https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n",
-        "tags": [
-          "mcp",
-          "react",
-          "typescript"
-        ]
       }
     ]
   },
   "deepdives": {
-    "fetchedAt": "2026-11-29T06:39:21.236Z",
+    "fetchedAt": "2026-11-29T15:25:14.660Z",
     "candidates": {
       "https://nix.dev/manual/nix/2.35/advanced-topics/eval-profiler": {
         "source": "Lobsters",
@@ -14100,7 +14172,7 @@
     }
   },
   "world": {
-    "fetchedAt": "2026-11-29T06:39:21.236Z",
+    "fetchedAt": "2026-11-29T15:25:14.660Z",
     "candidates": {
       "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block": {
         "source": "The Verge",
@@ -14143,223 +14215,6 @@
         "url": "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360",
         "published": "2026-11-26T15:29:00.000Z",
         "summary": "The latest attack in spate of similar incidents targeting booking systems globally"
-      },
-      "https://yourstory.com/2026/11/nites-seeks-policy-framework-ringfence-it-workers-ai-job-displacement": {
-        "source": "YourStory",
-        "title": "NITES seeks policy framework to ringfence IT workers from AI job displacement",
-        "url": "https://yourstory.com/2026/11/nites-seeks-policy-framework-ringfence-it-workers-ai-job-displacement",
-        "published": "2026-11-26T15:03:22.000Z",
-        "summary": "The Nascent Information Technology Employees Senate (NITES) is for technology moving forward the industry but not with leaving workforce behind"
-      },
-      "https://www.theverge.com/entertainment/1042629/gta-6-city-design": {
-        "source": "The Verge",
-        "title": "Why GTA VI’s version of Florida feels so real",
-        "url": "https://www.theverge.com/entertainment/1042629/gta-6-city-design",
-        "published": "2026-11-26T15:00:00.000Z",
-        "summary": "There are plenty of reasons why Grand Theft Auto VI is so popular: the 13 years of anticipation, the relatable lead characters and romantic storyline, the sheer level of depth. But another major factor is the sense of place. The GTA series is unmatched when it comes to re-creating the feeling of a bustling, real-world […]"
-      },
-      "https://www.theregister.com/cyber-crime/2026/11/26/rackspace-pulls-plug-on-spot-cloud-service-after-security-breach/5312352": {
-        "source": "The Register",
-        "title": "Rackspace pulls plug on Spot cloud service after security breach",
-        "url": "https://www.theregister.com/cyber-crime/2026/11/26/rackspace-pulls-plug-on-spot-cloud-service-after-security-breach/5312352",
-        "published": "2026-11-26T14:45:00.000Z",
-        "summary": "Customers face frantic scramble to migrate workloads and rotate compromised credentials"
-      },
-      "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323": {
-        "source": "The Register",
-        "title": "Wyoming uranium operation shuts down after cyberattack",
-        "url": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323",
-        "published": "2026-11-26T14:02:00.000Z",
-        "summary": "Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet"
-      },
-      "https://www.theverge.com/gadgets/1040110/zelda-ocarina-of-time-switch-2-black-friday-2026-deal-sale": {
-        "source": "The Verge",
-        "title": "Here’s where you can save (a little) on the Ocarina of Time remake",
-        "url": "https://www.theverge.com/gadgets/1040110/zelda-ocarina-of-time-switch-2-black-friday-2026-deal-sale",
-        "published": "2026-11-26T14:00:00.000Z",
-        "summary": "A lot of people have The Legend of Zelda: Ocarina of Time for the Nintendo Switch 2 on their holiday wishlist. In case you haven’t bought it yet, I wanted to share some small but welcome deals happening on the physical and digital versions of the game. Costco members can currently grab the cartridge edition […]"
-      },
-      "https://www.theverge.com/tech/1042613/samsung-r95h-rgb-led-tv-review": {
-        "source": "The Verge",
-        "title": "Samsung’s R95H TV shows what RGB LED is capable of",
-        "url": "https://www.theverge.com/tech/1042613/samsung-r95h-rgb-led-tv-review",
-        "published": "2026-11-26T14:00:00.000Z",
-        "summary": "RGB LED TVs finally became affordable in 2026, and there's always a lot of promise when new TV technologies come out. More color, higher brightness, improved performance - RGB LED TVs have a lot to prove. The Samsung R95H does a lot to deliver some of those promises. It can display more colors than other […]"
-      },
-      "https://yourstory.com/2026/11/vardhaman-jain-tirumala-gold-donation": {
-        "source": "YourStory",
-        "title": "Vardhaman Jain: Who is the industrialist behind Tirumala’s gold donation?",
-        "url": "https://yourstory.com/2026/11/vardhaman-jain-tirumala-gold-donation",
-        "published": "2026-11-26T13:48:00.000Z",
-        "summary": "Vardhaman Jain, a Chennai-based entrepreneur linked to Access Healthcare and Asia Engineering, has donated 121 kg of gold ornaments worth Rs 206 crore to Tirumala."
-      },
-      "https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234": {
-        "source": "The Register",
-        "title": "Company was religious about backups but sinned by leaving them exposed",
-        "url": "https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234",
-        "published": "2026-11-26T13:22:00.000Z",
-        "summary": "Never put the backup server in the same Windows domain as production"
-      },
-      "https://www.theregister.com/public-sector/2026/11/26/stale-links-on-uk-public-sector-websites-direct-visitors-to-gambling-dens/5312049": {
-        "source": "The Register",
-        "title": "Stale links on UK public sector websites direct visitors to gambling dens",
-        "url": "https://www.theregister.com/public-sector/2026/11/26/stale-links-on-uk-public-sector-websites-direct-visitors-to-gambling-dens/5312049",
-        "published": "2026-11-26T13:15:00.000Z",
-        "summary": "Consultancy finds 93 routes to casino promotions across 26 orgs, with defunct enterprise partnership domains repurposed"
-      },
-      "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom": {
-        "source": "MIT Technology Review",
-        "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-        "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-        "published": "2026-11-26T13:10:00.000Z",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest…"
-      },
-      "https://yourstory.com/2026/11/agnikuls-rocket-ambitions-gather-pace-but-commercial-revenue-is-yet-to-take-off": {
-        "source": "YourStory",
-        "title": "Agnikul’s rocket ambitions gather pace, but commercial revenue yet to take off",
-        "url": "https://yourstory.com/2026/11/agnikuls-rocket-ambitions-gather-pace-but-commercial-revenue-is-yet-to-take-off",
-        "published": "2026-11-26T12:30:21.000Z",
-        "summary": "The spacetech company is investing heavily in its launch ambitions and attracting fresh funding, but, with no operating revenue yet, commercialisation remains its biggest test."
-      },
-      "https://yourstory.com/2026/11/from-local-roots-national-reach-three-rajasthan-startups-scaling-beyond-state": {
-        "source": "YourStory",
-        "title": "From local roots to national reach: How three Rajasthan startups are scaling beyond the state",
-        "url": "https://yourstory.com/2026/11/from-local-roots-national-reach-three-rajasthan-startups-scaling-beyond-state",
-        "published": "2026-11-26T12:27:08.000Z",
-        "summary": "At TechSparks 2026, founders of ChurningMind, SafeSpace Personal Wellness, and HNNOIX shared how they are taking solutions built for farmers, students, and telecom networks from Rajasthan to national and global markets."
-      },
-      "https://www.theregister.com/os-platforms/2026/11/26/microsoft-hotpatches-hotpatch-that-could-crash-windows-server-2025/5312301": {
-        "source": "The Register",
-        "title": "Microsoft hotpatches hotpatch that could crash Windows Server 2025",
-        "url": "https://www.theregister.com/os-platforms/2026/11/26/microsoft-hotpatches-hotpatch-that-could-crash-windows-server-2025/5312301",
-        "published": "2026-11-26T12:27:00.000Z",
-        "summary": "Expiring IPv6 routes can bring affected systems down, though corrective update doesn't require a restart"
-      },
-      "https://yourstory.com/2026/11/vegapay-raises-10m-in-series-a-round-co-led-by-vertex-ventures-prosus": {
-        "source": "YourStory",
-        "title": "Vegapay raises $10M in Series A round co-led by Vertex Ventures, Prosus",
-        "url": "https://yourstory.com/2026/11/vegapay-raises-10m-in-series-a-round-co-led-by-vertex-ventures-prosus",
-        "published": "2026-11-26T12:17:45.000Z",
-        "summary": "Vegapay raises $10 million in a Series A round co-led by Vertex Ventures and Prosus to expand its Credit Line on UPI offerings, launch secured credit products and strengthen its banking technology platform."
-      },
-      "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming": {
-        "source": "Ars Technica",
-        "title": "Draining peatlands is responsible for a few percent of our global warming",
-        "url": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
-        "published": "2026-11-26T12:15:42.000Z",
-        "summary": "Detailed estimate going back to 1800 shows how much carbon is being liberated."
-      },
-      "https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices": {
-        "source": "Ars Technica",
-        "title": "From minimalist to maximalist: Ars staffers show off their home offices",
-        "url": "https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices/",
-        "published": "2026-11-26T12:00:14.000Z",
-        "summary": "Our home offices range from tasteful to \"please explain yourself.\""
-      },
-      "https://www.theverge.com/transportation/1042151/waymo-highway-ban-ai-safety-recalls": {
-        "source": "The Verge",
-        "title": "Waymo conquered city streets — why does it keep stumbling on freeways?",
-        "url": "https://www.theverge.com/transportation/1042151/waymo-highway-ban-ai-safety-recalls",
-        "published": "2026-11-26T12:00:00.000Z",
-        "summary": "Most people know not to try to pass highway patrol cars while performing a traffic break on a freeway. But on November 6th, a driverless Waymo on Interstate 280 failed that test. Video shows the robotaxi attempting to overtake two California Highway Patrol cruisers during a traffic break, a moving violation that could get a […]"
-      },
-      "https://www.theregister.com/public-sector/2026/11/26/uk-government-working-around-the-clock-on-capita-contingency-plans/5312298": {
-        "source": "The Register",
-        "title": "UK government working 'around the clock' on Capita contingency plans",
-        "url": "https://www.theregister.com/public-sector/2026/11/26/uk-government-working-around-the-clock-on-capita-contingency-plans/5312298",
-        "published": "2026-11-26T11:45:00.000Z",
-        "summary": "Minister says outsourcer should be 'absolutely ashamed' of pensions failures after CEO exits and shares plunge"
-      },
-      "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317": {
-        "source": "The Register",
-        "title": "Hackers help themselves to 1Password's source code and customer data",
-        "url": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317",
-        "published": "2026-11-26T11:02:00.000Z",
-        "summary": "An intruder planted malicious code in backend services, but the biz insists passwords are safe"
-      },
-      "https://www.theverge.com/news/1043078/x-parental-controls-features": {
-        "source": "The Verge",
-        "title": "X is finally getting its first parental controls",
-        "url": "https://www.theverge.com/news/1043078/x-parental-controls-features",
-        "published": "2026-11-26T10:45:50.000Z",
-        "summary": "X is finally rolling out parental controls that allow parents and guardians to manage teens' accounts on the platform. While teens will retain ownership of their own account, parents and guardians will be able to see how much time their child has spent on X, set daily limits, require approval for new followers, and limit […]"
-      },
-      "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831": {
-        "source": "The Register",
-        "title": "45°C inlets just killed the chiller. Most people haven't noticed yet",
-        "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
-        "published": "2026-11-26T10:15:00.000Z",
-        "summary": "In my mind and in my car, we can't rewind, we've gone too far"
-      },
-      "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel": {
-        "source": "MIT Technology Review",
-        "title": "The next generation of bionic hands is here—and they can feel",
-        "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-        "published": "2026-11-26T09:59:00.000Z",
-        "summary": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects…"
-      },
-      "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats": {
-        "source": "The Verge",
-        "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-        "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-        "published": "2026-11-26T09:54:40.000Z",
-        "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - […]"
-      },
-      "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162": {
-        "source": "The Register",
-        "title": "UK Home Office waved through border system without a working fix for bad data",
-        "url": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162",
-        "published": "2026-11-26T09:30:00.000Z",
-        "summary": "ICO reprimand follows failings that risked wrongful detention, with a temporary correction process taking more than a year to arrive"
-      },
-      "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=rss&at_campaign=rss": {
-        "source": "BBC Technology",
-        "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-        "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-11-26T09:27:44.000Z",
-        "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power."
-      },
-      "https://yourstory.com/2026/11/indian-smbs-ai-talent-headcount-growth-zoho-linkedin-report": {
-        "source": "YourStory",
-        "title": "Zoho–LinkedIn report: AI is helping Indian SMBs grow, but skills lag behind",
-        "url": "https://yourstory.com/2026/11/indian-smbs-ai-talent-headcount-growth-zoho-linkedin-report",
-        "published": "2026-11-26T09:08:35.000Z",
-        "summary": "Zoho–LinkedIn report: Indian SMBs with AI talent grow teams 5.2 points faster, while only 6% have everyday AI skills across staff."
-      },
-      "https://www.thehindu.com/sci-tech/technology/gadgets/vivo-launches-x500-pro-max-x500-and-x500-along-with-watch-gt2/article71745760.ece": {
-        "source": "The Hindu",
-        "title": "Vivo launches X500 Pro Max, X500 and X500 along with Watch GT2",
-        "url": "https://www.thehindu.com/sci-tech/technology/gadgets/vivo-launches-x500-pro-max-x500-and-x500-along-with-watch-gt2/article71745760.ece",
-        "published": "2026-11-26T08:47:32.000Z",
-        "summary": "The Chinese smartphone maker also launched its first smartwatch, Vivo Watch GT2, in India having a 2.07 inch display, with up to 25-day claimed battery life"
-      },
-      "https://www.thehindu.com/sci-tech/technology/apple-to-open-first-store-in-hyderabad-on-december-10/article71745814.ece": {
-        "source": "The Hindu",
-        "title": "Apple to open first store in Hyderabad on December 10",
-        "url": "https://www.thehindu.com/sci-tech/technology/apple-to-open-first-store-in-hyderabad-on-december-10/article71745814.ece",
-        "published": "2026-11-26T08:43:31.000Z",
-        "summary": "Apple Kukatpally opens Thursday, December 10 at 5 PM, the iPhone-maker announced"
-      },
-      "https://www.thehindu.com/sci-tech/technology/gadgets/hp-launches-omnibook-ultra-16-ai-laptop-for-creators/article71745619.ece": {
-        "source": "The Hindu",
-        "title": "HP launches OmniBook Ultra 16 AI laptop for creators",
-        "url": "https://www.thehindu.com/sci-tech/technology/gadgets/hp-launches-omnibook-ultra-16-ai-laptop-for-creators/article71745619.ece",
-        "published": "2026-11-26T07:02:58.000Z",
-        "summary": "HP OmniBook Ultra 16 has a 3K OLED touch display with up to a 120Hz variable refresh rate, 100% DCI-P3 colour coverage"
-      },
-      "https://yourstory.com/2026/11/giva-raises-rs-90-crore-from-alternative-credit-platform-blacksoil": {
-        "source": "YourStory",
-        "title": "GIVA raises Rs 90 Cr from alternative credit platform BlackSoil",
-        "url": "https://yourstory.com/2026/11/giva-raises-rs-90-crore-from-alternative-credit-platform-blacksoil",
-        "published": "2026-11-26T07:00:10.000Z",
-        "summary": "GIVA said it will use the capital to fund store expansion and working capital requirements as it strengthens its omnichannel presence across India."
-      },
-      "https://www.thehindu.com/sci-tech/technology/australias-digital-duty-of-care-law-why-big-tech-is-under-pressure/article71745512.ece": {
-        "source": "The Hindu",
-        "title": "Australia’s Digital Duty of Care law: Why Big Tech is under pressure",
-        "url": "https://www.thehindu.com/sci-tech/technology/australias-digital-duty-of-care-law-why-big-tech-is-under-pressure/article71745512.ece",
-        "published": "2026-11-26T06:52:42.000Z",
-        "summary": "The law places a legal duty on online services to protect users from serious harm; but the conservative opposition and the United States say the law could lead to censorship of lawful speech"
       },
       "https://www.thehindu.com/sci-tech/technology/motorola-pivots-to-premiumisation-aims-for-third-spot-in-india/article71749650.ece": {
         "source": "The Hindu",
@@ -14816,20 +14671,6 @@
         "published": "2026-11-27T07:34:00.000Z",
         "summary": "Some clean-up jobs need powerful stuff"
       },
-      "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl": {
-        "source": "IEEE Spectrum",
-        "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
-        "url": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
-        "published": "2026-11-26T14:00:02.000Z",
-        "summary": "On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look for places that could support life in the ocean beneath the moon’s thick shell of ice. Tim Larson is the project manager for the mission at the Jet Propulsion Laboratory, and he sp"
-      },
-      "https://yourstory.com/2026/11/hc-tata-trusts-pleas-against-chandrasekaran-reappointment": {
-        "source": "YourStory",
-        "title": "HC to hear on Friday Tata Trusts’ pleas against Chandrasekaran’s reappointment",
-        "url": "https://yourstory.com/2026/11/hc-tata-trusts-pleas-against-chandrasekaran-reappointment",
-        "published": "2026-11-26T12:01:01.000Z",
-        "summary": "The lawsuit by the Tata Trusts says the reappointment of N Chandrasekaran as Tata Sons Chairman was invalid as it did not receive the affirmative vote required."
-      },
       "https://yourstory.com/2026/11/no-hc-relief-to-tata-trusts-on-plea-against-chandrasekaran-reappointment-nov-30-board-meet-on-": {
         "source": "YourStory",
         "title": "No HC relief to Tata Trusts on plea against Chandrasekaran reappointment; Nov 30 board meet on",
@@ -15123,19 +14964,117 @@
         "url": "https://yourstory.com/2026/11/perplexity-anthropic-five-indian-origin-tech-leaders-shaping-global-ai-industry",
         "published": "2026-11-27T10:03:48.000Z",
         "summary": "From Perplexity AI and Anthropic to Google and OpenAI, these Indian-origin executives are making their mark in the artificial intelligence industry."
+      },
+      "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas": {
+        "source": "The Verge",
+        "title": "The best Cyber Monday deals you can already shop",
+        "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+        "published": "2026-11-29T15:14:23.000Z",
+        "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]"
+      },
+      "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season": {
+        "source": "TechCrunch",
+        "title": "The best gadgets to gift the readers in your life this holiday season",
+        "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+        "published": "2026-11-29T15:04:15.000Z",
+        "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering."
+      },
+      "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday": {
+        "source": "The Verge",
+        "title": "The best Cyber Monday deals on our favorite smart home gear",
+        "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
+        "published": "2026-11-29T14:50:36.000Z",
+        "summary": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot […]"
+      },
+      "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026": {
+        "source": "The Verge",
+        "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+        "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+        "published": "2026-11-29T14:15:00.000Z",
+        "summary": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At the heart of […]"
+      },
+      "https://yourstory.com/2026/11/memory-crunch-pushes-up-phone-laptop-prices-earbuds-appliances-cheaper-report": {
+        "source": "YourStory",
+        "title": "Memory crunch pushes up phone, laptop prices; earbuds, appliances cheaper: Report",
+        "url": "https://yourstory.com/2026/11/memory-crunch-pushes-up-phone-laptop-prices-earbuds-appliances-cheaper-report",
+        "published": "2026-11-29T14:07:51.000Z",
+        "summary": "India's device market is seeing a price divide, with memory-intensive products such as smartphones, laptops and tablets becoming costlier amid a global memory shortage, while earbuds, wearables and home appliances continue to get cheaper, a Techarc report finds."
+      },
+      "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests": {
+        "source": "The Verge",
+        "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+        "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+        "published": "2026-11-29T14:00:00.000Z",
+        "summary": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But […]"
+      },
+      "https://www.theverge.com/column/1042107/ao3-outage-fanfic": {
+        "source": "The Verge",
+        "title": "The AO3 outage that threw the fanfic world into chaos",
+        "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+        "published": "2026-11-29T13:00:00.000Z",
+        "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's […]"
+      },
+      "https://yourstory.com/2026/11/kolkata-records-50-rise-in-data-centre-pipeline-": {
+        "source": "YourStory",
+        "title": "Kolkata records 50% rise in data centre pipeline",
+        "url": "https://yourstory.com/2026/11/kolkata-records-50-rise-in-data-centre-pipeline-",
+        "published": "2026-11-29T12:13:02.000Z",
+        "summary": "The number of proposed data centre facilities in Kolkata increased to three in Q3 2026 from two in 2025."
+      },
+      "https://yourstory.com/2026/11/ikea-double-production-india-next-5-years-increase-furniture-manufacturing": {
+        "source": "YourStory",
+        "title": "IKEA aims to double production in India in next 5 years; increase furniture manufacturing",
+        "url": "https://yourstory.com/2026/11/ikea-double-production-india-next-5-years-increase-furniture-manufacturing",
+        "published": "2026-11-29T12:10:41.000Z",
+        "summary": "IKEA, which works with around 70 production partners in India, currently sources products worth about 400 million euros annually from the country."
+      },
+      "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31": {
+        "source": "YourStory",
+        "title": "AI app builder Rocket.new to shut down on December 31",
+        "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31",
+        "published": "2026-11-29T12:05:29.000Z",
+        "summary": "The Surat-based startup, backed by Salesforce Ventures, Accel, and others, has raised $25.2 million across six rounds. Rocket.new users can keep building apps through December 5 and export their projects before the platform closes."
+      },
+      "https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337": {
+        "source": "The Register",
+        "title": "Bus display knows its name, but not when any services are arriving",
+        "url": "https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337",
+        "published": "2026-11-29T10:13:00.000Z",
+        "summary": "The modern world is great: even bus stops can get stuck booting"
+      },
+      "https://www.theregister.com/bofh/2026/11/29/bofh-ive-started-so-ill-blame-someone-else/5312478": {
+        "source": "The Register",
+        "title": "BOFH: I've started, so I'll blame someone else",
+        "url": "https://www.theregister.com/bofh/2026/11/29/bofh-ive-started-so-ill-blame-someone-else/5312478",
+        "published": "2026-11-29T09:08:00.000Z",
+        "summary": "Our unfriendly neighborhood sysadmin takes the hot seat for two minutes"
+      },
+      "https://yourstory.com/2026/11/delhivery-takes-ecom-express-sellers-to-arbitration-over-rs-5188-cr-claims": {
+        "source": "YourStory",
+        "title": "Delhivery initiates arbitration against former shareholders of Ecom Express over Rs 51.88 Cr claims",
+        "url": "https://yourstory.com/2026/11/delhivery-takes-ecom-express-sellers-to-arbitration-over-rs-5188-cr-claims",
+        "published": "2026-11-28T16:18:20.000Z",
+        "summary": "The logistics company alleges it identified certain losses after acquiring Ecom Express in July 2025 and has sought indemnification from the sellers British International Investment PLC, Warburg Pincus affiliate Eaglebay Investment Ltd, and PG Esmeralda Pte Ltd."
+      },
+      "https://spectrum.ieee.org/poetry-for-engineers-odysseus": {
+        "source": "IEEE Spectrum",
+        "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+        "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+        "published": "2026-11-28T14:00:01.000Z",
+        "summary": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offers twelve sources, three maps, two warnings, and one confident island that has never existed. Odysseus m"
+      },
+      "https://yourstory.com/2026/11/andy-henley-ceo-tesco-business-solutions-succeeding-sumit-mitra": {
+        "source": "YourStory",
+        "title": "Tesco appoints Andy Henley as CEO of Tesco Business Solutions, succeeding Sumit Mitra",
+        "url": "https://yourstory.com/2026/11/andy-henley-ceo-tesco-business-solutions-succeeding-sumit-mitra",
+        "published": "2026-11-28T13:56:25.000Z",
+        "summary": "Sumit Mitra is stepping down after nine years with the company to pursue a new opportunity."
       }
     }
   },
   "asks": {
-    "fetchedAt": "2026-11-29T06:39:21.236Z",
+    "fetchedAt": "2026-11-29T15:25:14.660Z",
     "candidates": {
-      "https://news.ycombinator.com/item?id=50655664": {
-        "title": "Tell HN: Happy Thanksgiving",
-        "url": "https://news.ycombinator.com/item?id=50655664",
-        "points": 293,
-        "comments": 84,
-        "created": "2026-11-26T14:26:54.000Z"
-      },
       "https://news.ycombinator.com/item?id=50656763": {
         "title": "Ask HN: Any courses/products by indie makers worth getting today?",
         "url": "https://news.ycombinator.com/item?id=50656763",
@@ -15177,26 +15116,19 @@
         "points": 15,
         "comments": 19,
         "created": "2026-11-27T23:31:19.000Z"
+      },
+      "https://news.ycombinator.com/item?id=50685061": {
+        "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+        "url": "https://news.ycombinator.com/item?id=50685061",
+        "points": 36,
+        "comments": 45,
+        "created": "2026-11-29T04:43:45.000Z"
       }
     }
   },
   "launches": {
-    "fetchedAt": "2026-11-29T06:39:21.236Z",
+    "fetchedAt": "2026-11-29T15:25:14.660Z",
     "candidates": {
-      "https://www.producthunt.com/products/leantake": {
-        "source": "Product Hunt",
-        "title": "LeanTake",
-        "url": "https://www.producthunt.com/products/leantake",
-        "published": "2026-11-22T12:14:55.000Z",
-        "summary": "4.1 MB native Mac screen recorder — zero export wait Discussion | Link"
-      },
-      "https://www.producthunt.com/products/visitors": {
-        "source": "Product Hunt",
-        "title": "Letter Visitors",
-        "url": "https://www.producthunt.com/products/visitors",
-        "published": "2026-11-22T07:39:42.000Z",
-        "summary": "See website visitors on your website itself Discussion | Link"
-      },
       "https://www.producthunt.com/products/tinker-2": {
         "source": "Product Hunt",
         "title": "Inkling 2 Mini",
@@ -15210,13 +15142,6 @@
         "url": "https://www.producthunt.com/products/kopyo",
         "published": "2026-11-22T15:35:04.000Z",
         "summary": "The Mac clipboard manager that remembers everything Discussion | Link"
-      },
-      "https://www.producthunt.com/products/omi-work": {
-        "source": "Product Hunt",
-        "title": "Omi Work",
-        "url": "https://www.producthunt.com/products/omi-work",
-        "published": "2026-11-22T08:35:25.000Z",
-        "summary": "Omi can build anything. Now it finds your next 100 customers Discussion | Link"
       },
       "https://www.producthunt.com/products/open-source-solana-wallet": {
         "source": "Product Hunt",
@@ -15715,13 +15640,6 @@
         "published": "2026-11-24T15:04:58.000Z",
         "summary": "See your website the way AI agents do Discussion | Link"
       },
-      "https://www.producthunt.com/products/watch-reader": {
-        "source": "Product Hunt",
-        "title": "Watch Reader",
-        "url": "https://www.producthunt.com/products/watch-reader",
-        "published": "2026-11-22T08:47:07.000Z",
-        "summary": "Books and articles, read aloud on your Apple Watch Discussion | Link"
-      },
       "https://www.producthunt.com/products/meboki": {
         "source": "Product Hunt",
         "title": "Meboki",
@@ -15918,13 +15836,6 @@
         "published": "2026-11-26T07:23:58.000Z",
         "summary": "AI composition guide camera app for iPhone Discussion | Link"
       },
-      "https://www.producthunt.com/products/snibl": {
-        "source": "Product Hunt",
-        "title": "snibl",
-        "url": "https://www.producthunt.com/products/snibl",
-        "published": "2026-11-22T12:50:36.000Z",
-        "summary": "Save highlighted text from any app, then ask AI about it Discussion | Link"
-      },
       "https://www.producthunt.com/products/gpyou": {
         "source": "Product Hunt",
         "title": "gpyou",
@@ -16030,13 +15941,6 @@
         "published": "2026-11-27T22:38:05.000Z",
         "summary": "Real-time steering and guardrails for AI agents Discussion | Link"
       },
-      "https://www.producthunt.com/products/tallhorn": {
-        "source": "Product Hunt",
-        "title": "Tallhorn",
-        "url": "https://www.producthunt.com/products/tallhorn",
-        "published": "2026-11-22T13:31:17.000Z",
-        "summary": "A native MongoDB® client where AI agents ask before writing Discussion | Link"
-      },
       "https://www.producthunt.com/products/wender": {
         "source": "Product Hunt",
         "title": "Wender Desktop",
@@ -16050,6 +15954,118 @@
         "url": "https://www.producthunt.com/products/opencrawl",
         "published": "2026-11-27T22:38:08.000Z",
         "summary": "Multiplayer for your coding agents Discussion | Link"
+      },
+      "https://www.producthunt.com/products/aide-4": {
+        "source": "Product Hunt",
+        "title": "Aide",
+        "url": "https://www.producthunt.com/products/aide-4",
+        "published": "2026-11-24T07:56:31.000Z",
+        "summary": "Minimalist Activity Monitor for Mac Discussion | Link"
+      },
+      "https://www.producthunt.com/products/voice-cursor": {
+        "source": "Product Hunt",
+        "title": "Voice Cursor",
+        "url": "https://www.producthunt.com/products/voice-cursor",
+        "published": "2026-11-26T11:18:18.000Z",
+        "summary": "Speak to your computer. It handles the rest Discussion | Link"
+      },
+      "https://www.producthunt.com/products/nextcloud": {
+        "source": "Product Hunt",
+        "title": "Nextcloud Office Desktop",
+        "url": "https://www.producthunt.com/products/nextcloud",
+        "published": "2026-11-27T01:57:55.000Z",
+        "summary": "Europe's open-source alternative to Microsoft Office Discussion | Link"
+      },
+      "https://www.producthunt.com/products/postmount": {
+        "source": "Product Hunt",
+        "title": "PostMount",
+        "url": "https://www.producthunt.com/products/postmount",
+        "published": "2026-11-25T08:07:19.000Z",
+        "summary": "IMAP, POP3 & SMTP for Legacy Apps on Microsoft 365 Discussion | Link"
+      },
+      "https://www.producthunt.com/products/bobble-do": {
+        "source": "Product Hunt",
+        "title": "Bobble.do",
+        "url": "https://www.producthunt.com/products/bobble-do",
+        "published": "2026-11-23T22:37:57.000Z",
+        "summary": "Every Mac deserves its own bobblehead Discussion | Link"
+      },
+      "https://www.producthunt.com/products/t-scriptor": {
+        "source": "Product Hunt",
+        "title": "T-Scriptor for iPhone & iPad",
+        "url": "https://www.producthunt.com/products/t-scriptor",
+        "published": "2026-11-23T19:46:30.000Z",
+        "summary": "Free on-device lecture notes, Pencil sync & your own AI Discussion | Link"
+      },
+      "https://www.producthunt.com/products/pulldog": {
+        "source": "Product Hunt",
+        "title": "Pulldog",
+        "url": "https://www.producthunt.com/products/pulldog",
+        "published": "2026-11-28T11:14:43.000Z",
+        "summary": "All your PRs. In your pocket. Discussion | Link"
+      },
+      "https://www.producthunt.com/products/z-ai": {
+        "source": "Product Hunt",
+        "title": "GLM-5.4",
+        "url": "https://www.producthunt.com/products/z-ai",
+        "published": "2026-11-23T10:05:45.000Z",
+        "summary": "Z.ai's first loop transformer, built for coding Discussion | Link"
+      },
+      "https://www.producthunt.com/products/mellow-9": {
+        "source": "Product Hunt",
+        "title": "mellow",
+        "url": "https://www.producthunt.com/products/mellow-9",
+        "published": "2026-11-25T13:58:17.000Z",
+        "summary": "Call AI friends and practice speaking 8 languages Discussion | Link"
+      },
+      "https://www.producthunt.com/products/deskvac": {
+        "source": "Product Hunt",
+        "title": "DeskVac",
+        "url": "https://www.producthunt.com/products/deskvac",
+        "published": "2026-11-25T05:23:08.000Z",
+        "summary": "A robot vacuum that tidies your Mac desktop Discussion | Link"
+      },
+      "https://www.producthunt.com/products/rudimate": {
+        "source": "Product Hunt",
+        "title": "Rudimate",
+        "url": "https://www.producthunt.com/products/rudimate",
+        "published": "2026-11-24T11:44:31.000Z",
+        "summary": "Generate drum grooves, read the notes, and play along Discussion | Link"
+      },
+      "https://www.producthunt.com/products/dissnation": {
+        "source": "Product Hunt",
+        "title": "DissNation",
+        "url": "https://www.producthunt.com/products/dissnation",
+        "published": "2026-11-25T17:53:27.000Z",
+        "summary": "Archive of all diss tracks! And their hidden meaninngs... Discussion | Link"
+      },
+      "https://www.producthunt.com/products/yalqen-browser": {
+        "source": "Product Hunt",
+        "title": "Yalqen Browser",
+        "url": "https://www.producthunt.com/products/yalqen-browser",
+        "published": "2026-11-28T19:46:05.000Z",
+        "summary": "An open-source Arc alternative built for developers Discussion | Link"
+      },
+      "https://www.producthunt.com/products/skillland": {
+        "source": "Product Hunt",
+        "title": "Skillland",
+        "url": "https://www.producthunt.com/products/skillland",
+        "published": "2026-11-28T19:43:36.000Z",
+        "summary": "Agent skills, scored before you install them Discussion | Link"
+      },
+      "https://www.producthunt.com/products/context-dev": {
+        "source": "Product Hunt",
+        "title": "Scholar Search by Context.dev",
+        "url": "https://www.producthunt.com/products/context-dev",
+        "published": "2026-11-29T03:57:43.000Z",
+        "summary": "Find research papers from what you half remember Discussion | Link"
+      },
+      "https://www.producthunt.com/products/munito-ai": {
+        "source": "Product Hunt",
+        "title": "Munito AI",
+        "url": "https://www.producthunt.com/products/munito-ai",
+        "published": "2026-11-27T22:38:15.000Z",
+        "summary": "EU inference API for open models, private by default Discussion | Link"
       }
     }
   }
