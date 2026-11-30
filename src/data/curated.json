@@ -759,9 +759,25 @@
     "https://news.ycombinator.com/item?id=50671275": {
       "why": "Single C++ executable coding harness speaking both OpenAI and Anthropic APIs, runs headless over SSH or after its window closes, with passive ImGui rendering.",
       "pickedOn": "2026-11-29"
+    },
+    "https://news.ycombinator.com/item?id=50677091": {
+      "why": "A monospaced cut of Luciole, a typeface designed for visually impaired readers, aimed at terminal use; it is an AI-assisted derivative and reusing the original name drew criticism.",
+      "pickedOn": "2026-11-30"
+    },
+    "https://news.ycombinator.com/item?id=50682897": {
+      "why": "Fork of Neon's storage engine kept current on Postgres 18/19 with a Kubernetes operator; the author reports branches in under 3s versus 16s for CloudNativePG with ZFS snapshots.",
+      "pickedOn": "2026-11-30"
+    },
+    "https://news.ycombinator.com/item?id=50685105": {
+      "why": "Emulates the RK3588 SoC in QEMU far enough to boot unmodified Armbian images to a desktop, built mostly by an LLM from a leaked TRM; not upstreamed yet.",
+      "pickedOn": "2026-11-30"
+    },
+    "https://news.ycombinator.com/item?id=50687448": {
+      "why": "Recovers Borland C++ 2.0 source from shipped executables so it rebuilds byte-for-byte, then adds readable names and comments; reproducing it needs the original binaries.",
+      "pickedOn": "2026-11-30"
     }
   },
-  "updatedAt": "2026-11-29T06:38:45.141Z",
+  "updatedAt": "2026-11-30T06:43:22.624Z",
   "deepdives": {
     "https://blog.cloudflare.com/voidzero-update": {
       "title": "Four months of VoidZero at Cloudflare: making the open-source JavaScript toolchain faster for all humans and agents",
@@ -2148,7 +2164,8 @@
     "https://mastodon.social/@pervognsen/117668394962974183": "2026-11-26",
     "https://blog.cloudflare.com/search-for-agents": "2026-11-26",
     "https://www.marginalia.nu/log/a_141_marginalia_update": "2026-11-26",
-    "https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release": "2026-11-27"
+    "https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release": "2026-11-27",
+    "https://aphyr.com/posts/431-cumulative-measurement-error": "2026-11-30"
   },
   "newsDays": {
     "2026-11-19": [
@@ -2876,6 +2893,72 @@
         "topic": "ai",
         "why": "Days after GTA 6's record launch, gamers are using AI coding tools and leaked files to build unofficial PC versions, testing how fast fans can recreate major games."
       }
+    ],
+    "2026-11-30": [
+      {
+        "title": "Pensions and benefits services still down after 'cyber incident'",
+        "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-11-28T13:02:10.000Z",
+        "topic": "security",
+        "why": "The UK's Department for Work and Pensions took online benefits and pensions services offline after a 'cyber incident', with payments said to continue while experts suspect hacking."
+      },
+      {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "source": "TechCrunch",
+        "published": "2026-11-28T20:45:00.000Z",
+        "topic": "ai",
+        "why": "Anthropic denied claims that its Claude chatbot is trained to sabotage work, saying such failures are mistakes other agents may catch rather than deliberate sabotage."
+      },
+      {
+        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+        "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-11-28T11:35:34.000Z",
+        "topic": "business",
+        "why": "OpenAI countersued Apple, alleging Apple stole trade secrets and pressured hardware suppliers not to work with OpenAI as the two fight over AI device plans."
+      },
+      {
+        "title": "Smartphone prices surged around 17% in last 12 months, laptops and tablets rose 13.5% and 13.3%",
+        "url": "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece",
+        "source": "The Hindu",
+        "published": "2026-11-28T07:23:11.000Z",
+        "topic": "hardware",
+        "why": "A global memory shortage pushed Indian smartphone prices up about 16.6% and laptop prices 13.5% over 12 months, per Techarc, with budget models hit hardest."
+      },
+      {
+        "title": "ISRO invites Indian industry to develop human spaceflight analog simulation facility",
+        "url": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece",
+        "source": "The Hindu",
+        "published": "2026-11-28T12:51:59.000Z",
+        "topic": "science",
+        "why": "India's ISRO invited industry bids to build Mission ANTARIKSH, an Earth-based human spaceflight analog simulation facility for crew training and mission rehearsal."
+      },
+      {
+        "title": "Iran reportedly used Starlink in military operations against U.S.",
+        "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+        "source": "TechCrunch",
+        "published": "2026-11-28T22:28:01.000Z",
+        "topic": "security",
+        "why": "SpaceX denied a Washington Post report that Iran used Starlink for military communications and drone operations, calling it 'patently false' and demanding a retraction."
+      },
+      {
+        "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+        "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-11-28T01:30:50.000Z",
+        "topic": "software",
+        "why": "With no official PC version of GTA 6 announced, gamers are using AI tools and leaked files to build unofficial PC versions, drawing takedown notices from the publisher."
+      },
+      {
+        "title": "AI app builder Rocket.new to shut down on December 31",
+        "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31",
+        "source": "YourStory",
+        "published": "2026-11-29T12:05:29.000Z",
+        "topic": "business",
+        "why": "AI app builder Rocket.new, which raised $25.2 million, will shut down on December 31, with users able to build through December 5 and export projects before closure."
+      }
     ]
   },
   "ideaDays": {
@@ -3495,6 +3578,64 @@
             "title": "quartzdev666/windows-pdf-editor",
             "url": "https://github.com/quartzdev666/windows-pdf-editor",
             "source": "GitHub"
+          }
+        ]
+      }
+    ],
+    "2026-11-30": [
+      {
+        "title": "KeepWorth",
+        "problem": "With smartphone prices up about 17% in a year, budget buyers are repairing instead of replacing, yet they reach the repair counter with no local price context for a failing battery or screen.",
+        "firstBuild": "One screen that reads battery health, photographs the damage, compares nearby repair quotes with resale comps, and outputs a keep/repair/replace call plus a recheck date.",
+        "mobileFit": "Battery APIs, the camera, and the in-person repair-shop conversation make the phone the natural place to make and share this decision.",
+        "validation": "Ask ten people with phones older than two years what they did at their last repair decision and which inputs (repair quote, resale value, battery health) would have changed it.",
+        "evidence": [
+          {
+            "title": "Smartphone prices surged around 17% in last 12 months, laptops and tablets rose 13.5% and 13.3%",
+            "url": "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece",
+            "source": "The Hindu"
+          }
+        ]
+      },
+      {
+        "title": "ProofPocket",
+        "problem": "When a benefits or pensions portal goes offline, claimants cannot pull up award letters or payment dates exactly when they must prove entitlement.",
+        "firstBuild": "An offline wallet that scans award letters, builds a payment calendar, and exports a one-page proof PDF.",
+        "mobileFit": "Offline storage and the share sheet work at a job centre or on a bad connection when the portal itself is down.",
+        "validation": "Ask benefits and pension claimants whether they keep proof offline today and would trust a phone wallet as the copy they show.",
+        "evidence": [
+          {
+            "title": "Pensions and benefits services still down after 'cyber incident'",
+            "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Technology"
+          }
+        ]
+      },
+      {
+        "title": "PhotoLift",
+        "problem": "Old family photos and phone-scanned documents are low-resolution or noisy, while most upscalers force users to upload private images to a cloud service.",
+        "firstBuild": "An on-device single-photo flow that denoises and 2x-upscales an image with a before/after slider and saves or shares the result.",
+        "mobileFit": "The originals already live in the camera roll, and on-device processing keeps IDs, receipts, and family photos private.",
+        "validation": "Ask people with scanned family photos or document scans whether on-device processing is a must-have and what output quality would make them switch.",
+        "evidence": [
+          {
+            "title": "Red2076-arch/waifu2x-image-upscaler-windows",
+            "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+            "source": "GitHub"
+          }
+        ]
+      },
+      {
+        "title": "TrialTerms",
+        "problem": "Candidates spend 14+ unpaid hours on take-home assignments and have no timestamped record or agreed terms when the company stalls or ghosts.",
+        "firstBuild": "A pre-start one-page scope-and-time agreement plus a session timer with check-ins that exports a timestamped work log and a payment request.",
+        "mobileFit": "The timer, reminders, and photo capture of the brief live on the phone the candidate already carries, and the log is shareable the moment the process stalls.",
+        "validation": "Ask candidates who have done 10+ hour take-homes whether they would send a paid-work agreement before starting and what would make them comfortable doing so.",
+        "evidence": [
+          {
+            "title": "Ask HN: YC startup not paying for a take-home. What to do?",
+            "url": "https://news.ycombinator.com/item?id=50673800",
+            "source": "Ask HN"
           }
         ]
       }
