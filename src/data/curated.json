@@ -775,9 +775,29 @@
     "https://news.ycombinator.com/item?id=50687448": {
       "why": "Recovers Borland C++ 2.0 source from shipped executables so it rebuilds byte-for-byte, then adds readable names and comments; reproducing it needs the original binaries.",
       "pickedOn": "2026-11-30"
+    },
+    "https://news.ycombinator.com/item?id=50698903": {
+      "why": "A no_std Rust kernel module meant to drop in for NVIDIA's proprietary driver, lifting NVENC session and vGPU locks while still running stock CUDA userspace.",
+      "pickedOn": "2026-12-01"
+    },
+    "https://news.ycombinator.com/item?id=50698780": {
+      "why": "Pulls nets and stackup straight from KiCad's IPC API and auto-meshes openEMS/Palace models, shipping validation reports against analytic and gerber2ems results.",
+      "pickedOn": "2026-12-01"
+    },
+    "https://news.ycombinator.com/item?id=50693390": {
+      "why": "A Wayland compositor that draws the entire desktop shell in one process; 300k lines of Zig with working taskbar, launcher and apps, not a mockup.",
+      "pickedOn": "2026-12-01"
+    },
+    "https://news.ycombinator.com/item?id=50684551": {
+      "why": "Browser-extension agent that drives the page using a local llama.cpp or Ollama model, so it works without a cloud key; installable from the extension stores today.",
+      "pickedOn": "2026-12-01"
+    },
+    "https://news.ycombinator.com/item?id=50682132": {
+      "why": "Preserves early-web pages recovered from CD-ROMs and browser caches rather than crawls, holding material that predates or was missed by the Wayback Machine.",
+      "pickedOn": "2026-12-01"
     }
   },
-  "updatedAt": "2026-11-30T06:43:22.624Z",
+  "updatedAt": "2026-12-01T06:36:36.160Z",
   "deepdives": {
     "https://blog.cloudflare.com/voidzero-update": {
       "title": "Four months of VoidZero at Cloudflare: making the open-source JavaScript toolchain faster for all humans and agents",
@@ -2088,6 +2108,36 @@
       "topic": "performance",
       "why": "Uses critical path analysis on a build to show why CPU profiles mislead and where the time actually goes, with concrete numbers.",
       "pickedOn": "2026-11-26"
+    },
+    "https://bencane.com/posts/2026-11-25-failover-often": {
+      "title": "If you want failover to work, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "source": "Lobsters",
+      "published": "2026-11-29T18:55:41.362Z",
+      "discussion": "https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often",
+      "topic": "reliability",
+      "why": "Explains how idle warm-standby setups silently drift through stale connections, changed firewall rules and expired credentials, so failover must be exercised regularly or it fails during the real outa",
+      "pickedOn": "2026-12-01"
+    },
+    "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors": {
+      "title": "Post-quantum cryptography is breaking government censors",
+      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+      "source": "Lobsters",
+      "published": "2026-11-29T17:12:33.642Z",
+      "discussion": "https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking",
+      "topic": "infrastructure",
+      "why": "Traces why blocked sites intermittently load through a national firewall to post-quantum TLS handshakes that confound deep packet inspection.",
+      "pickedOn": "2026-12-01"
+    },
+    "https://orlp.net/blog/utf8-dfa": {
+      "title": "A Better UTF-8 Automaton",
+      "url": "https://orlp.net/blog/utf8-dfa/",
+      "source": "Lobsters",
+      "published": "2026-11-30T16:55:17.521Z",
+      "discussion": "https://lobste.rs/s/mcodii/better_utf_8_automaton",
+      "topic": "performance",
+      "why": "Shows encoding a UTF-8 validation DFA as a shift table for branchless, parallelizable parsing, benchmarked against simdutf and Höhrmann.",
+      "pickedOn": "2026-12-01"
     }
   },
   "deepdiveSkips": {
@@ -2165,7 +2215,8 @@
     "https://blog.cloudflare.com/search-for-agents": "2026-11-26",
     "https://www.marginalia.nu/log/a_141_marginalia_update": "2026-11-26",
     "https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release": "2026-11-27",
-    "https://aphyr.com/posts/431-cumulative-measurement-error": "2026-11-30"
+    "https://aphyr.com/posts/431-cumulative-measurement-error": "2026-11-30",
+    "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4": "2026-12-01"
   },
   "newsDays": {
     "2026-11-19": [
@@ -2959,6 +3010,72 @@
         "topic": "business",
         "why": "AI app builder Rocket.new, which raised $25.2 million, will shut down on December 31, with users able to build through December 5 and export projects before closure."
       }
+    ],
+    "2026-12-01": [
+      {
+        "title": "DWP cyber attack likely carried out using AI, says Burnham",
+        "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-11-30T18:23:03.000Z",
+        "topic": "security",
+        "why": "The UK's DWP pensions and benefits systems remain offline after a cyberattack officials say was likely AI-enabled, highlighting AI's growing role in attacks on public services."
+      },
+      {
+        "title": "AI has helped crack the No. 1 problem in math. What now?",
+        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+        "source": "MIT Technology Review",
+        "published": "2026-11-30T18:19:07.000Z",
+        "topic": "science",
+        "why": "Mathematicians say AI helped crack a major open math problem, raising questions about how the field verifies and builds on machine-led discoveries."
+      },
+      {
+        "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+        "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+        "source": "Ars Technica",
+        "published": "2026-11-30T17:22:08.000Z",
+        "topic": "ai",
+        "why": "Anthropic delayed AI model training and added a 14-day waiting period to address \"self-improvement\" safety concerns, a concrete precedent for slowing frontier development."
+      },
+      {
+        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+        "source": "TechCrunch",
+        "published": "2026-11-30T17:00:00.000Z",
+        "topic": "science",
+        "why": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, pointing to automated labs accelerating drug and materials research."
+      },
+      {
+        "title": "Google backtracks on controversial AI training policy",
+        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+        "source": "TechCrunch",
+        "published": "2026-11-30T16:44:41.000Z",
+        "topic": "policy",
+        "why": "Google reversed a controversial AI training policy after consumer-advocate criticism and a law firm investigation, showing outside scrutiny can force concrete changes."
+      },
+      {
+        "title": "Microsoft keeps Agent Framework offline after malware mess",
+        "url": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
+        "source": "The Register",
+        "published": "2026-11-30T14:45:00.000Z",
+        "topic": "security",
+        "why": "Microsoft kept its Agent Framework repository offline after credential-stealing malicious PyPI releases, with no timetable for restoring access, exposing software supply-chain risk."
+      },
+      {
+        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+        "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-11-30T06:02:15.000Z",
+        "topic": "policy",
+        "why": "Nvidia's Jensen Huang faces US lawmakers behind closed doors over alleged China chip-smuggling ties, a test of export controls and corporate accountability."
+      },
+      {
+        "title": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer",
+        "url": "https://www.thehindu.com/sci-tech/technology/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/article71760049.ece",
+        "source": "The Hindu",
+        "published": "2026-11-30T06:45:12.000Z",
+        "topic": "business",
+        "why": "Taiwan's Gigabyte said AI servers found in China were traced to a Malaysian customer, as scrutiny grows over restricted Nvidia chips being diverted."
+      }
     ]
   },
   "ideaDays": {
@@ -3635,6 +3752,64 @@
           {
             "title": "Ask HN: YC startup not paying for a take-home. What to do?",
             "url": "https://news.ycombinator.com/item?id=50673800",
+            "source": "Ask HN"
+          }
+        ]
+      }
+    ],
+    "2026-12-01": [
+      {
+        "title": "SimSitter",
+        "problem": "EM and PCB simulations often run 30–60 minutes per small structure, so engineers leave their desks and miss failed or finished runs.",
+        "firstBuild": "A desktop agent that watches KiCad/openEMS jobs and pushes run status, convergence plots, and failure logs to a phone app with a queue view.",
+        "mobileFit": "The phone is what engineers carry away from the workstation; push notifications and a glanceable queue replace refreshing a terminal.",
+        "validation": "Ask five KiCad/openEMS users how they currently monitor long simulations and whether they would install a notifier for one project.",
+        "evidence": [
+          {
+            "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+            "url": "https://news.ycombinator.com/item?id=50698780",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "PhoneManual",
+        "problem": "Android's built-in help is online-only and buried in Settings, so users cannot find basic features when offline or when labels differ by manufacturer.",
+        "firstBuild": "An offline Android app for one OEM family that detects the device model, offers 30 searchable how-to tasks, and deep-links to the relevant Settings screen.",
+        "mobileFit": "The problem happens while the user is holding the phone, often without connectivity, and the fix is a deep link into that same device's settings.",
+        "validation": "Watch five non-technical Android users try to complete five common tasks offline, then ask whether the app's deep links saved them time.",
+        "evidence": [
+          {
+            "title": "Ask HN: Android takes 14GB on my phone. Why does it not include a manual?",
+            "url": "https://news.ycombinator.com/item?id=50690208",
+            "source": "Ask HN"
+          }
+        ]
+      },
+      {
+        "title": "PinGuard",
+        "problem": "A malicious package release can force maintainers to take a whole repository offline, but dependency alerts arrive as email or dashboards nobody checks on the go.",
+        "firstBuild": "Connect one GitHub repo, watch its PyPI/npm manifests against malware advisories, and send a push alert with the affected version and a one-tap pin-to-last-safe-version PR.",
+        "mobileFit": "Push notifications and a one-tap remediation action let a maintainer respond before opening a laptop.",
+        "validation": "Ask ten open-source maintainers whether they would install a GitHub app that pages them only for confirmed malicious dependency releases.",
+        "evidence": [
+          {
+            "title": "Microsoft keeps Agent Framework offline after malware mess",
+            "url": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
+            "source": "The Register"
+          }
+        ]
+      },
+      {
+        "title": "MicroInvoice",
+        "problem": "Freelancers paid by automated agents or micro-payment systems can receive thousands of tiny transactions for one invoice, making reconciliation unmanageable.",
+        "firstBuild": "An Android app that reads payment notifications for one wallet or bank, clusters incoming $5-style payments by sender and time window, and produces a single reconciled invoice with fees and duplicates flagged.",
+        "mobileFit": "Payment notifications already land on the phone, so the app can reconcile in real time without asking the user to export bank statements.",
+        "validation": "Find five freelancers or creators who have been paid in many small transactions and ask whether grouping them into one invoice is worth installing an app.",
+        "evidence": [
+          {
+            "title": "I was hired by an AI agent",
+            "url": "https://news.ycombinator.com/item?id=50672702",
             "source": "Ask HN"
           }
         ]
