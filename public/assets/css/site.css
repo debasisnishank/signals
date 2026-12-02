@@ -321,6 +321,25 @@ h1 {
   padding-top: 2.25rem;
   border-top: 2px solid var(--clr-header);
 }
+.news-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1.5rem;
+}
+.news-nav a {
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--clr-rule);
+  border-radius: 999px;
+  color: var(--clr-txt);
+  font-family: var(--font-section);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.news-nav a:hover { border-color: var(--clr-header); color: var(--clr-header); }
+.news-section { scroll-margin-top: 1rem; }
 .news-section__intro h2 {
   margin: 0.25rem 0 0.75rem;
   color: var(--clr-txt);
@@ -331,7 +350,8 @@ h1 {
   line-height: 1.1;
   text-transform: none;
 }
-.news-section--india .day { margin-top: var(--space-md); }
+.news-section > .day { margin-top: var(--space-md); }
+.news-section > .day .day__head h3,
 .news-section--india .day__head h3 {
   margin: 0;
   color: var(--clr-header);
@@ -340,6 +360,7 @@ h1 {
   letter-spacing: 0.18em;
   text-transform: uppercase;
 }
+.news-section--india .day { margin-top: var(--space-md); }
 @media (max-width: 480px) {
   .search-form { align-items: stretch; flex-direction: column; }
 }
