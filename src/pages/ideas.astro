@@ -9,9 +9,8 @@ const fmtDate = (day) => new Date(`${day}T12:00:00Z`).toLocaleDateString('en-US'
 
 <BaseLayout title="Signals — ideas to build" description={description}>
   <main id="main" class="wrap">
-    <a class="back" href="/">&larr; Signals</a>
-
-    <header>
+    <header class="hero">
+      <p class="hero__kicker">Small bets, grounded in signals</p>
       <h1>Ideas to build</h1>
       <p class="lede">
         The daily VPS model reads new repositories, Product Hunt launches, Ask HN discussions and

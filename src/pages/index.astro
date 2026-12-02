@@ -80,9 +80,8 @@ const description =
 
 <BaseLayout title="Signals — a dated log of new open source" description={description}>
   <main id="main" class="wrap">
-    <a class="back" href="https://debasisnishank.com">&larr; debasisnishank.com</a>
-
-    <header>
+    <header class="hero">
+      <p class="hero__kicker">Open source, tracked daily</p>
       <h1>Signals</h1>
       <p class="lede">
         Open source I'd actually open a tab for — repositories that broke out
@@ -96,6 +95,11 @@ const description =
         <a href="/news">World tech news &rarr;</a> a short daily brief from global publishers.
         <a href="/ideas">Ideas to build &rarr;</a> daily app concepts from the VPS model.
       </p>
+      <div class="hero__stats" aria-label="Signals overview">
+        <div class="stat"><strong>{totalRepos}</strong><span>repositories logged</span></div>
+        <div class="stat"><strong>{totalPicks}</strong><span>editorial picks</span></div>
+        <div class="stat"><strong>{log.length}</strong><span>days in the archive</span></div>
+      </div>
     </header>
 
     {log.length === 0 && (

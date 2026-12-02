@@ -1,0 +1,185 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import feeds from '../data/feed-cache.json';
+import curated from '../data/curated.json';
+
+const archive = feeds.archive ?? {};
+const sourceLabel = {
+  showhn: 'Show HN',
+  launchhn: 'Launch HN',
+  hn: 'HN front page',
+  lobsters: 'Lobsters',
+};
+const searchItems = [];
+const add = (item) => searchItems.push({
+  title: '',
+  description: '',
+  type: 'Result',
+  meta: '',
+  url: '#',
+  ...item,
+});
+
+for (const repo of Object.values(archive.repos ?? {})) {
+  add({
+    title: repo.name,
+    description: repo.description ?? '',
+    type: 'GitHub repo',
+    meta: [repo.language, repo.firstSeen && `seen ${repo.firstSeen}`, repo.stars && `${repo.stars.toLocaleString()} stars`].filter(Boolean).join(' · '),
+    url: repo.url,
+    keywords: [...(repo.topics ?? []), repo.hn?.url ?? ''].join(' '),
+  });
+}
+
+for (const post of Object.values(archive.posts ?? {})) {
+  add({
+    title: post.title,
+    description: '',
+    type: 'Project discussion',
+    meta: [sourceLabel[post.source] ?? 'Community', post.firstSeen, post.points && `${post.points} points`].filter(Boolean).join(' · '),
+    url: post.url,
+  });
+}
+
+for (const column of Object.values(feeds.reading ?? {})) {
+  if (!Array.isArray(column)) continue;
+  for (const item of column) {
+    add({
+      title: item.title,
+      description: '',
+      type: 'Reading',
+      meta: [item.source ?? 'Reading', item.points && `${item.points} points`].filter(Boolean).join(' · '),
+      url: item.url,
+      keywords: (item.tags ?? []).join(' '),
+    });
+  }
+}
+
+for (const article of Object.values(curated.deepdives ?? {})) {
+  add({
+    title: article.title,
+    description: article.why ?? '',
+    type: 'Deep dive / paper',
+    meta: [article.source, article.topic, article.published?.slice(0, 10)].filter(Boolean).join(' · '),
+    url: article.url,
+  });
+}
+
+for (const stories of Object.values(curated.newsDays ?? {})) {
+  for (const story of stories) {
+    add({
+      title: story.title,
+      description: story.why ?? '',
+      type: 'World news',
+      meta: [story.source, story.topic].filter(Boolean).join(' · '),
+      url: story.url,
+    });
+  }
+}
+
+for (const ideas of Object.values(curated.ideaDays ?? {})) {
+  for (const idea of ideas) {
+    add({
+      title: idea.title,
+      description: idea.problem ?? '',
+      type: 'Build idea',
+      meta: 'Signals idea',
+      url: '/ideas',
+      keywords: [idea.firstBuild, idea.mobileFit, idea.validation, ...(idea.evidence ?? []).map((e) => `${e.title} ${e.source}`)].join(' '),
+    });
+    for (const evidence of idea.evidence ?? []) {
+      add({
+        title: evidence.title,
+        description: `Source for the ${idea.title} idea.`,
+        type: 'Idea source',
+        meta: evidence.source ?? 'Source',
+        url: evidence.url,
+        keywords: idea.title,
+      });
+    }
+  }
+}
+
+const description = 'Search Signals for GitHub repositories, projects, engineering articles, papers, world news and build ideas.';
+---
+
+<BaseLayout title="Signals — search" description={description}>
+  <main id="main" class="wrap search-page">
+    <header class="hero">
+      <p class="hero__kicker">Find a thread worth following</p>
+      <h1>Search Signals</h1>
+      <p class="lede">Search the archive for repositories, projects, engineering writing, published papers, world news and ideas to build.</p>
+      <form class="search-form" role="search">
+        <label class="sr-only" for="search-input">Search Signals</label>
+        <input id="search-input" name="q" type="search" placeholder="Try: databases, Swift, observability…" autocomplete="off" />
+        <button type="submit">Search</button>
+      </form>
+    </header>
+
+    <section class="search-results" aria-live="polite" aria-label="Search results">
+      <p class="search-results__summary" id="search-summary">Start with a technology, project, topic, or company.</p>
+      <div id="search-list"></div>
+    </section>
+  </main>
+
+  <script define:vars={{ searchItems }}>
+    const items = searchItems;
+    const form = document.querySelector('.search-form');
+    const input = document.querySelector('#search-input');
+    const summary = document.querySelector('#search-summary');
+    const list = document.querySelector('#search-list');
+
+    const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;',
+    }[char]));
+
+    const render = (rawQuery) => {
+      const query = rawQuery.trim();
+      const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
+      const matches = terms.length === 0 ? [] : items
+        .map((item, index) => {
+          const haystack = [item.title, item.description, item.type, item.meta, item.keywords, item.url].join(' ').toLowerCase();
+          const score = terms.reduce((total, term) => {
+            if (!haystack.includes(term)) return -Infinity;
+            return total + (item.title.toLowerCase().includes(term) ? 5 : 1);
+          }, 0);
+          return { item, index, score };
+        })
+        .filter((result) => Number.isFinite(result.score))
+        .sort((a, b) => b.score - a.score || a.index - b.index)
+        .slice(0, 80)
+        .map(({ item }) => item);
+
+      if (!query) {
+        summary.textContent = `${items.length.toLocaleString()} indexed results across Signals.`;
+        list.innerHTML = '';
+        return;
+      }
+      summary.textContent = matches.length
+        ? `${matches.length.toLocaleString()} result${matches.length === 1 ? '' : 's'} for “${query}”.`
+        : `No results for “${query}”. Try a broader technology or topic.`;
+      list.innerHTML = matches.map((item) => `
+        <article class="search-result">
+          <div class="search-result__top">
+            <span class="search-result__type">${escapeHtml(item.type)}</span>
+            <span class="search-result__meta">${escapeHtml(item.meta)}</span>
+          </div>
+          <h2><a href="${escapeHtml(item.url)}" target="${item.url.startsWith('/') ? '_self' : '_blank'}" rel="${item.url.startsWith('/') ? '' : 'noopener noreferrer'}">${escapeHtml(item.title)}</a></h2>
+          ${item.description ? `<p>${escapeHtml(item.description)}</p>` : ''}
+        </article>
+      `).join('');
+    };
+
+    const params = new URLSearchParams(location.search);
+    input.value = params.get('q') ?? '';
+    render(input.value);
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const url = new URL(location.href);
+      if (input.value.trim()) url.searchParams.set('q', input.value.trim());
+      else url.searchParams.delete('q');
+      history.replaceState(null, '', url);
+      render(input.value);
+    });
+  </script>
+</BaseLayout>

@@ -10,6 +10,13 @@ news and proposes mobile app ideas, storing them in `curated.json`. Every
 public evidence URL is copied from collected source data. If curation fails,
 the last saved brief stays on the site.
 
+## iOS app
+
+`ios/Signals` is a native SwiftUI client for the same daily news, repository
+and app-idea data. Open `ios/Signals/Signals.xcodeproj` in Xcode, select an
+iOS 17+ simulator or device, and run it. See its README for signing and data
+details.
+
 ## How it works
 
 `scripts/refresh-feeds.mjs` runs before `astro build` and writes
