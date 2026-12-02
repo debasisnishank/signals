@@ -291,6 +291,16 @@ h1 {
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
+.search-result__category {
+  padding: 0.16rem 0.45rem;
+  border: 1px solid var(--clr-rule);
+  border-radius: 999px;
+  color: var(--clr-header);
+  font-family: var(--font-section);
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
 .search-result__meta {
   color: var(--clr-muted);
   font-size: 0.75rem;

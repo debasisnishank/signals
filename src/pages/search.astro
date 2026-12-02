@@ -42,6 +42,7 @@ const description = 'AI-assisted search across Signals: GitHub repositories, pro
         <article class="search-result">
           <div class="search-result__top">
             <span class="search-result__type">${escapeHtml(item.type)}</span>
+            <span class="search-result__category">${escapeHtml(item.category || '')}</span>
             <span class="search-result__meta">${escapeHtml(item.meta)}</span>
           </div>
           <h2><a href="${escapeHtml(item.url)}" target="${item.url.startsWith('/') ? '_self' : '_blank'}" rel="${item.url.startsWith('/') ? '' : 'noopener noreferrer'}">${escapeHtml(item.title)}</a></h2>

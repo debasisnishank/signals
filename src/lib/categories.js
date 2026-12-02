@@ -12,6 +12,12 @@ export const CATEGORIES = [
     match: /\b(agents?|agentic|claude code|codex|coding harness|computer use|skills?)\b/i,
   },
   {
+    id: 'industry',
+    label: 'Industry & innovation',
+    match:
+      /\b(industrial|manufactur(?:e|ing)|factory|robot(?:ics|ic)?|plc|cnc|cad|cam|digital twin|automation|scada|mes|warehouse|logistics|supply chain|embedded|microcontroller|arduino|raspberry pi|iot|internet of things|sensor(?:s|ing)?|electronics|semiconductor|aerospace|space(?:flight|craft|[- ]tech)?|satellite(?:s)?|orbital|rocket(?:s|ry)?|launch vehicle|medical device(?:s)?|medtech|healthtech|biomedical|prosthetic|diagnostic device|drone(?:s)?|3d printer|additive manufacturing|deep[- ]tech|frontier tech|research prototype|innovation lab)\b/i,
+  },
+  {
     id: 'ai',
     label: 'AI & models',
     match:
