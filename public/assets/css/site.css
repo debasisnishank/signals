@@ -305,6 +305,7 @@ h1 {
 .search-result h2 a { color: var(--clr-txt); text-decoration: none; }
 .search-result h2 a:hover { color: var(--clr-header); text-decoration: underline; }
 .search-result p { margin: 0.45rem 0 0; color: var(--clr-muted); font-size: 0.92rem; line-height: 1.5; }
+.search-result__reason { color: var(--clr-header) !important; font-family: var(--font-section); font-size: 0.78rem !important; letter-spacing: 0.02em; }
 @media (max-width: 480px) {
   .search-form { align-items: stretch; flex-direction: column; }
 }

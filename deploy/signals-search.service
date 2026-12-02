@@ -1,0 +1,24 @@
+[Unit]
+Description=Signals AI search API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=curator
+Group=curator
+WorkingDirectory=/opt/signals
+Environment=HOME=/home/curator
+Environment=SEARCH_PORT=8788
+Environment=SEARCH_ALLOWED_ORIGIN=https://signals.debasisnishank.com
+ExecStart=/usr/bin/node /opt/signals/scripts/search-server.mjs
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=read-only
+ReadWritePaths=/tmp /opt/signals
+
+[Install]
+WantedBy=multi-user.target
