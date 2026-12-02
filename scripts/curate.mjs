@@ -56,6 +56,7 @@ curated.deepdives ??= {};
 // Articles judged and turned down, so they are not sent again tomorrow.
 curated.deepdiveSkips ??= {};
 curated.newsDays ??= {};
+curated.indiaIndustryDays ??= {};
 curated.ideaDays ??= {};
 
 const daysAgo = (n) => new Date(Date.now() - n * 86400_000).toISOString().slice(0, 10);
@@ -374,6 +375,48 @@ ${numbered(candidates)}
   return `world news: ${candidates.length} candidates, ${selected.length} selected`;
 }
 
+const INDIA_INDUSTRY_TOPICS = ['manufacturing', 'space', 'medical-devices', 'iot', 'innovation', 'policy'];
+async function curateIndiaIndustryNews() {
+  if (curated.indiaIndustryDays[today]?.length) return 'Indian industry news: already curated today';
+  const cutoff = daysAgo(2);
+  const candidates = Object.values(feeds.indiaIndustry?.candidates ?? {})
+    .filter((item) => item.published?.slice(0, 10) >= cutoff)
+    .sort((a, b) => b.published.localeCompare(a.published))
+    .map((item) => ({ item, head: `${item.source} (${item.published.slice(0, 10)}): ${item.title}\nSummary: ${clip(item.summary ?? '', 500)}` }));
+  if (!candidates.length) return 'Indian industry news: no recent candidates';
+
+  await eachLimited(candidates, async (c) => {
+    try { c.context = `Article excerpt: ${await articleText(c.item.url)}`; } catch {}
+  });
+  const { stories } = ask(`Select up to 8 consequential Indian industry stories for a dedicated Signals section.
+Only keep stories clearly connected to India and at least one of: manufacturing, space and aerospace,
+medical devices and medtech, IoT and industrial technology, frontier innovation, or industrial policy.
+Prefer concrete launches, plants, research, investments, regulations and deployments over generic startup
+funding, consumer gadgets, opinion and duplicate coverage. Write one plain sentence on what happened and
+why it matters, at most 220 characters. Do not invent facts beyond the supplied text.
+
+${RULES} Use exactly this shape:
+{"stories":[{"n":<candidate number>,"topic":"<one of ${INDIA_INDUSTRY_TOPICS.join(', ')}>","why":"<sentence>"}]}
+
+${numbered(candidates)}
+`);
+  if (!Array.isArray(stories)) throw new Error('Indian industry news: reply has no stories array');
+  const seen = new Set();
+  const selected = [];
+  for (const story of stories) {
+    const n = Number(story.n) - 1;
+    const c = candidates[n];
+    const why = cleanCopy(story.why, 220);
+    if (!c || seen.has(n) || !INDIA_INDUSTRY_TOPICS.includes(story.topic) || !why) continue;
+    seen.add(n);
+    const { title, url, source, published } = c.item;
+    selected.push({ title, url, source, published, topic: story.topic, why });
+    if (selected.length === 8) break;
+  }
+  if (selected.length) curated.indiaIndustryDays[today] = selected;
+  return `Indian industry news: ${candidates.length} candidates, ${selected.length} selected`;
+}
+
 /* ---------------------------------------------------------------------------
  * 4. App ideas grounded in collected releases, questions and news. The model
  * writes the proposed workflow, but every evidence link is copied from a
@@ -452,7 +495,7 @@ ${numbered(candidates)}
  * Run both, or the one named (`picks` or `deepdives`) for a rerun by hand;
  * one failing does not stop the other.
  * ------------------------------------------------------------------------- */
-const STAGES = { picks: pickDiscoveries, deepdives: judgeDeepDives, news: curateWorldNews, ideas: curateIdeas };
+const STAGES = { picks: pickDiscoveries, deepdives: judgeDeepDives, news: curateWorldNews, india: curateIndiaIndustryNews, ideas: curateIdeas };
 const only = process.argv[2];
 if (only && !STAGES[only]) {
   console.error(`curate: unknown stage "${only}"; expected ${Object.keys(STAGES).join(' or ')}`);
@@ -475,6 +518,7 @@ for (const stage of stages) {
 curated.picks = Object.fromEntries(Object.entries(curated.picks).filter(([, v]) => v.pickedOn >= daysAgo(KEEP_DAYS)));
 curated.deepdiveSkips = Object.fromEntries(Object.entries(curated.deepdiveSkips).filter(([, d]) => d >= daysAgo(30)));
 curated.newsDays = Object.fromEntries(Object.entries(curated.newsDays).filter(([day]) => day >= daysAgo(14)));
+curated.indiaIndustryDays = Object.fromEntries(Object.entries(curated.indiaIndustryDays).filter(([day]) => day >= daysAgo(14)));
 curated.ideaDays = Object.fromEntries(Object.entries(curated.ideaDays).filter(([day]) => day >= daysAgo(30)));
 
 // Only write when something changed, so a quiet day makes no commit.

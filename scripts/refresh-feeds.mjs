@@ -378,6 +378,18 @@ const WORLD_HOSTS = new Set([
 ]);
 const WORLD_WINDOW_DAYS = 3;
 
+// Indian industrial news: manufacturing, space, medical devices, IoT and
+// frontier innovation. Kept separate from the global brief so the news page
+// can give India its own useful section.
+const INDIA_INDUSTRY_FEEDS = [
+  ['ET Manufacturing', 'https://manufacturing.economictimes.indiatimes.com/rss/industry'],
+  ['Inc42', 'https://inc42.com/buzz/feed/'],
+  ['The Hindu Business', 'https://www.thehindu.com/business/Industry/feeder/default.rss'],
+];
+const INDIA_INDUSTRY_HOSTS = new Set([
+  'manufacturing.economictimes.indiatimes.com', 'inc42.com', 'thehindu.com',
+]);
+
 function isPublisherUrl(value) {
   try {
     const url = new URL(value);
@@ -399,6 +411,28 @@ async function fetchWorldNews() {
       }
     } catch (err) {
       warn(`${source} news feed failed (${err.message}); other publishers still count.`);
+    }
+  }));
+  return found.sort((a, b) => b.published.localeCompare(a.published));
+}
+
+async function fetchIndiaIndustryNews() {
+  const cutoff = Date.now() - WORLD_WINDOW_DAYS * 86400_000;
+  const found = [];
+  await Promise.all(INDIA_INDUSTRY_FEEDS.map(async ([source, url]) => {
+    try {
+      const res = await fetch(url, { ...FEED_HEADERS, signal: AbortSignal.timeout(15_000) });
+      if (!res.ok) throw new Error(`${res.status}`);
+      for (const item of parseFeed(await res.text()).slice(0, 16)) {
+        try {
+          const host = new URL(item.url).hostname.replace(/^www\./, '');
+          if (item.title && INDIA_INDUSTRY_HOSTS.has(host) && item.published && Date.parse(item.published) > cutoff) {
+            found.push({ source, region: 'India', section: 'industry', ...item });
+          }
+        } catch {}
+      }
+    } catch (err) {
+      warn(`${source} India industry feed failed (${err.message}); other sources still count.`);
     }
   }));
   return found.sort((a, b) => b.published.localeCompare(a.published));
@@ -594,6 +628,12 @@ const worldCandidates = Object.fromEntries(Object.entries(cache.world?.candidate
 for (const item of worldNews) worldCandidates[normUrl(item.url)] ??= item;
 cache.world = { fetchedAt: worldNews.length ? now : cache.world?.fetchedAt ?? null, candidates: worldCandidates };
 
+const indiaIndustryNews = await collect('Indian industry news', fetchIndiaIndustryNews);
+const indiaIndustryCandidates = Object.fromEntries(Object.entries(cache.indiaIndustry?.candidates ?? {})
+  .filter(([, item]) => item.published >= worldCutoff));
+for (const item of indiaIndustryNews) indiaIndustryCandidates[normUrl(item.url)] ??= item;
+cache.indiaIndustry = { fetchedAt: indiaIndustryNews.length ? now : cache.indiaIndustry?.fetchedAt ?? null, candidates: indiaIndustryCandidates };
+
 const asks = await collect('ask hn', fetchAskHN);
 const askCandidates = Object.fromEntries(Object.entries(cache.asks?.candidates ?? {})
   .filter(([, item]) => item.created >= worldCutoff));
@@ -606,7 +646,7 @@ const launchCandidates = Object.fromEntries(Object.entries(cache.launches?.candi
   .filter(([, item]) => item.published >= launchCutoff));
 for (const item of launches) launchCandidates[normUrl(item.url)] ??= item;
 cache.launches = { fetchedAt: launches.length ? now : cache.launches?.fetchedAt ?? null, candidates: launchCandidates };
-console.log(`  ok  idea and news pool: ${Object.keys(worldCandidates).length} article(s), ${Object.keys(askCandidates).length} Ask HN thread(s), ${Object.keys(launchCandidates).length} Product Hunt launch(es)`);
+console.log(`  ok  idea and news pool: ${Object.keys(worldCandidates).length} world article(s), ${Object.keys(indiaIndustryCandidates).length} India industry article(s), ${Object.keys(askCandidates).length} Ask HN thread(s), ${Object.keys(launchCandidates).length} Product Hunt launch(es)`);
 
 // CI owns this file: it commits the refreshed cache back after every run, so a
 // local build that also wrote it would conflict on the next pull for no gain —
