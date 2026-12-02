@@ -382,6 +382,7 @@ async function curateIndiaIndustryNews() {
   const candidates = Object.values(feeds.indiaIndustry?.candidates ?? {})
     .filter((item) => item.published?.slice(0, 10) >= cutoff)
     .sort((a, b) => b.published.localeCompare(a.published))
+    .slice(0, 24)
     .map((item) => ({ item, head: `${item.source} (${item.published.slice(0, 10)}): ${item.title}\nSummary: ${clip(item.summary ?? '', 500)}` }));
   if (!candidates.length) return 'Indian industry news: no recent candidates';
 
