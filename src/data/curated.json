@@ -795,9 +795,29 @@
     "https://news.ycombinator.com/item?id=50682132": {
       "why": "Preserves early-web pages recovered from CD-ROMs and browser caches rather than crawls, holding material that predates or was missed by the Wayback Machine.",
       "pickedOn": "2026-12-01"
+    },
+    "pithings/unkernel": {
+      "why": "Real kernel code compiled to wasm with its own MMU, so unmodified Alpine/Debian aarch64 binaries get Linux's own syscall and scheduling behavior, not emulation.",
+      "pickedOn": "2026-12-03"
+    },
+    "AFK-surf/xnulinux": {
+      "why": "Runs Apple's actual XNU as a loadable module inside a stock arm64 Linux kernel with no hypervisor, so macOS and Linux processes share the same CPUs.",
+      "pickedOn": "2026-12-03"
+    },
+    "https://news.ycombinator.com/item?id=50701857": {
+      "why": "Unlike tar/zip it adds commit history, dedup, random access and FUSE mounting, and ships working CLI, GUI and network copy now, though the format is young.",
+      "pickedOn": "2026-12-03"
+    },
+    "https://news.ycombinator.com/item?id=50703504": {
+      "why": "Reverse-engineered Fujifilm protocol spec plus Swift SDK, CLI and MCP server; read-only opcode allowlist and verified pre-write backups make it safe on real hardware.",
+      "pickedOn": "2026-12-03"
+    },
+    "https://news.ycombinator.com/item?id=50724245": {
+      "why": "Steers model behavior with contrastive prompts and scorers instead of fine-tuning, so editing a local LLM fits on one gaming PC; the README flag is a maintainership fork.",
+      "pickedOn": "2026-12-03"
     }
   },
-  "updatedAt": "2026-12-01T06:36:36.160Z",
+  "updatedAt": "2026-12-03T06:35:57.803Z",
   "deepdives": {
     "https://blog.cloudflare.com/voidzero-update": {
       "title": "Four months of VoidZero at Cloudflare: making the open-source JavaScript toolchain faster for all humans and agents",
@@ -2138,6 +2158,34 @@
       "topic": "performance",
       "why": "Shows encoding a UTF-8 validation DFA as a shift table for branchless, parallelizable parsing, benchmarked against simdutf and Höhrmann.",
       "pickedOn": "2026-12-01"
+    },
+    "https://www.cdn77.com/blog/debugging-nginx-linux-contribution": {
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "source": "Lobsters",
+      "published": "2026-11-30T15:52:24.601Z",
+      "discussion": "https://lobste.rs/s/5tvkbt/uncovering_hidden_tcp_throttling_linux",
+      "topic": "performance",
+      "why": "A CDN team traces intermittent download-speed collapses to hidden TCP throttling in the Linux kernel, showing how to isolate a subtle throughput bug that resists the usual suspects.",
+      "pickedOn": "2026-12-03"
+    },
+    "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review": {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "GitHub",
+      "published": "2026-11-30T17:30:00.000Z",
+      "topic": "architecture",
+      "why": "Explains why ensembles of smaller independent AI reviewers beat a single stronger reviewer, and how to merge their findings into one low-noise review under latency and cost limits.",
+      "pickedOn": "2026-12-03"
+    },
+    "http://brooker.co.za/blog/2026/11/30/correctness.html": {
+      "title": "A Correctness Approach for Modern Systems Software",
+      "url": "http://brooker.co.za/blog/2026/11/30/correctness.html",
+      "source": "Marc Brooker",
+      "published": "2026-11-30T00:00:00.000Z",
+      "topic": "distributed",
+      "why": "Argues for a concrete correctness approach to shipping high-quality systems software, covering how testing and review should change as more code is agent-written.",
+      "pickedOn": "2026-12-03"
     }
   },
   "deepdiveSkips": {
@@ -2216,7 +2264,18 @@
     "https://www.marginalia.nu/log/a_141_marginalia_update": "2026-11-26",
     "https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release": "2026-11-27",
     "https://aphyr.com/posts/431-cumulative-measurement-error": "2026-11-30",
-    "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4": "2026-12-01"
+    "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4": "2026-12-01",
+    "https://blog.cloudflare.com/pq-is-still-safe": "2026-12-03",
+    "https://shopify.engineering/webmcp": "2026-12-03",
+    "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": "2026-12-03",
+    "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai": "2026-12-03",
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization": "2026-12-03",
+    "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want": "2026-12-03",
+    "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together": "2026-12-03",
+    "https://aphyr.com/posts/432-rip-kovacs": "2026-12-03",
+    "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4": "2026-12-03",
+    "https://www.figma.com/blog/australia-team-collaboration-ai-adoption": "2026-12-03",
+    "https://dunin.dundns.eu": "2026-12-03"
   },
   "newsDays": {
     "2026-11-19": [
@@ -3076,6 +3135,72 @@
         "topic": "business",
         "why": "Taiwan's Gigabyte said AI servers found in China were traced to a Malaysian customer, as scrutiny grows over restricted Nvidia chips being diverted."
       }
+    ],
+    "2026-12-03": [
+      {
+        "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+        "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+        "source": "TechCrunch",
+        "published": "2026-12-02T13:01:50.000Z",
+        "topic": "business",
+        "why": "Jio Platforms and Accenture will each commit $240M to a $480M joint venture building AI products for enterprise operations in the US and Europe, with operations expected by 2027."
+      },
+      {
+        "title": "You can now hail a robotaxi through Uber in Las Vegas",
+        "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+        "source": "Ars Technica",
+        "published": "2026-12-02T13:00:22.000Z",
+        "topic": "business",
+        "why": "Motional, majority-owned by Hyundai, launched a fully driverless robotaxi service in Las Vegas through Uber, joining Zoox and Waymo vehicles already operating in the city."
+      },
+      {
+        "title": "Universal Credit back online six days after cyber attack hit DWP",
+        "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-02T12:07:00.000Z",
+        "topic": "security",
+        "why": "The UK's Universal Credit platform came back online six days after a cyberattack took down DWP benefit and pension systems, though identity checks for new claims remain manual."
+      },
+      {
+        "title": "Capita pensions fiasco leaves nearly 100,000 waiting until 2029 for benefit options",
+        "url": "https://www.theregister.com/public-sector/2026/12/02/capita-pensions-fiasco-leaves-nearly-100000-waiting-until-2029-for-benefit-options/5313739",
+        "source": "The Register",
+        "published": "2026-12-02T11:46:00.000Z",
+        "topic": "policy",
+        "why": "Nearly 100,000 UK civil service pension members may wait until August 2029 for benefit options correcting unlawful age discrimination, over two years past the previous target."
+      },
+      {
+        "title": "Windows updates trigger false firewall alarms and garble Autodesk downloads",
+        "url": "https://www.theregister.com/os-platforms/2026/12/02/windows-updates-trigger-false-firewall-alarms-and-garble-autodesk-downloads/5313924",
+        "source": "The Register",
+        "published": "2026-12-02T11:08:00.000Z",
+        "topic": "software",
+        "why": "Microsoft confirmed a Windows preview update triggers false firewall startup errors and Group Policy export failures, plus a separate bug corrupting files downloaded via Autodesk Desktop Connector."
+      },
+      {
+        "title": "Google sued by parents to bar Gemini AI tools from classrooms",
+        "url": "https://www.thehindu.com/sci-tech/technology/google-sued-by-parents-to-bar-gemini-ai-tools-from-classrooms/article71767708.ece",
+        "source": "The Hindu",
+        "published": "2026-12-02T09:05:24.000Z",
+        "topic": "policy",
+        "why": "Parents sued Google in Texas federal court to remove Gemini from classroom products, alleging the chatbot harms students' critical thinking and gives Google an edge in the AI race."
+      },
+      {
+        "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-02T07:15:18.000Z",
+        "topic": "science",
+        "why": "The Clay Mathematics Institute says it has not decided whether Levent Alpöge can claim the $1M Riemann hypothesis prize, since he solved it using an unreleased version of Anthropic's Claude."
+      },
+      {
+        "title": "The Download: AI’s impacts on cryptography and medicine",
+        "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-01T13:10:00.000Z",
+        "topic": "ai",
+        "why": "Anthropic published cryptography findings on lattice-based schemes used for post-quantum security, suggesting no immediate risk but raising long-term questions about some algorithms' strength."
+      }
     ]
   },
   "ideaDays": {
@@ -3813,6 +3938,132 @@
             "source": "Ask HN"
           }
         ]
+      }
+    ],
+    "2026-12-03": [
+      {
+        "title": "TetherTag",
+        "problem": "Fujifilm X-series shooters lose GPS location on their photos because the official camera app's Bluetooth geotagging is unreliable and drops the link in the field.",
+        "firstBuild": "An iOS/Android app that pairs to the camera over BLE, keeps a timestamped GPS track on the phone, and writes coordinates into transferred JPEGs, with a one-tap import of the last N shots over the camera's WiFi.",
+        "mobileFit": "The phone is already the camera's GPS source and WiFi peer, so pairing, background location tracking and immediate transfer happen on the device the shooter is already holding.",
+        "validation": "Ask ten X-series owners who shoot travel whether they currently geotag manually or have given up, and whether they would pay for a geotag log that survives a dropped connection.",
+        "evidence": [
+          {
+            "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+            "url": "https://news.ycombinator.com/item?id=50703504",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "KeyFollow",
+        "problem": "Piano learners practicing on a real acoustic piano get no feedback on wrong notes unless a teacher is in the room, so mistakes get drilled in between lessons.",
+        "firstBuild": "Import a MIDI file, play it at a reduced tempo, use the phone mic to detect note onsets and pitches, and highlight the current note plus flag notes that were missed or wrong.",
+        "mobileFit": "The phone's mic and speaker sit on the music stand, making it the only device that can listen to an acoustic piano and show live feedback without extra hardware.",
+        "validation": "Ask piano teachers whether mic-based note detection is accurate enough on an acoustic upright to assign as homework, and what error rate they would tolerate.",
+        "evidence": [
+          {
+            "title": "Web app to practice piano from a MIDI file",
+            "url": "https://news.ycombinator.com/item?id=50699112",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "AppTrail",
+        "problem": "Android users on metered plans cannot tell which installed apps are quietly using background data or contacting tracking domains.",
+        "firstBuild": "An Android app using a local VpnService that logs DNS and connection attempts per app, then shows a weekly per-app data and destination report with trackers flagged.",
+        "mobileFit": "Only an on-device VPN can observe other apps' traffic without root, and the report is useful exactly where the data limit is felt.",
+        "validation": "Ask Android users who suspect background data drain whether a per-app destination report would change which apps they keep installed.",
+        "evidence": [
+          {
+            "title": "Fireling",
+            "url": "https://www.producthunt.com/products/fireling",
+            "source": "Product Hunt"
+          }
+        ]
+      },
+      {
+        "title": "EventLedger",
+        "problem": "Retail traders active on both a brokerage and a crypto wallet have no single, tamper-evident record of what they did, so monthly reconciliation is manual spreadsheet work.",
+        "firstBuild": "Import a brokerage CSV and a wallet address, normalize both into one line per event (who, action, asset, time) with a hash chain, and provide a verify command that detects edited rows.",
+        "mobileFit": "The phone is where trade and wallet alerts arrive, making it the natural place to append events as they happen and share a verifiable export with an accountant.",
+        "validation": "Ask traders using two or more venues whether they reconcile by hand each month and whether they would trust a record they can re-verify on their own phone.",
+        "evidence": [
+          {
+            "title": "Wangdev0/ebti",
+            "url": "https://github.com/Wangdev0/ebti",
+            "source": "GitHub"
+          }
+        ]
+      }
+    ]
+  },
+  "indiaIndustryDays": {
+    "2026-12-03": [
+      {
+        "title": "Paper industry seeks 5% GST, higher import duty as margins come under pressure",
+        "url": "https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-02T13:09:13.000Z",
+        "topic": "policy",
+        "why": "Paper mills want a flat 5% GST and higher import duties, arguing imports have nearly doubled since 2021-22 and the current duty structure locks up working capital."
+      },
+      {
+        "title": "Accenture, Jio to invest $480 million in 50:50 AI joint venture",
+        "url": "https://www.thehindu.com/business/Industry/accenture-jio-to-invest-480-million-in-5050-ai-joint-venture/article71768926.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-02T11:56:56.000Z",
+        "topic": "innovation",
+        "why": "Accenture and Jio will each commit $240 million to a 50:50 venture building AI-run enterprise operations, targeting telecom, retail and energy customers abroad from 2027."
+      },
+      {
+        "title": "US Under Secy Helberg to visit India to advance Pax Silica, deepen economic ties",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/us-under-secy-helberg-to-visit-india-to-advance-pax-silica-deepen-economic-ties/136371154",
+        "source": "ET Manufacturing",
+        "published": "2026-12-02T11:07:28.000Z",
+        "topic": "policy",
+        "why": "A US official is visiting to advance Pax Silica, a semiconductors, AI and critical minerals supply-chain initiative launched at India's AI Impact Summit, deepening tech ties."
+      },
+      {
+        "title": "Nepal seeks greater access to India's supply chains, wants to emerge as manufacturing hub: FM Khanal",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/nepal-seeks-greater-access-to-indias-supply-chains-wants-to-emerge-as-manufacturing-hub-fm-khanal/136366293",
+        "source": "ET Manufacturing",
+        "published": "2026-12-02T08:45:21.000Z",
+        "topic": "policy",
+        "why": "Nepal is seeking a comprehensive economic agreement with India to plug into Indian supply chains and build up its own manufacturing base, its finance minister said."
+      },
+      {
+        "title": "Tata Steel scraps contract manufacturing agreement with SG Tech Engineering",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/tata-steel-scraps-contract-manufacturing-agreement-with-sg-tech-engineering/136364985",
+        "source": "ET Manufacturing",
+        "published": "2026-12-02T07:47:33.000Z",
+        "topic": "manufacturing",
+        "why": "Tata Steel cancelled its SG Tech contract-manufacturing MoU and cut its planned APL Apollo promoter stake purchase to about 16%, dropping sales of Tata Steel Colors and its tubes business."
+      },
+      {
+        "title": "DHL Supply Chain launches EV, battery logistics network across India",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/dhl-supply-chain-launches-ev-battery-logistics-network-across-india/136364591",
+        "source": "ET Manufacturing",
+        "published": "2026-12-02T07:35:49.000Z",
+        "topic": "manufacturing",
+        "why": "DHL Supply Chain launched an EV and battery logistics network across seven Indian hubs, part of its plan to invest about €1 billion in India by 2030."
+      },
+      {
+        "title": "HyVision System keen to expand manufacturing facility in Doddaballapura: Minister M B Patil",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/hyvision-system-keen-to-expand-manufacturing-facility-in-doddaballapura-minister-m-b-patil/136364297",
+        "source": "ET Manufacturing",
+        "published": "2026-12-02T07:30:10.000Z",
+        "topic": "medical-devices",
+        "why": "South Korea's HyVision wants to expand its Doddaballapura vision-inspection plant, while Karnataka asked diagnostics firm SD Biosensor to set up a new manufacturing unit in the state."
+      },
+      {
+        "title": "India, US to wrap up three-day talks on first phase of proposed trade pact today",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-us-to-wrap-up-three-day-talks-on-first-phase-of-proposed-trade-pact-today/136362739",
+        "source": "ET Manufacturing",
+        "published": "2026-12-02T06:45:18.000Z",
+        "topic": "policy",
+        "why": "India and the US wrapped up three days of talks on the first phase of a bilateral trade agreement, as Washington proposed tariffs of up to 25% on Indian imports."
       }
     ]
   }
