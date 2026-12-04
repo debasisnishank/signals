@@ -815,9 +815,29 @@
     "https://news.ycombinator.com/item?id=50724245": {
       "why": "Steers model behavior with contrastive prompts and scorers instead of fine-tuning, so editing a local LLM fits on one gaming PC; the README flag is a maintainership fork.",
       "pickedOn": "2026-12-03"
+    },
+    "Wangdev0/ebti": {
+      "why": "Normalizes Solana, Robinhood Chain and brokerage files into one canonical record keyed by a content hash, so the verify command catches edited rows; the demo runs today.",
+      "pickedOn": "2026-12-04"
+    },
+    "antfu/img-auto-parallax": {
+      "why": "Estimates depth on the device via WebGPU to drive parallax and tilt from a plain img, and falls back to WebGL with a supplied depth map, so it degrades gracefully.",
+      "pickedOn": "2026-12-04"
+    },
+    "https://news.ycombinator.com/item?id=50715415": {
+      "why": "Ships as one Go binary rather than a proxy stack, unifying provider dialects with per-request budgets, rate limits and guardrails; already in production use.",
+      "pickedOn": "2026-12-04"
+    },
+    "https://news.ycombinator.com/item?id=50701582": {
+      "why": "Uses Apple's on-device speech plus a small local language model to strip fillers, keeping cleanup private; still an early, English-only iPhone project.",
+      "pickedOn": "2026-12-04"
+    },
+    "https://news.ycombinator.com/item?id=50733083": {
+      "why": "Official Laravel port bringing its ORM, migrations, queues and jobs to idiomatic Go, giving Go web apps PHP-style scaffolding instead of assembling libraries.",
+      "pickedOn": "2026-12-04"
     }
   },
-  "updatedAt": "2026-12-03T06:35:57.803Z",
+  "updatedAt": "2026-12-04T06:35:14.682Z",
   "deepdives": {
     "https://blog.cloudflare.com/voidzero-update": {
       "title": "Four months of VoidZero at Cloudflare: making the open-source JavaScript toolchain faster for all humans and agents",
@@ -2186,6 +2206,25 @@
       "topic": "distributed",
       "why": "Argues for a concrete correctness approach to shipping high-quality systems software, covering how testing and review should change as more code is agent-written.",
       "pickedOn": "2026-12-03"
+    },
+    "https://shopify.engineering/treewalker": {
+      "title": "TreeWalker: Avoiding redundant work across rows and trees",
+      "url": "https://shopify.engineering/treewalker",
+      "source": "Shopify",
+      "published": "2026-12-02T14:22:05.000Z",
+      "topic": "performance",
+      "why": "Shows how a Rust inference engine reuses tree-ensemble decisions across related rows, scoring delivery predictions 3.96x faster within a tight checkout latency budget.",
+      "pickedOn": "2026-12-04"
+    },
+    "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop": {
+      "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "source": "Lobsters",
+      "published": "2026-12-03T03:49:09.841Z",
+      "discussion": "https://lobste.rs/s/cytisv/solving_1_billion_concurrent",
+      "topic": "infrastructure",
+      "why": "Explores what it takes to hold a billion concurrent connections, tracing the C10k-to-C10M history and the real limits on connection scale.",
+      "pickedOn": "2026-12-04"
     }
   },
   "deepdiveSkips": {
@@ -2275,75 +2314,16 @@
     "https://aphyr.com/posts/432-rip-kovacs": "2026-12-03",
     "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4": "2026-12-03",
     "https://www.figma.com/blog/australia-team-collaboration-ai-adoption": "2026-12-03",
-    "https://dunin.dundns.eu": "2026-12-03"
+    "https://dunin.dundns.eu": "2026-12-03",
+    "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program": "2026-12-04",
+    "https://blog.cloudflare.com/varlock-joins-cloudflare": "2026-12-04",
+    "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform": "2026-12-04",
+    "https://shopify.engineering/bfcm-skate-game": "2026-12-04",
+    "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": "2026-12-04",
+    "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0": "2026-12-04",
+    "https://sadservers.com/advent2026": "2026-12-04"
   },
   "newsDays": {
-    "2026-11-19": [
-      {
-        "title": "Anthropic raises $81bn in record-breaking stock market debut",
-        "url": "https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-11-19T15:58:58.000Z",
-        "topic": "business",
-        "why": "Anthropic raised a record $81bn in its stock market debut, pricing shares at $83 and valuing the five-year-old AI company at about $1.5 trillion, a major test for the AI sector."
-      },
-      {
-        "title": "Meta’s AI agent Muse is mixing up conversations and exposing private data, report says",
-        "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-        "source": "TechCrunch",
-        "published": "2026-11-19T17:38:40.000Z",
-        "topic": "security",
-        "why": "A Reuters report says Meta's AI agent Muse mixed up conversations across accounts, surfacing other users' bank balances and private messages, raising concerns about its handling of personal data."
-      },
-      {
-        "title": "Europe's biggest gas supplier battling cyberattack – with no timeline for recovery",
-        "url": "https://www.theregister.com/cyber-crime/2026/11/19/europes-biggest-gas-supplier-battling-cyberattack-with-no-timeline-for-recovery/5311026",
-        "source": "The Register",
-        "published": "2026-11-19T15:37:00.000Z",
-        "topic": "security",
-        "why": "Norwegian energy giant Equinor, Europe's largest gas supplier, is battling an ongoing cyberattack on its IT systems, though it says oil and gas production remains unaffected."
-      },
-      {
-        "title": "How U.S. controls flow of advanced tech, chip, and compute to China | Explained",
-        "url": "https://www.thehindu.com/sci-tech/technology/how-us-controls-flow-of-advanced-tech-chip-and-compute-to-china-explained/article71721133.ece",
-        "source": "The Hindu",
-        "published": "2026-11-19T15:42:46.000Z",
-        "topic": "policy",
-        "why": "The US Commerce Department barred data centre operators abroad using advanced American AI chips from providing cloud services in two dozen countries, including China, Iran and Russia."
-      },
-      {
-        "title": "Google will launch Android app verification requirement globally in January 2027",
-        "url": "https://arstechnica.com/gadgets/2026/11/google-will-launch-android-app-verification-requirement-globally-in-january-2027/",
-        "source": "Ars Technica",
-        "published": "2026-11-19T18:00:33.000Z",
-        "topic": "software",
-        "why": "Google will require Android app verification globally starting January 2027, saying almost all developers have already gotten on board with the program."
-      },
-      {
-        "title": "A human liver has been kept alive outside the body for a record seven weeks",
-        "url": "https://www.technologyreview.com/2026/11/19/1148934/a-human-liver-has-been-kept-alive-outside-the-body-for-seven-weeks-setting-a-record/",
-        "source": "MIT Technology Review",
-        "published": "2026-11-19T12:00:00.000Z",
-        "topic": "science",
-        "why": "Australian researchers kept a human liver alive outside the body on an automated perfusion system for seven weeks, smashing the previous record of about two weeks."
-      },
-      {
-        "title": "NAND prices tipped to fall as Chinese cloud giants cut SSD orders",
-        "url": "https://www.theregister.com/systems/2026/11/19/nand-prices-tipped-to-fall-as-chinese-cloud-giants-cut-ssd-orders/5311116",
-        "source": "The Register",
-        "published": "2026-11-19T17:02:00.000Z",
-        "topic": "hardware",
-        "why": "TrendForce says Chinese cloud providers are cutting enterprise SSD orders, pushing the NAND flash market toward oversupply and falling contract prices from early 2027."
-      },
-      {
-        "title": "Google gives Gemini the ability to use your Mac for you",
-        "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-        "source": "TechCrunch",
-        "published": "2026-11-19T18:09:11.000Z",
-        "topic": "ai",
-        "why": "Google added an AI agent to Gemini on the Mac that can organize files, fill out forms and tackle multistep workflows on the user's behalf."
-      }
-    ],
     "2026-11-20": [
       {
         "title": "Anthropic raises $81bn in record-breaking stock market debut",
@@ -3201,6 +3181,72 @@
         "topic": "ai",
         "why": "Anthropic published cryptography findings on lattice-based schemes used for post-quantum security, suggesting no immediate risk but raising long-term questions about some algorithms' strength."
       }
+    ],
+    "2026-12-04": [
+      {
+        "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-03T05:14:35.000Z",
+        "topic": "ai",
+        "why": "Nvidia CEO Jensen Huang told a US Senate hearing that advanced Nvidia chips had been illegally diverted to China, a first admission with national security and AI-supply implications."
+      },
+      {
+        "title": "Anthropic, others support U.S. post-quantum encryption guidance",
+        "url": "https://www.thehindu.com/sci-tech/technology/anthropic-others-support-us-post-quantum-encryption-guidance/article71771892.ece",
+        "source": "The Hindu",
+        "published": "2026-12-03T05:12:17.000Z",
+        "topic": "security",
+        "why": "Anthropic, Amazon, OpenAI, Google, Microsoft and three other US tech firms jointly backed NSA guidance urging operators of national security systems to move to quantum-resistant encryption."
+      },
+      {
+        "title": "EU ban on sexualised AI deepfakes kicks in",
+        "url": "https://www.thehindu.com/sci-tech/technology/eu-ban-on-sexualised-ai-deepfakes-kicks-in/article71771770.ece",
+        "source": "The Hindu",
+        "published": "2026-12-03T04:49:58.000Z",
+        "topic": "policy",
+        "why": "An EU ban on AI 'nudifier' deepfake systems took effect, and the European Commission demanded Apple, Google and Meta explain how they police such apps under the DSA."
+      },
+      {
+        "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+        "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-03T00:52:38.000Z",
+        "topic": "security",
+        "why": "The UK plans to bar hospitals, schools and critical infrastructure from paying ransomware or extortion demands, with fines or sanctions for those that do, a world-first enforcement attempt."
+      },
+      {
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "source": "TechCrunch",
+        "published": "2026-12-03T02:10:36.000Z",
+        "topic": "business",
+        "why": "OpenAI reversed its planned cut-off of Cursor's model access, announcing a new agreement with SpaceX that keeps OpenAI models in Grok Build and expands Astra access to more developers."
+      },
+      {
+        "title": "Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
+        "source": "The Register",
+        "published": "2026-12-03T00:35:26.000Z",
+        "topic": "software",
+        "why": "Canva cut some AI costs about 85 percent by renting GPUs by the hour and running a custom Qwen3.5-4B model instead of paying per-token frontier model fees for image review."
+      },
+      {
+        "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+        "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+        "source": "TechCrunch",
+        "published": "2026-12-02T22:44:41.000Z",
+        "topic": "hardware",
+        "why": "Apple retail stores reportedly face shortages of replacement screens and parts for the iPhone Duo, even as the $2,000 foldable sells strongly despite cracked-screen complaints."
+      },
+      {
+        "title": "How renewables can work together for cheaper power",
+        "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-02T17:01:00.000Z",
+        "topic": "science",
+        "why": "An Ember analysis found pairing wind and solar, whose output peaks at different times, can make a cheaper and more reliable grid, though storage and backup costs still limit full reliance."
+      }
     ]
   },
   "ideaDays": {
@@ -3997,6 +4043,64 @@
           }
         ]
       }
+    ],
+    "2026-12-04": [
+      {
+        "title": "PlanPin",
+        "problem": "Field engineers and contractors cannot reliably open and annotate multi-hundred-megabyte CAD drawing PDFs on a phone, especially offline, so site issues get photographed separately and lose their location on the sheet.",
+        "firstBuild": "An iOS/Android app that imports one drawing set, pre-renders tiled previews in the background, supports GPU pinch-zoom and offline viewing, and lets a user drop photo-plus-note pins on a sheet and export a marked-up PDF.",
+        "mobileFit": "The phone is already the camera and the only connected device at a job site, so capture, location on the drawing, and offline review belong in one hand.",
+        "validation": "Ask site engineers and inspectors to show the last large drawing PDF they opened on a phone and what failed, then ask whether they would pre-load a set before a visit if pinning worked offline.",
+        "evidence": [
+          {
+            "title": "Pryzmera – Fast PDF viewer fully rendering on the GPU",
+            "url": "https://news.ycombinator.com/item?id=50730306",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "TakeSplit",
+        "problem": "Bands and solo musicians record rehearsals on a phone but end up with one muddy mix, so they cannot isolate a part to hear what went wrong or share a clean practice track.",
+        "firstBuild": "A phone app that records a rehearsal, runs on-device source separation into four stems, and offers a simple solo/mute mixer with per-stem export, with no account or cloud upload.",
+        "mobileFit": "The phone is the recorder in the room and the playback device in the car or practice room, so separation and review happen where the recording was made.",
+        "validation": "Ask several bands to record one rehearsal and say whether per-instrument stems from a single phone mic are useful enough to change how they practice.",
+        "evidence": [
+          {
+            "title": "Open-source guitar practice studio with stem extraction and NAM rigs",
+            "url": "https://news.ycombinator.com/item?id=50735795",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "BenchRecord",
+        "problem": "Phone repair handoffs have no shared record of existing cracks, dents, or replaced parts, so customers and shops argue later about damage that was already there.",
+        "firstBuild": "A guided two-minute inspection flow that prompts for angles, captures photos/video and device model/battery/serial info, hashes the files with a timestamp, and exports a PDF intake report the customer and shop both keep.",
+        "mobileFit": "The inspection happens at the counter with the phone in hand, and the same device can read its own hardware identifiers while the camera records condition.",
+        "validation": "Ask independent repair shops whether they would run a standardized intake capture and pay for a report both sides keep, and what they currently use instead.",
+        "evidence": [
+          {
+            "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+            "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+            "source": "TechCrunch"
+          }
+        ]
+      },
+      {
+        "title": "FirstHour",
+        "problem": "Small hospitals, schools, and clinics keep ransomware plans in a binder or wiki that is unreachable once the network and file shares are encrypted, so the first hour is improvised.",
+        "firstBuild": "An offline mobile kit with a role-based first-60-minutes checklist, a call tree, a timestamped photo/evidence log, and an exported incident timeline, with organization setup done once on the device.",
+        "mobileFit": "When internal systems are down, a charged phone on cellular is the remaining channel for coordination and evidence, and it can be carried between rooms.",
+        "validation": "Ask school and clinic IT leads to walk through their current ransomware plan with the network assumed down, then ask whether they would keep a phone-based first-hour checklist and test it twice a year.",
+        "evidence": [
+          {
+            "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+            "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Technology"
+          }
+        ]
+      }
     ]
   },
   "indiaIndustryDays": {
@@ -4064,6 +4168,72 @@
         "published": "2026-12-02T06:45:18.000Z",
         "topic": "policy",
         "why": "India and the US wrapped up three days of talks on the first phase of a bilateral trade agreement, as Washington proposed tariffs of up to 25% on Indian imports."
+      }
+    ],
+    "2026-12-04": [
+      {
+        "title": "Honda launches first India-made electric SUV, says a variety of powertrains on anvil",
+        "url": "https://www.thehindu.com/business/Industry/honda-launches-first-india-made-electric-suv-says-a-variety-of-powertrains-on-anvil/article71769519.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-02T15:12:31.000Z",
+        "topic": "manufacturing",
+        "why": "Honda launched its first India-made electric SUV, the ALPHA, built at its Rajasthan plant, making India the third country outside Japan and China to manufacture Honda EVs."
+      },
+      {
+        "title": "Nupur Recyclers plans ₹70 crore investment in 6,000-tonne LFP battery recycling plant in Haryana",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/nupur-recyclers-plans-70-crore-investment-in-6000-tonne-lfp-battery-recycling-plant-in-haryana/136378385",
+        "source": "ET Manufacturing",
+        "published": "2026-12-02T14:05:35.000Z",
+        "topic": "manufacturing",
+        "why": "Nupur Recyclers will invest ₹70 crore in a 6,000-tonne-a-year LFP battery recycling plant in Haryana, recovering lithium carbonate and other critical metals from end-of-life batteries."
+      },
+      {
+        "title": "₹500-crore critical mineral parks: Andhra Pradesh land acquisition nears completion, Odisha next",
+        "url": "https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-02T16:07:51.000Z",
+        "topic": "manufacturing",
+        "why": "Land acquisition for Andhra Pradesh's critical mineral processing park is near completion under India's ₹500-crore mission, advancing four parks meant to strengthen domestic processing and value addition."
+      },
+      {
+        "title": "Gujarat signs 21 MoUs for ₹27,600 crore investment ahead of Vibrant Summit 2027",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/gujarat-signs-21-mous-for-27600-crore-investment-ahead-of-vibrant-summit-2027/136376700",
+        "source": "ET Manufacturing",
+        "published": "2026-12-02T13:20:48.000Z",
+        "topic": "manufacturing",
+        "why": "Gujarat signed 21 MoUs worth ₹27,600 crore covering semiconductors, space technology, biotechnology and rare earth magnets, plus an MeitY partnership to set up 34 AI Data Labs."
+      },
+      {
+        "title": "Jio Partners Accenture To Expand Into Enterprise AI Business",
+        "url": "https://inc42.com/buzz/jio-partners-accenture-to-expand-into-enterprise-ai-business/",
+        "source": "Inc42",
+        "published": "2026-12-02T12:45:21.000Z",
+        "topic": "innovation",
+        "why": "Jio Platforms and Accenture will invest $480 million in a 50:50 joint venture to build AI-powered autonomous enterprise software, targeting telecom, retail, commerce and energy customers."
+      },
+      {
+        "title": "India, US wrap up three-day talks on first phase of trade pact",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact/136378889",
+        "source": "ET Manufacturing",
+        "published": "2026-12-02T14:15:28.000Z",
+        "topic": "policy",
+        "why": "India and the US concluded three-day talks on the first phase of a bilateral trade agreement amid proposed US tariffs, with both targeting $500 billion in bilateral trade by 2030."
+      },
+      {
+        "title": "Axis Bank To Target Deeptech Startups To Fuel Its Next Growth Chapter",
+        "url": "https://inc42.com/buzz/axis-bank-to-target-deeptech-startups-to-fuel-its-next-growth-chapter/",
+        "source": "Inc42",
+        "published": "2026-12-03T03:03:48.000Z",
+        "topic": "innovation",
+        "why": "Axis Bank aims to onboard 1,200 Series A and later-stage deep-tech startups over two to three years, focusing on AI, space-tech, defence-tech, semiconductors, climate-tech and advanced manufacturing."
+      },
+      {
+        "title": "Azim Premji Commits $1.5 Bn To Premji Invest’s New AI Fund",
+        "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/",
+        "source": "Inc42",
+        "published": "2026-12-02T13:42:50.000Z",
+        "topic": "innovation",
+        "why": "Azim Premji committed $1.5 billion to Premji Invest's fifth fund, which will back about 25 companies in AI, semiconductor chips, hardware and robotics."
       }
     ]
   }
