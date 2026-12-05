@@ -835,9 +835,29 @@
     "https://news.ycombinator.com/item?id=50733083": {
       "why": "Official Laravel port bringing its ORM, migrations, queues and jobs to idiomatic Go, giving Go web apps PHP-style scaffolding instead of assembling libraries.",
       "pickedOn": "2026-12-04"
+    },
+    "luka0x12/Lyra": {
+      "why": "Ships the full streaming, pretraining and SFT code plus released weights, so you can follow a complete small-model build on one 8 GB gaming GPU instead of just downloading a checkpoint.",
+      "pickedOn": "2026-12-05"
+    },
+    "https://news.ycombinator.com/item?id=50749041": {
+      "why": "Version 3 adds @ark/aot precompilation that emits plain JS validating about 15x faster than Zod 4 with far quicker startup, rather than paying runtime codegen costs.",
+      "pickedOn": "2026-12-05"
+    },
+    "https://news.ycombinator.com/item?id=50746009": {
+      "why": "Unlike general NixOS deploy tools it assumes student PCs have no internet, netbooting and updating them from one LAN controller and resetting to a clean desktop each boot.",
+      "pickedOn": "2026-12-05"
+    },
+    "https://news.ycombinator.com/item?id=50742379": {
+      "why": "Claims 3x faster decompression than zstd with better ratios, but it comes from a single developer, so treat the benchmarks as promising yet unproven by broad adoption.",
+      "pickedOn": "2026-12-05"
+    },
+    "https://news.ycombinator.com/item?id=50741720": {
+      "why": "A roughly 170K-line hobby OS with its own bootloader, TCP/TLS 1.3 stack, SSH server and browser engine that actually boots on x86-64 and an Orange Pi, not a mere demo.",
+      "pickedOn": "2026-12-05"
     }
   },
-  "updatedAt": "2026-12-04T06:35:14.682Z",
+  "updatedAt": "2026-12-05T06:34:14.134Z",
   "deepdives": {
     "https://blog.cloudflare.com/voidzero-update": {
       "title": "Four months of VoidZero at Cloudflare: making the open-source JavaScript toolchain faster for all humans and agents",
@@ -2225,6 +2245,24 @@
       "topic": "infrastructure",
       "why": "Explores what it takes to hold a billion concurrent connections, tracing the C10k-to-C10M history and the real limits on connection scale.",
       "pickedOn": "2026-12-04"
+    },
+    "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l": {
+      "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+      "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+      "source": "Meta",
+      "published": "2026-12-02T18:00:15.000Z",
+      "topic": "distributed",
+      "why": "Shows how AI models attacked weakened AEGIS-128L variants to measure its security margin, with separate models cross-checking each other's results.",
+      "pickedOn": "2026-12-05"
+    },
+    "https://shopify.engineering/option-standardization": {
+      "title": "Product option standardization: Making product choices clear to AI",
+      "url": "https://shopify.engineering/option-standardization",
+      "source": "Shopify",
+      "published": "2026-12-04T13:51:58.000Z",
+      "topic": "databases",
+      "why": "Explains how Shopify reconciles inconsistent product option names and values across stores into a shared taxonomy so agents can compare listings.",
+      "pickedOn": "2026-12-05"
     }
   },
   "deepdiveSkips": {
@@ -2321,75 +2359,15 @@
     "https://shopify.engineering/bfcm-skate-game": "2026-12-04",
     "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": "2026-12-04",
     "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0": "2026-12-04",
-    "https://sadservers.com/advent2026": "2026-12-04"
+    "https://sadservers.com/advent2026": "2026-12-04",
+    "https://blog.cloudflare.com/project-quantum-leap": "2026-12-05",
+    "https://stripe.com/blog/pqc": "2026-12-05",
+    "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system": "2026-12-05",
+    "https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1": "2026-12-05",
+    "https://cachebag.sh/journal/palindrome": "2026-12-05",
+    "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab": "2026-12-05"
   },
   "newsDays": {
-    "2026-11-20": [
-      {
-        "title": "Anthropic raises $81bn in record-breaking stock market debut",
-        "url": "https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-11-19T15:58:58.000Z",
-        "topic": "business",
-        "why": "Anthropic raised a record $81bn in its IPO at $83 a share, valuing the loss-making Claude maker at around $1.5tn and making it one of the world's most valuable companies."
-      },
-      {
-        "title": "Google gives Gemini the ability to use your Mac for you",
-        "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-        "source": "TechCrunch",
-        "published": "2026-11-19T18:09:11.000Z",
-        "topic": "ai",
-        "why": "Google added computer use to Gemini on macOS, letting its AI agent navigate native apps and the web to complete multistep tasks, initially for US subscribers on paid plans."
-      },
-      {
-        "title": "Meta’s AI agent Muse is mixing up conversations and exposing private data, report says",
-        "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-        "source": "TechCrunch",
-        "published": "2026-11-19T17:38:40.000Z",
-        "topic": "security",
-        "why": "Internal Meta posts reported by Reuters say the Muse AI agent mixed up accounts, surfacing other people's messages, orders and bank balances, raising agent privacy concerns."
-      },
-      {
-        "title": "How U.S. controls flow of advanced tech, chip, and compute to China | Explained",
-        "url": "https://www.thehindu.com/sci-tech/technology/how-us-controls-flow-of-advanced-tech-chip-and-compute-to-china-explained/article71721133.ece",
-        "source": "The Hindu",
-        "published": "2026-11-19T15:42:46.000Z",
-        "topic": "policy",
-        "why": "The US Commerce Department issued an interim final rule barring non-US data centres with advanced American AI chips from serving cloud customers in two dozen countries, including China, Iran and Russia."
-      },
-      {
-        "title": "NAND prices tipped to fall as Chinese cloud giants cut SSD orders",
-        "url": "https://www.theregister.com/systems/2026/11/19/nand-prices-tipped-to-fall-as-chinese-cloud-giants-cut-ssd-orders/5311116",
-        "source": "The Register",
-        "published": "2026-11-19T17:02:00.000Z",
-        "topic": "hardware",
-        "why": "TrendForce expects NAND flash contract prices to fall in early 2027 as Chinese cloud providers cut enterprise SSD orders, easing flash supply even as the DRAM squeeze persists."
-      },
-      {
-        "title": "A human liver has been kept alive outside the body for a record seven weeks",
-        "url": "https://www.technologyreview.com/2026/11/19/1148934/a-human-liver-has-been-kept-alive-outside-the-body-for-seven-weeks-setting-a-record/",
-        "source": "MIT Technology Review",
-        "published": "2026-11-19T12:00:00.000Z",
-        "topic": "science",
-        "why": "Australian researchers kept a donated human liver alive outside the body for seven weeks using an automated perfusion system, far surpassing the previous two-week record."
-      },
-      {
-        "title": "Amazon is pushing alerts opposing NYC’s Delivery Protection Act",
-        "url": "https://www.theverge.com/tech/1037813/amazon-is-pushing-alerts-to-shoppers-opposing-nycs-delivery-protection-act",
-        "source": "The Verge",
-        "published": "2026-11-19T17:58:01.000Z",
-        "topic": "policy",
-        "why": "Amazon is pushing app alerts and homepage banners against New York City's Delivery Protection Act, which would require direct employment of last-mile delivery workers, warning of $5 per-order costs."
-      },
-      {
-        "title": "NASA's new Moon plans have a problem: Orion wasn't designed to fly this way",
-        "url": "https://arstechnica.com/space/2026/11/to-make-moon-landings-easier-nasa-is-making-life-harder-for-orion/",
-        "source": "Ars Technica",
-        "published": "2026-11-19T13:40:02.000Z",
-        "topic": "hardware",
-        "why": "NASA's new Moon plans face a problem because the Orion spacecraft was not designed to fly the way the revised approach requires, a constraint the agency says must be addressed without cutting corners."
-      }
-    ],
     "2026-11-21": [
       {
         "title": "Anthropic shares fall a day after blockbuster opening",
@@ -3247,6 +3225,72 @@
         "topic": "science",
         "why": "An Ember analysis found pairing wind and solar, whose output peaks at different times, can make a cheaper and more reliable grid, though storage and backup costs still limit full reliance."
       }
+    ],
+    "2026-12-05": [
+      {
+        "title": "Data centers and startups face big changes with new permitting bill",
+        "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+        "source": "TechCrunch",
+        "published": "2026-12-04T14:14:01.000Z",
+        "topic": "policy",
+        "why": "President Trump signed the BAAJA permitting overhaul into law, rewriting environmental review rules and barring data centers from shifting grid interconnection costs onto other ratepayers."
+      },
+      {
+        "title": "DoorDash systems were hacked using ‘automated AI tools’",
+        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "source": "The Verge",
+        "published": "2026-12-04T13:57:34.000Z",
+        "topic": "security",
+        "why": "DoorDash disclosed a November breach in which hackers used automated AI tools to reach users' names, emails, phone numbers and delivery addresses, while passwords and bank data were not accessed."
+      },
+      {
+        "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+        "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
+        "source": "The Register",
+        "published": "2026-12-04T12:29:00.000Z",
+        "topic": "security",
+        "why": "German-led European police shuttered SEVA, a cryptocurrency laundering service used by Conti, Trickbot and Rhysida since 2015, seizing its accounting records and infrastructure and arresting four people."
+      },
+      {
+        "title": "If Character.AI is sold, who protects the private chats of its global users?",
+        "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+        "source": "Rest of World",
+        "published": "2026-12-04T11:00:00.000Z",
+        "topic": "policy",
+        "why": "Character.AI's bankruptcy-auction sale would hand the chats, profile names and IP addresses of tens of millions of users, over half of them in Asia, Africa and Latin America, to a new investment-backed owner."
+      },
+      {
+        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+        "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-04T10:00:00.000Z",
+        "topic": "science",
+        "why": "DARPA's Otter program is racing teams in Europe, India and China to build air-breathing electric engines that let satellites stay in very low Earth orbit by using the thin atmosphere as propellant."
+      },
+      {
+        "title": "Amaravati Quantum Valley’s year: from a foundation stone to IBM’s quantum hardware",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valleys-year-from-a-foundation-stone-to-ibms-quantum-hardware/article71772426.ece",
+        "source": "The Hindu",
+        "published": "2026-12-04T07:31:07.000Z",
+        "topic": "hardware",
+        "why": "IBM quantum hardware arrived in Amaravati in November, making India the eighth country to host a physical IBM quantum system as Andhra Pradesh builds out its Quantum Valley initiative."
+      },
+      {
+        "title": "Bitcoin hits two-year low over AI encryption fears",
+        "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-04T05:45:05.000Z",
+        "topic": "business",
+        "why": "Bitcoin fell more than 14% to a two-year low of about $50,700 after eight major tech firms, including OpenAI, Anthropic, Google and Microsoft, urged organizations to upgrade encryption promptly."
+      },
+      {
+        "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "source": "IEEE Spectrum",
+        "published": "2026-12-04T14:00:01.000Z",
+        "topic": "ai",
+        "why": "An independent security researcher reported that a Claude jailbreak Anthropic had marked 'resolved' still worked when retested days before the company's IPO, part of a set of seven exploits he developed."
+      }
     ]
   },
   "ideaDays": {
@@ -4101,6 +4145,64 @@
           }
         ]
       }
+    ],
+    "2026-12-05": [
+      {
+        "title": "RedactFirst",
+        "problem": "People routinely send scans of IDs, contracts, and medical letters through chat and email without blacking out the sensitive fields.",
+        "firstBuild": "Use the phone camera to scan a document, run on-device OCR, let the user drag boxes over fields to redact, then flatten and export a clean PDF to the share sheet.",
+        "mobileFit": "Documents are created and forwarded on the phone, so camera capture plus the native share sheet removes the desktop round-trip that currently stops people from redacting.",
+        "validation": "Ask people who sent a document scan in the last month whether they hid anything in it, and what stopped them.",
+        "evidence": [
+          {
+            "title": "ObsidianPacker/Stirling-PDF",
+            "url": "https://github.com/ObsidianPacker/Stirling-PDF",
+            "source": "GitHub"
+          }
+        ]
+      },
+      {
+        "title": "TwinSweep",
+        "problem": "Phone storage fills with near-duplicate burst photos, screenshots, and re-saved images, and most cleanup tools want the library uploaded first.",
+        "firstBuild": "Scan the photo library on-device with perceptual hashes to group near-duplicates and screenshots into stacks, then let the user swipe to keep or delete with a confirmation summary.",
+        "mobileFit": "The photo library, the storage limit, and the deletion permission all live on the phone, so cleanup has to happen there.",
+        "validation": "Ask people who recently hit a storage-full warning how they decided what to delete and whether they trusted the tool they used.",
+        "evidence": [
+          {
+            "title": "DeputyRoller/Czkawka",
+            "url": "https://github.com/DeputyRoller/Czkawka",
+            "source": "GitHub"
+          }
+        ]
+      },
+      {
+        "title": "SpeakType",
+        "problem": "People who mix languages in daily messages type slowly because standard keyboards and dictation assume a single language per session.",
+        "firstBuild": "Ship a custom keyboard that records speech, transcribes it with a chosen on-device or user-keyed model, inserts text into any app, and remembers a preferred language per contact.",
+        "mobileFit": "A keyboard extension is the only surface that can dictate into every messaging, email, and notes app without switching context.",
+        "validation": "Ask bilingual users to dictate one mixed-language message and observe the exact point where they give up and start typing.",
+        "evidence": [
+          {
+            "title": "sarvarbekabdupattoyev/dictator-win",
+            "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+            "source": "GitHub"
+          }
+        ]
+      },
+      {
+        "title": "ChatLedger",
+        "problem": "Solo sellers run orders entirely inside dozens of WhatsApp chats, so unpaid orders, addresses, and shipping status get lost in the scroll.",
+        "firstBuild": "Let the seller share a chat into the app, extract the order details into a simple status card with amount and due date, and schedule a payment reminder.",
+        "mobileFit": "The seller's customers, photos, and notifications already live on the phone, so capture and reminders belong in the same device.",
+        "validation": "Ask three small sellers to find an unpaid order from last week and time how long it takes them.",
+        "evidence": [
+          {
+            "title": "matheusmongarde/zapflow",
+            "url": "https://github.com/matheusmongarde/zapflow",
+            "source": "GitHub"
+          }
+        ]
+      }
     ]
   },
   "indiaIndustryDays": {
@@ -4234,6 +4336,72 @@
         "published": "2026-12-02T13:42:50.000Z",
         "topic": "innovation",
         "why": "Azim Premji committed $1.5 billion to Premji Invest's fifth fund, which will back about 25 companies in AI, semiconductor chips, hardware and robotics."
+      }
+    ],
+    "2026-12-05": [
+      {
+        "title": "Sweden's Hoganas completes acquisition of IMP to expand high-purity iron powder business",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/swedens-hoganas-completes-acquisition-of-imp-to-expand-high-purity-iron-powder-business/136455391",
+        "source": "ET Manufacturing",
+        "published": "2026-12-04T13:31:26.000Z",
+        "topic": "manufacturing",
+        "why": "Sweden's Höganäs completed its acquisition of Pune's Industrial Metal Powders, giving it an Indian manufacturing base for ultra-high-purity electrolytic iron powders."
+      },
+      {
+        "title": "Craftsman Automation invests ₹200 crore in Coimbatore",
+        "url": "https://www.thehindu.com/news/cities/Coimbatore/craftsman-automation-invests-200-crore-in-coimbatore/article71777055.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-04T13:16:41.000Z",
+        "topic": "manufacturing",
+        "why": "Craftsman Automation commissioned a ₹200 crore greenfield foundry in Coimbatore to cast 2.5–10 tonne engine components, citing data-centre demand and ₹900 crore in orders."
+      },
+      {
+        "title": "Henkel opens new warehouse in Bengaluru to strengthen supply chain for aerospace, defence sectors",
+        "url": "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-04T12:59:07.000Z",
+        "topic": "space",
+        "why": "Henkel opened an aerospace warehouse in Bengaluru to supply adhesives, composites and sealants locally, strengthening India's aerospace and defence supply chain."
+      },
+      {
+        "title": "Govt Puts Aadhaar, NPCI On Cybersecurity Alert, Pushes For PQC Adoption",
+        "url": "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption/",
+        "source": "Inc42",
+        "published": "2026-12-04T12:18:57.000Z",
+        "topic": "innovation",
+        "why": "The Centre put Aadhaar and NPCI on alert and may advance its 2030 deadline for post-quantum cryptography, pushing critical sectors to adopt quantum-resistant encryption."
+      },
+      {
+        "title": "DP World wins 174-acre Dadri multimodal logistics park project from GNIDA",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/dp-world-wins-174-acre-dadri-multimodal-logistics-park-project-from-gnida/136452748",
+        "source": "ET Manufacturing",
+        "published": "2026-12-04T12:00:06.000Z",
+        "topic": "manufacturing",
+        "why": "DP World won a 174-acre rail-linked logistics park at Dadri, connecting North Indian manufacturing hubs to freight corridors, highways and the Noida airport."
+      },
+      {
+        "title": "HCC bags repeat ₹204 crore order from Hindalco for Odisha aluminium project",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/hcc-bags-repeat-204-crore-order-from-hindalco-for-odisha-aluminium-project/136449712",
+        "source": "ET Manufacturing",
+        "published": "2026-12-04T10:35:30.000Z",
+        "topic": "manufacturing",
+        "why": "HCC won a repeat ₹204 crore order from Hindalco for pot shells at its Odisha aluminium smelter expansion, which adds 3.74 lakh tonnes of capacity."
+      },
+      {
+        "title": "Steamhouse India wins ₹409 crore project to build common steam plant at Gujarat bulk drug park",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/steamhouse-india-wins-409-crore-project-to-build-common-steam-plant-at-gujarat-bulk-drug-park/136447682",
+        "source": "ET Manufacturing",
+        "published": "2026-12-04T09:30:25.000Z",
+        "topic": "manufacturing",
+        "why": "Steamhouse India won a ₹409 crore contract to build a 210-tonne-per-hour common steam plant at Gujarat's Jambusar bulk drug park within 18 months."
+      },
+      {
+        "title": "Starlink Says It Meets India’s Security Norms, Awaits Approvals For Launch",
+        "url": "https://inc42.com/buzz/starlink-says-it-meets-indias-security-norms-awaits-approvals-for-launch/",
+        "source": "Inc42",
+        "published": "2026-12-04T07:51:35.000Z",
+        "topic": "space",
+        "why": "Starlink said it has met India's security conditions and awaits final approvals and spectrum to launch satellite internet, with Indian user data kept domestic."
       }
     ]
   }
