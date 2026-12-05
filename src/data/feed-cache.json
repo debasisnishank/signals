@@ -1,12 +1,12 @@
 {
   "tech": {
-    "fetchedAt": "2026-12-04T14:39:12.183Z",
+    "fetchedAt": "2026-12-05T06:34:38.588Z",
     "repos": [
       {
         "name": "erkamyaman/rust-anything",
         "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
         "language": "Rust",
-        "stars": 13668,
+        "stars": 14108,
         "url": "https://github.com/erkamyaman/rust-anything",
         "created": "2026-11-16T12:10:36Z",
         "topics": [
@@ -20,7 +20,7 @@
         "name": "4lwayz/portwatch-vi",
         "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
         "language": "JavaScript",
-        "stars": 8414,
+        "stars": 8481,
         "url": "https://github.com/4lwayz/portwatch-vi",
         "created": "2026-11-21T23:16:41Z",
         "topics": []
@@ -29,7 +29,7 @@
         "name": "wrong-nebula/forma",
         "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
         "language": "Rust",
-        "stars": 6918,
+        "stars": 8122,
         "url": "https://github.com/wrong-nebula/forma",
         "created": "2026-12-02T18:09:07Z",
         "topics": [
@@ -43,7 +43,7 @@
         "name": "EL4CTEO/fast-anything",
         "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
         "language": "Rust",
-        "stars": 6293,
+        "stars": 6518,
         "url": "https://github.com/EL4CTEO/fast-anything",
         "created": "2026-11-21T14:40:27Z",
         "topics": [
@@ -62,23 +62,23 @@
         "name": "krisgfx9/Wireless-Device-Battery-Monitor",
         "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
         "language": "C++",
-        "stars": 6222,
+        "stars": 6265,
         "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
         "created": "2026-11-16T19:28:29Z",
         "topics": []
       },
       {
         "name": "alesha-pro/llm.asm",
-        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
         "language": "Assembly",
-        "stars": 5715,
+        "stars": 5890,
         "url": "https://github.com/alesha-pro/llm.asm",
         "created": "2026-11-25T07:28:51Z",
         "topics": [
           "assembly",
           "avx2",
           "bare-metal",
-          "llm"
+          "gpu"
         ],
         "hn": {
           "points": 240,
@@ -90,7 +90,7 @@
         "name": "AFK-surf/xnulinux",
         "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
         "language": "C",
-        "stars": 5582,
+        "stars": 5646,
         "url": "https://github.com/AFK-surf/xnulinux",
         "created": "2026-11-20T10:18:31Z",
         "topics": [],
@@ -104,7 +104,7 @@
         "name": "nexu-io/opengame",
         "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
         "language": "TypeScript",
-        "stars": 5397,
+        "stars": 5532,
         "url": "https://github.com/nexu-io/opengame",
         "created": "2026-11-25T10:35:45Z",
         "topics": [
@@ -115,28 +115,10 @@
         ]
       },
       {
-        "name": "mxhm11cr/WSM",
-        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-        "language": "C++",
-        "stars": 2892,
-        "url": "https://github.com/mxhm11cr/WSM",
-        "created": "2026-12-02T08:36:55Z",
-        "topics": []
-      },
-      {
-        "name": "luka0x12/Lyra",
-        "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-        "language": "Python",
-        "stars": 1169,
-        "url": "https://github.com/luka0x12/Lyra",
-        "created": "2026-12-02T20:52:39Z",
-        "topics": []
-      },
-      {
         "name": "sarvarbekabdupattoyev/dictator-win",
         "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
         "language": "Python",
-        "stars": 651,
+        "stars": 753,
         "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
         "created": "2026-12-03T11:33:09Z",
         "topics": [
@@ -147,105 +129,159 @@
         ]
       },
       {
-        "name": "VRonGitHub/RustCord",
-        "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
-        "language": "Rust",
-        "stars": 346,
-        "url": "https://github.com/VRonGitHub/RustCord",
-        "created": "2026-12-02T18:00:25Z",
+        "name": "rinbayconra1977/mit-institute-free-ai-api",
+        "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+        "language": null,
+        "stars": 450,
+        "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+        "created": "2026-12-04T15:01:52Z",
         "topics": [
-          "desktop-app",
-          "discord",
-          "discord-client",
-          "egui"
+          "ai-api",
+          "ai-models",
+          "api-gateway",
+          "artificial-intelligence"
         ]
       },
       {
-        "name": "matheusmongarde/zapflow",
-        "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
-        "language": "JavaScript",
-        "stars": 341,
-        "url": "https://github.com/matheusmongarde/zapflow",
-        "created": "2026-12-02T01:45:35Z",
+        "name": "okimesem1983/blender-ai-mcp-addon",
+        "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+        "language": null,
+        "stars": 444,
+        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+        "created": "2026-12-04T15:18:15Z",
         "topics": [
           "ai-agents",
-          "baileys",
-          "brasil",
-          "chatbot"
+          "ai-assistant",
+          "blender",
+          "blender-addon"
         ]
       },
       {
-        "name": "TeacherPinpoint/LocalSend",
-        "description": "Open-source AirDrop alternative. Encrypted device-to-device transfers over the local network — no server, no account, no size limit. Windows installer and portable build.",
-        "language": null,
-        "stars": 215,
-        "url": "https://github.com/TeacherPinpoint/LocalSend",
-        "created": "2026-12-02T21:56:28Z",
-        "topics": [
-          "airdrop",
-          "airdrop-alternative",
-          "apache-2-0",
-          "clipboard-sharing"
-        ]
+        "name": "DimitriFourny/vibeOS",
+        "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+        "language": "Rust",
+        "stars": 372,
+        "url": "https://github.com/DimitriFourny/vibeOS",
+        "created": "2026-12-04T07:40:42Z",
+        "topics": []
       },
       {
-        "name": "ObsidianPacker/Stirling-PDF",
-        "description": "Privacy-first PDF toolbox with 50+ tools: merge, split, compress, OCR, convert, sign and redact. Runs 100% locally on Windows. No uploads, no accounts, no watermarks.",
-        "language": null,
-        "stars": 214,
-        "url": "https://github.com/ObsidianPacker/Stirling-PDF",
-        "created": "2026-12-02T21:56:28Z",
-        "topics": [
-          "desktop-app",
-          "document-management",
-          "free",
-          "mit"
-        ]
+        "name": "xikhar/pixelcore",
+        "description": "An Agent Skill for making pixel art games and animations",
+        "language": "JavaScript",
+        "stars": 291,
+        "url": "https://github.com/xikhar/pixelcore",
+        "created": "2026-12-04T00:52:37Z",
+        "topics": []
       },
       {
-        "name": "cementostrichsport/Optimizer",
-        "description": "Portable Windows tweaker: disable telemetry, manage services and startup, remove preinstalled apps, edit hosts, switch DNS. One window, every change reversible, no telemetry.",
+        "name": "NinjaStation/phonebox-pro",
+        "description": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows companion.",
         "language": null,
         "stars": 213,
-        "url": "https://github.com/cementostrichsport/Optimizer",
-        "created": "2026-12-02T21:56:29Z",
+        "url": "https://github.com/NinjaStation/phonebox-pro",
+        "created": "2026-12-04T00:15:58Z",
         "topics": [
-          "cleanup",
-          "debloat",
-          "dns",
-          "free"
+          "android",
+          "automation",
+          "desk-panel",
+          "developer-tools"
         ]
       },
       {
-        "name": "PrivateInverter/ComfyUI",
-        "description": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
+        "name": "user-4401/warren-buffett-archive",
+        "description": "Warren E. Buffett Communications Archive (1951-2026)",
         "language": null,
         "stars": 213,
-        "url": "https://github.com/PrivateInverter/ComfyUI",
-        "created": "2026-12-02T21:56:28Z",
+        "url": "https://github.com/user-4401/warren-buffett-archive",
+        "created": "2026-12-03T21:16:50Z",
+        "topics": []
+      },
+      {
+        "name": "ForceCarpenterHearth/freellmapi-hub",
+        "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+        "language": null,
+        "stars": 212,
+        "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+        "created": "2026-12-04T00:15:51Z",
         "topics": [
-          "ai",
-          "comfyui",
-          "custom-nodes",
-          "desktop-app"
+          "ai-gateway",
+          "api-gateway",
+          "fork",
+          "free-llm"
+        ]
+      },
+      {
+        "name": "Spymcconnector/hyperframes-studio-plus",
+        "description": "Community fork of HyperFrames — the open-source AI video editor where you write HTML and render MP4, with a bundled portable Studio app, extra render presets and batch export.",
+        "language": null,
+        "stars": 210,
+        "url": "https://github.com/Spymcconnector/hyperframes-studio-plus",
+        "created": "2026-12-04T00:15:52Z",
+        "topics": [
+          "ai-video",
+          "ffmpeg",
+          "fork",
+          "html"
+        ]
+      },
+      {
+        "name": "GTA-Vl-Port-PC/.github",
+        "description": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
+        "language": null,
+        "stars": 210,
+        "url": "https://github.com/GTA-Vl-Port-PC/.github",
+        "created": "2026-12-04T14:53:13Z",
+        "topics": [
+          "cyberleak-launcher",
+          "game-software",
+          "grand-theft-auto-v",
+          "gta"
         ]
       }
     ],
     "posts": [
       {
         "source": "showhn",
+        "title": "AI tools that run in browser via WebGPU with no uploads",
+        "url": "https://offlaneai.com/",
+        "points": 32,
+        "comments": 11,
+        "discussion": "https://news.ycombinator.com/item?id=50766754",
+        "created": "2026-12-04T20:58:12.000Z"
+      },
+      {
+        "source": "showhn",
+        "title": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "url": "https://github.com/weavon/weavon",
+        "points": 260,
+        "comments": 120,
+        "discussion": "https://news.ycombinator.com/item?id=50762625",
+        "created": "2026-12-04T16:03:19.000Z"
+      },
+      {
+        "source": "showhn",
         "title": "ArkType 3.0 – Set-theoretic precompiled TS validator",
         "url": "https://arktype.io/docs/blog/3.0",
-        "points": 48,
-        "comments": 13,
+        "points": 51,
+        "comments": 14,
         "discussion": "https://news.ycombinator.com/item?id=50749041",
         "created": "2026-12-03T17:15:40.000Z"
       },
       {
         "source": "showhn",
+        "title": "Fuck it – how I surrendered my privacy to agents",
+        "url": "https://dthree.github.io/posts/surrendered-my-privacy-to-agents/",
+        "points": 33,
+        "comments": 14,
+        "discussion": "https://news.ycombinator.com/item?id=50746660",
+        "created": "2026-12-03T14:56:33.000Z"
+      },
+      {
+        "source": "showhn",
         "title": "Nixorium – NixOS fleet management, in daily use in my school's labs",
         "url": "https://github.com/giovantenne/nixorium",
-        "points": 144,
+        "points": 146,
         "comments": 52,
         "discussion": "https://news.ycombinator.com/item?id=50746009",
         "created": "2026-12-03T14:15:12.000Z"
@@ -254,37 +290,10 @@
         "source": "showhn",
         "title": "HyScribe – A drop-in replacement for WordPress, written in Rust",
         "url": "https://github.com/hyscaler/HyScribe",
-        "points": 92,
-        "comments": 76,
+        "points": 94,
+        "comments": 80,
         "discussion": "https://news.ycombinator.com/item?id=50744619",
         "created": "2026-12-03T12:28:00.000Z"
-      },
-      {
-        "source": "showhn",
-        "title": "misa77 – Up to 3x faster decompression than zstd, with better ratios",
-        "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-        "points": 275,
-        "comments": 90,
-        "discussion": "https://news.ycombinator.com/item?id=50742379",
-        "created": "2026-12-03T08:07:51.000Z"
-      },
-      {
-        "source": "showhn",
-        "title": "Custom X64-86 Operating System Written from Scratch",
-        "url": "https://github.com/adriantips/boltossource",
-        "points": 52,
-        "comments": 29,
-        "discussion": "https://news.ycombinator.com/item?id=50741720",
-        "created": "2026-12-03T06:51:12.000Z"
-      },
-      {
-        "source": "showhn",
-        "title": "Self-hosted Docker image registry. One container, two simple accounts",
-        "url": "https://github.com/dellarb/registreasy",
-        "points": 51,
-        "comments": 33,
-        "discussion": "https://news.ycombinator.com/item?id=50740889",
-        "created": "2026-12-03T04:53:34.000Z"
       },
       {
         "source": "launchhn",
@@ -324,39 +333,21 @@
       },
       {
         "source": "hn",
-        "title": "Rex is now available to everyone",
-        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-        "points": 964,
-        "comments": 336,
-        "discussion": "https://news.ycombinator.com/item?id=50749139",
-        "created": "2026-12-03T17:20:53.000Z"
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "points": 152,
+        "comments": 84,
+        "discussion": "https://news.ycombinator.com/item?id=50769342",
+        "created": "2026-12-05T01:56:13.000Z"
       },
       {
         "source": "hn",
-        "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-        "points": 537,
-        "comments": 180,
-        "discussion": "https://news.ycombinator.com/item?id=50747624",
-        "created": "2026-12-03T15:52:34.000Z"
-      },
-      {
-        "source": "hn",
-        "title": "Post-quantum key exchange in Tailscale v1.106",
-        "url": "https://tailscale.com/blog/pqc-key-exchange",
-        "points": 473,
-        "comments": 87,
-        "discussion": "https://news.ycombinator.com/item?id=50750276",
-        "created": "2026-12-03T18:29:02.000Z"
-      },
-      {
-        "source": "hn",
-        "title": "Laravel for COBOL",
-        "url": "https://github.com/pihedy/laravel-cobol",
-        "points": 460,
-        "comments": 161,
-        "discussion": "https://news.ycombinator.com/item?id=50748433",
-        "created": "2026-12-03T16:37:44.000Z"
+        "title": "Open Source Volumetric Capture",
+        "url": "https://ritmps.github.io/chumps/",
+        "points": 150,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50764457",
+        "created": "2026-12-04T18:01:59.000Z"
       },
       {
         "source": "lobsters",
@@ -6791,12 +6782,12 @@
         "name": "krisgfx9/Wireless-Device-Battery-Monitor",
         "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
         "language": "C++",
-        "stars": 6222,
+        "stars": 6265,
         "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
         "created": "2026-11-16T19:28:29Z",
         "topics": [],
         "firstSeen": "2026-11-17",
-        "lastSeen": "2026-12-04",
+        "lastSeen": "2026-12-05",
         "starsAtFirstSeen": 1762
       },
       "joshpuckett/allo": {
@@ -6844,7 +6835,7 @@
         "name": "erkamyaman/rust-anything",
         "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
         "language": "Rust",
-        "stars": 13668,
+        "stars": 14108,
         "url": "https://github.com/erkamyaman/rust-anything",
         "created": "2026-11-16T12:10:36Z",
         "topics": [
@@ -6854,7 +6845,7 @@
           "code-migration"
         ],
         "firstSeen": "2026-11-17",
-        "lastSeen": "2026-12-04",
+        "lastSeen": "2026-12-05",
         "starsAtFirstSeen": 481
       },
       "boringmarketer/boring-marketing-skills": {
@@ -7490,7 +7481,7 @@
         "name": "EL4CTEO/fast-anything",
         "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
         "language": "Rust",
-        "stars": 6293,
+        "stars": 6518,
         "url": "https://github.com/EL4CTEO/fast-anything",
         "created": "2026-11-21T14:40:27Z",
         "topics": [
@@ -7505,7 +7496,7 @@
           "url": "https://news.ycombinator.com/item?id=50596155"
         },
         "firstSeen": "2026-11-22",
-        "lastSeen": "2026-12-04",
+        "lastSeen": "2026-12-05",
         "starsAtFirstSeen": 1010
       },
       "ersinkoc/phonebox": {
@@ -8104,9 +8095,9 @@
       },
       "alesha-pro/llm.asm": {
         "name": "alesha-pro/llm.asm",
-        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
         "language": "Assembly",
-        "stars": 5715,
+        "stars": 5890,
         "url": "https://github.com/alesha-pro/llm.asm",
         "created": "2026-11-25T07:28:51Z",
         "topics": [
@@ -8121,7 +8112,7 @@
           "url": "https://news.ycombinator.com/item?id=50648365"
         },
         "firstSeen": "2026-11-26",
-        "lastSeen": "2026-12-04",
+        "lastSeen": "2026-12-05",
         "starsAtFirstSeen": 587
       },
       "lsernau/grh-lean": {
@@ -8230,12 +8221,12 @@
         "name": "4lwayz/portwatch-vi",
         "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
         "language": "JavaScript",
-        "stars": 8414,
+        "stars": 8481,
         "url": "https://github.com/4lwayz/portwatch-vi",
         "created": "2026-11-21T23:16:41Z",
         "topics": [],
         "firstSeen": "2026-11-26",
-        "lastSeen": "2026-12-04",
+        "lastSeen": "2026-12-05",
         "starsAtFirstSeen": 5237
       },
       "Reukix/Reloc": {
@@ -8254,7 +8245,7 @@
         "name": "nexu-io/opengame",
         "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
         "language": "TypeScript",
-        "stars": 5397,
+        "stars": 5532,
         "url": "https://github.com/nexu-io/opengame",
         "created": "2026-11-25T10:35:45Z",
         "topics": [
@@ -8264,7 +8255,7 @@
           "claude-code"
         ],
         "firstSeen": "2026-11-26",
-        "lastSeen": "2026-12-04",
+        "lastSeen": "2026-12-05",
         "starsAtFirstSeen": 547
       },
       "DoubleGhosty/cool_fox": {
@@ -8963,7 +8954,7 @@
         "name": "AFK-surf/xnulinux",
         "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
         "language": "C",
-        "stars": 5582,
+        "stars": 5646,
         "url": "https://github.com/AFK-surf/xnulinux",
         "created": "2026-11-20T10:18:31Z",
         "topics": [],
@@ -8973,7 +8964,7 @@
           "url": "https://news.ycombinator.com/item?id=50607261"
         },
         "firstSeen": "2026-12-02",
-        "lastSeen": "2026-12-04",
+        "lastSeen": "2026-12-05",
         "starsAtFirstSeen": 4943
       },
       "Wangdev0/ebti": {
@@ -9060,7 +9051,7 @@
         "name": "wrong-nebula/forma",
         "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
         "language": "Rust",
-        "stars": 6918,
+        "stars": 8122,
         "url": "https://github.com/wrong-nebula/forma",
         "created": "2026-12-02T18:09:07Z",
         "topics": [
@@ -9070,7 +9061,7 @@
           "cad"
         ],
         "firstSeen": "2026-12-03",
-        "lastSeen": "2026-12-04",
+        "lastSeen": "2026-12-05",
         "starsAtFirstSeen": 1821
       },
       "mxhm11cr/WSM": {
@@ -9283,7 +9274,7 @@
         "name": "sarvarbekabdupattoyev/dictator-win",
         "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
         "language": "Python",
-        "stars": 651,
+        "stars": 753,
         "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
         "created": "2026-12-03T11:33:09Z",
         "topics": [
@@ -9293,8 +9284,146 @@
           "whisper"
         ],
         "firstSeen": "2026-12-04",
-        "lastSeen": "2026-12-04",
+        "lastSeen": "2026-12-05",
         "starsAtFirstSeen": 651
+      },
+      "rinbayconra1977/mit-institute-free-ai-api": {
+        "name": "rinbayconra1977/mit-institute-free-ai-api",
+        "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+        "language": null,
+        "stars": 450,
+        "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+        "created": "2026-12-04T15:01:52Z",
+        "topics": [
+          "ai-api",
+          "ai-models",
+          "api-gateway",
+          "artificial-intelligence"
+        ],
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05",
+        "starsAtFirstSeen": 450
+      },
+      "okimesem1983/blender-ai-mcp-addon": {
+        "name": "okimesem1983/blender-ai-mcp-addon",
+        "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+        "language": null,
+        "stars": 444,
+        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+        "created": "2026-12-04T15:18:15Z",
+        "topics": [
+          "ai-agents",
+          "ai-assistant",
+          "blender",
+          "blender-addon"
+        ],
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05",
+        "starsAtFirstSeen": 444
+      },
+      "DimitriFourny/vibeOS": {
+        "name": "DimitriFourny/vibeOS",
+        "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+        "language": "Rust",
+        "stars": 372,
+        "url": "https://github.com/DimitriFourny/vibeOS",
+        "created": "2026-12-04T07:40:42Z",
+        "topics": [],
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05",
+        "starsAtFirstSeen": 372
+      },
+      "xikhar/pixelcore": {
+        "name": "xikhar/pixelcore",
+        "description": "An Agent Skill for making pixel art games and animations",
+        "language": "JavaScript",
+        "stars": 291,
+        "url": "https://github.com/xikhar/pixelcore",
+        "created": "2026-12-04T00:52:37Z",
+        "topics": [],
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05",
+        "starsAtFirstSeen": 291
+      },
+      "NinjaStation/phonebox-pro": {
+        "name": "NinjaStation/phonebox-pro",
+        "description": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows companion.",
+        "language": null,
+        "stars": 213,
+        "url": "https://github.com/NinjaStation/phonebox-pro",
+        "created": "2026-12-04T00:15:58Z",
+        "topics": [
+          "android",
+          "automation",
+          "desk-panel",
+          "developer-tools"
+        ],
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05",
+        "starsAtFirstSeen": 213
+      },
+      "user-4401/warren-buffett-archive": {
+        "name": "user-4401/warren-buffett-archive",
+        "description": "Warren E. Buffett Communications Archive (1951-2026)",
+        "language": null,
+        "stars": 213,
+        "url": "https://github.com/user-4401/warren-buffett-archive",
+        "created": "2026-12-03T21:16:50Z",
+        "topics": [],
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05",
+        "starsAtFirstSeen": 213
+      },
+      "ForceCarpenterHearth/freellmapi-hub": {
+        "name": "ForceCarpenterHearth/freellmapi-hub",
+        "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+        "language": null,
+        "stars": 212,
+        "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+        "created": "2026-12-04T00:15:51Z",
+        "topics": [
+          "ai-gateway",
+          "api-gateway",
+          "fork",
+          "free-llm"
+        ],
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05",
+        "starsAtFirstSeen": 212
+      },
+      "Spymcconnector/hyperframes-studio-plus": {
+        "name": "Spymcconnector/hyperframes-studio-plus",
+        "description": "Community fork of HyperFrames — the open-source AI video editor where you write HTML and render MP4, with a bundled portable Studio app, extra render presets and batch export.",
+        "language": null,
+        "stars": 210,
+        "url": "https://github.com/Spymcconnector/hyperframes-studio-plus",
+        "created": "2026-12-04T00:15:52Z",
+        "topics": [
+          "ai-video",
+          "ffmpeg",
+          "fork",
+          "html"
+        ],
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05",
+        "starsAtFirstSeen": 210
+      },
+      "GTA-Vl-Port-PC/.github": {
+        "name": "GTA-Vl-Port-PC/.github",
+        "description": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
+        "language": null,
+        "stars": 210,
+        "url": "https://github.com/GTA-Vl-Port-PC/.github",
+        "created": "2026-12-04T14:53:13Z",
+        "topics": [
+          "cyberleak-launcher",
+          "game-software",
+          "grand-theft-auto-v",
+          "gta"
+        ],
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05",
+        "starsAtFirstSeen": 210
       }
     },
     "posts": {
@@ -13333,7 +13462,7 @@
         "discussion": "https://news.ycombinator.com/item?id=50536468",
         "created": "2026-11-17T19:01:43.000Z",
         "firstSeen": "2026-11-18",
-        "lastSeen": "2026-12-04"
+        "lastSeen": "2026-12-05"
       },
       "https://news.ycombinator.com/item?id=50539610": {
         "source": "hn",
@@ -13410,7 +13539,7 @@
         "discussion": "https://news.ycombinator.com/item?id=50549188",
         "created": "2026-11-18T17:26:28.000Z",
         "firstSeen": "2026-11-19",
-        "lastSeen": "2026-12-04"
+        "lastSeen": "2026-12-05"
       },
       "https://news.ycombinator.com/item?id=50558906": {
         "source": "hn",
@@ -13432,7 +13561,7 @@
         "discussion": "https://news.ycombinator.com/item?id=50562320",
         "created": "2026-11-19T16:34:04.000Z",
         "firstSeen": "2026-11-19",
-        "lastSeen": "2026-12-04"
+        "lastSeen": "2026-12-05"
       },
       "https://news.ycombinator.com/item?id=50561515": {
         "source": "showhn",
@@ -13707,7 +13836,7 @@
         "discussion": "https://news.ycombinator.com/item?id=50634426",
         "created": "2026-11-24T20:44:15.000Z",
         "firstSeen": "2026-11-25",
-        "lastSeen": "2026-12-04"
+        "lastSeen": "2026-12-05"
       },
       "https://news.ycombinator.com/item?id=50637220": {
         "source": "hn",
@@ -13839,7 +13968,7 @@
         "discussion": "https://lobste.rs/s/w4kxiz/how_winhelp_files_work",
         "created": "2026-11-26T06:39:00.543Z",
         "firstSeen": "2026-11-26",
-        "lastSeen": "2026-12-04"
+        "lastSeen": "2026-12-05"
       },
       "https://news.ycombinator.com/item?id=50658191": {
         "source": "showhn",
@@ -14406,34 +14535,34 @@
         "source": "showhn",
         "title": "ArkType 3.0 – Set-theoretic precompiled TS validator",
         "url": "https://arktype.io/docs/blog/3.0",
-        "points": 48,
-        "comments": 13,
+        "points": 51,
+        "comments": 14,
         "discussion": "https://news.ycombinator.com/item?id=50749041",
         "created": "2026-12-03T17:15:40.000Z",
         "firstSeen": "2026-12-04",
-        "lastSeen": "2026-12-04"
+        "lastSeen": "2026-12-05"
       },
       "https://news.ycombinator.com/item?id=50746009": {
         "source": "showhn",
         "title": "Nixorium – NixOS fleet management, in daily use in my school's labs",
         "url": "https://github.com/giovantenne/nixorium",
-        "points": 144,
+        "points": 146,
         "comments": 52,
         "discussion": "https://news.ycombinator.com/item?id=50746009",
         "created": "2026-12-03T14:15:12.000Z",
         "firstSeen": "2026-12-04",
-        "lastSeen": "2026-12-04"
+        "lastSeen": "2026-12-05"
       },
       "https://news.ycombinator.com/item?id=50744619": {
         "source": "showhn",
         "title": "HyScribe – A drop-in replacement for WordPress, written in Rust",
         "url": "https://github.com/hyscaler/HyScribe",
-        "points": 92,
-        "comments": 76,
+        "points": 94,
+        "comments": 80,
         "discussion": "https://news.ycombinator.com/item?id=50744619",
         "created": "2026-12-03T12:28:00.000Z",
         "firstSeen": "2026-12-04",
-        "lastSeen": "2026-12-04"
+        "lastSeen": "2026-12-05"
       },
       "https://news.ycombinator.com/item?id=50742379": {
         "source": "showhn",
@@ -14511,153 +14640,164 @@
         "created": "2026-12-03T06:51:12.000Z",
         "firstSeen": "2026-12-04",
         "lastSeen": "2026-12-04"
+      },
+      "https://news.ycombinator.com/item?id=50766754": {
+        "source": "showhn",
+        "title": "AI tools that run in browser via WebGPU with no uploads",
+        "url": "https://offlaneai.com/",
+        "points": 32,
+        "comments": 11,
+        "discussion": "https://news.ycombinator.com/item?id=50766754",
+        "created": "2026-12-04T20:58:12.000Z",
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05"
+      },
+      "https://news.ycombinator.com/item?id=50762625": {
+        "source": "showhn",
+        "title": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "url": "https://github.com/weavon/weavon",
+        "points": 260,
+        "comments": 120,
+        "discussion": "https://news.ycombinator.com/item?id=50762625",
+        "created": "2026-12-04T16:03:19.000Z",
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05"
+      },
+      "https://news.ycombinator.com/item?id=50746660": {
+        "source": "showhn",
+        "title": "Fuck it – how I surrendered my privacy to agents",
+        "url": "https://dthree.github.io/posts/surrendered-my-privacy-to-agents/",
+        "points": 33,
+        "comments": 14,
+        "discussion": "https://news.ycombinator.com/item?id=50746660",
+        "created": "2026-12-03T14:56:33.000Z",
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05"
+      },
+      "https://news.ycombinator.com/item?id=50769342": {
+        "source": "hn",
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "points": 152,
+        "comments": 84,
+        "discussion": "https://news.ycombinator.com/item?id=50769342",
+        "created": "2026-12-05T01:56:13.000Z",
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05"
+      },
+      "https://news.ycombinator.com/item?id=50764457": {
+        "source": "hn",
+        "title": "Open Source Volumetric Capture",
+        "url": "https://ritmps.github.io/chumps/",
+        "points": 150,
+        "comments": 1,
+        "discussion": "https://news.ycombinator.com/item?id=50764457",
+        "created": "2026-12-04T18:01:59.000Z",
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-05"
       }
     }
   },
   "reading": {
-    "fetchedAt": "2026-12-04T14:39:12.183Z",
+    "fetchedAt": "2026-12-05T06:34:38.588Z",
     "hn": [
       {
-        "title": "Rex is now available to everyone",
-        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-        "points": 962,
-        "comments": 336,
-        "discussion": "https://news.ycombinator.com/item?id=50749139"
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html",
+        "points": 849,
+        "comments": 587,
+        "discussion": "https://news.ycombinator.com/item?id=50762585"
       },
       {
-        "title": "Prelude 9B open European model",
-        "url": "https://openeurollm.eu/blog/prelude-announcement",
-        "points": 929,
-        "comments": 251,
-        "discussion": "https://news.ycombinator.com/item?id=50749376"
+        "title": "Intellectual Debt After Generative AI",
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "points": 542,
+        "comments": 372,
+        "discussion": "https://news.ycombinator.com/item?id=50757517"
       },
       {
-        "title": "Cloudflare will be fully post-quantum in 2027",
-        "url": "https://blog.cloudflare.com/project-quantum-leap/",
-        "points": 883,
-        "comments": 442,
-        "discussion": "https://news.ycombinator.com/item?id=50744609"
+        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "url": "https://cleanyour.tv",
+        "points": 480,
+        "comments": 167,
+        "discussion": "https://news.ycombinator.com/item?id=50762368"
       },
       {
-        "title": "Qwen4-35B-A3B",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "points": 825,
-        "comments": 199,
-        "discussion": "https://news.ycombinator.com/item?id=50755448"
+        "title": "Into which trinitarian heresy hath ye fallen?",
+        "url": "https://blesswrong.com",
+        "points": 439,
+        "comments": 332,
+        "discussion": "https://news.ycombinator.com/item?id=50764235"
       },
       {
-        "title": "How far behind are open-weight models?",
-        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-        "points": 735,
-        "comments": 581,
-        "discussion": "https://news.ycombinator.com/item?id=50748168"
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "points": 431,
+        "comments": 179,
+        "discussion": "https://news.ycombinator.com/item?id=50768834"
       },
       {
-        "title": "I quit big tech to build with AI",
-        "url": "https://drawsolve.com/blog/building-with-ai",
-        "points": 712,
-        "comments": 356,
-        "discussion": "https://news.ycombinator.com/item?id=50754860"
+        "title": "I just heard from a reliable source that ECC P-256 was broken",
+        "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+        "points": 376,
+        "comments": 173,
+        "discussion": "https://news.ycombinator.com/item?id=50767100"
       },
       {
-        "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-        "points": 536,
-        "comments": 180,
-        "discussion": "https://news.ycombinator.com/item?id=50747624"
+        "title": "Claude still falls for old jailbreak exploits",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "points": 340,
+        "comments": 192,
+        "discussion": "https://news.ycombinator.com/item?id=50764475"
       },
       {
-        "title": "Post-quantum key exchange in Tailscale v1.106",
-        "url": "https://tailscale.com/blog/pqc-key-exchange",
-        "points": 473,
-        "comments": 87,
-        "discussion": "https://news.ycombinator.com/item?id=50750276"
+        "title": "Got PQC?",
+        "url": "https://www.gotpqc.com",
+        "points": 327,
+        "comments": 164,
+        "discussion": "https://news.ycombinator.com/item?id=50759568"
       },
       {
-        "title": "Laravel for COBOL",
-        "url": "https://github.com/pihedy/laravel-cobol",
-        "points": 459,
-        "comments": 161,
-        "discussion": "https://news.ycombinator.com/item?id=50748433"
+        "title": "An OS with no threads: The Actor Model",
+        "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+        "points": 317,
+        "comments": 143,
+        "discussion": "https://news.ycombinator.com/item?id=50758542"
       },
       {
-        "title": "Keeping HTTPS Connections Safe in Chrome",
-        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-        "points": 375,
-        "comments": 200,
-        "discussion": "https://news.ycombinator.com/item?id=50756729"
+        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "url": "https://github.com/weavon/weavon",
+        "points": 260,
+        "comments": 119,
+        "discussion": "https://news.ycombinator.com/item?id=50762625"
       }
     ],
     "lobsters": [
       {
-        "title": "Rex is now available to everyone",
-        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-        "points": 69,
-        "comments": 74,
-        "discussion": "https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone",
-        "tags": [
-          "release"
-        ]
-      },
-      {
-        "title": "1.1.1.1 is a palindrome",
-        "url": "https://cachebag.sh/journal/palindrome/",
-        "points": 60,
-        "comments": 18,
-        "discussion": "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
-        "tags": [
-          "linux",
-          "networking",
-          "rust"
-        ]
-      },
-      {
-        "title": "An interactive reading of the leaked Windows XP source code",
-        "url": "https://lr0.org/blog/p/winxp/",
-        "points": 38,
-        "comments": 8,
-        "discussion": "https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp",
-        "tags": [
-          "historical",
-          "windows"
-        ]
-      },
-      {
-        "title": "Wax: A User-Friendly Syntax for WebAssembly",
-        "url": "https://tarides.com/blog/2026-11-26-wax/",
-        "points": 32,
-        "comments": 5,
-        "discussion": "https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly",
-        "tags": [
-          "wasm"
-        ]
-      },
-      {
-        "title": "How I almost found the eMudhra d=4 Private Key",
-        "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-        "points": 37,
-        "comments": 2,
-        "discussion": "https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key",
-        "tags": [
-          "cryptography"
-        ]
-      },
-      {
-        "title": "NixOS 26.11 released",
-        "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-        "points": 85,
+        "title": "Post-Quantum GitHub SSH",
+        "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+        "points": 65,
         "comments": 13,
-        "discussion": "https://lobste.rs/s/pqbxd3/nixos_26_11_released",
+        "discussion": "https://lobste.rs/s/xibh7v/post_quantum_github_ssh",
         "tags": [
-          "nix",
-          "release"
+          "security"
+        ]
+      },
+      {
+        "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+        "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+        "points": 6,
+        "comments": 6,
+        "discussion": "https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd",
+        "tags": [
+          "performance"
         ]
       },
       {
         "title": "An OS with no threads - The Actor Model",
         "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-        "points": 7,
-        "comments": 0,
+        "points": 36,
+        "comments": 21,
         "discussion": "https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model",
         "tags": [
           "compsci",
@@ -14666,10 +14806,51 @@
         ]
       },
       {
+        "title": "Package Conflict Management and Build System Documentation",
+        "url": "https://ziglang.org/devlog/2026/#2026-12-04",
+        "points": 13,
+        "comments": 0,
+        "discussion": "https://lobste.rs/s/m0ralg/package_conflict_management_build",
+        "tags": [
+          "zig"
+        ]
+      },
+      {
+        "title": "The future of Lume",
+        "url": "https://lume.land/blog/posts/lume-4/",
+        "points": 9,
+        "comments": 4,
+        "discussion": "https://lobste.rs/s/nbq8tf/future_lume",
+        "tags": [
+          "nodejs",
+          "web"
+        ]
+      },
+      {
+        "title": "Rex is now available to everyone",
+        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "points": 85,
+        "comments": 107,
+        "discussion": "https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone",
+        "tags": [
+          "release"
+        ]
+      },
+      {
+        "title": "Wax: A User-Friendly Syntax for WebAssembly",
+        "url": "https://tarides.com/blog/2026-11-26-wax/",
+        "points": 67,
+        "comments": 10,
+        "discussion": "https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly",
+        "tags": [
+          "wasm"
+        ]
+      },
+      {
         "title": "What are you doing this weekend?",
         "url": "https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend",
-        "points": 4,
-        "comments": 5,
+        "points": 16,
+        "comments": 36,
         "discussion": "https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend",
         "tags": [
           "ask",
@@ -14677,26 +14858,26 @@
         ]
       },
       {
-        "title": "I can’t type Hindustani into my terminal emulator, and that makes me very sad",
-        "url": "https://ankursethi.com/blog/terminal-emulators-complex-scripts/",
-        "points": 54,
-        "comments": 8,
-        "discussion": "https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal",
+        "title": "Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta",
+        "url": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
+        "points": 4,
+        "comments": 5,
+        "discussion": "https://lobste.rs/s/3uef4o/easy_anti_cheat_for_linux_v2_brings",
         "tags": [
-          "a11y",
-          "culture"
+          "security"
         ]
       },
       {
-        "title": "from paper to screen: HarfBuzz and the shaping of digital text",
-        "url": "https://behdad.org/doc/from-paper-to-screen.pdf",
+        "title": "luaj, an implementation of Lua for JVM/J2ME",
+        "url": "http://luaj.org/luaj/3.0/README.html",
         "points": 8,
-        "comments": 2,
-        "discussion": "https://lobste.rs/s/bvav1e/from_paper_screen_harfbuzz_shaping",
+        "comments": 0,
+        "discussion": "https://lobste.rs/s/ynzpcm/luaj_implementation_lua_for_jvm_j2me",
         "tags": [
-          "design",
-          "graphics",
-          "pdf"
+          "compilers",
+          "java",
+          "lua",
+          "mobile"
         ]
       }
     ],
@@ -14704,8 +14885,8 @@
       {
         "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
         "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-        "points": 60,
-        "comments": 18,
+        "points": 93,
+        "comments": 81,
         "discussion": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
         "tags": [
           "ai",
@@ -14714,22 +14895,56 @@
         ]
       },
       {
-        "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
-        "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
-        "points": 52,
-        "comments": 8,
-        "discussion": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
+        "title": "What was your win this week?",
+        "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
+        "points": 82,
+        "comments": 44,
+        "discussion": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
         "tags": [
-          "productivity",
-          "learning",
-          "career"
+          "weeklyretro"
+        ]
+      },
+      {
+        "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
+        "url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
+        "points": 77,
+        "comments": 15,
+        "discussion": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
+        "tags": [
+          "discuss",
+          "community",
+          "opportunities"
+        ]
+      },
+      {
+        "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+        "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+        "points": 65,
+        "comments": 3,
+        "discussion": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+        "tags": [
+          "ai",
+          "womenintech",
+          "arduino"
+        ]
+      },
+      {
+        "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+        "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
+        "points": 63,
+        "comments": 7,
+        "discussion": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
+        "tags": [
+          "devchallenge",
+          "mlhacks",
+          "hackathon"
         ]
       },
       {
         "title": "☕ The Weekly Coffee #01 💟",
         "url": "https://dev.to/thethirdcup/the-weekly-coffee-01-2374",
-        "points": 40,
-        "comments": 19,
+        "points": 49,
+        "comments": 28,
         "discussion": "https://dev.to/thethirdcup/the-weekly-coffee-01-2374",
         "tags": [
           "discuss",
@@ -14738,10 +14953,22 @@
         ]
       },
       {
+        "title": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+        "url": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
+        "points": 46,
+        "comments": 21,
+        "discussion": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
+        "tags": [
+          "mcp",
+          "claude",
+          "opensource"
+        ]
+      },
+      {
         "title": "Make Claude Code Lean: Spend Less, Move Faster, Get More Done",
         "url": "https://dev.to/necoz/make-claude-code-lean-spend-less-move-faster-get-more-done-e1h",
-        "points": 37,
-        "comments": 8,
+        "points": 39,
+        "comments": 10,
         "discussion": "https://dev.to/necoz/make-claude-code-lean-spend-less-move-faster-get-more-done-e1h",
         "tags": [
           "ai",
@@ -14750,33 +14977,10 @@
         ]
       },
       {
-        "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
-        "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
-        "points": 35,
-        "comments": 6,
-        "discussion": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
-        "tags": [
-          "ai",
-          "googlecloud",
-          "gemini"
-        ]
-      },
-      {
-        "title": "A Little Appreciation for the Brains Behind Brain Buffering 🧠",
-        "url": "https://dev.to/_yourbrainbuffer_/a-little-appreciation-for-the-brains-behind-brain-buffering-16oj",
-        "points": 35,
-        "comments": 17,
-        "discussion": "https://dev.to/_yourbrainbuffer_/a-little-appreciation-for-the-brains-behind-brain-buffering-16oj",
-        "tags": [
-          "community",
-          "discuss"
-        ]
-      },
-      {
         "title": "cps - C Project Scaffold",
         "url": "https://dev.to/csm18/cps-c-project-scaffold-1in",
-        "points": 31,
-        "comments": 8,
+        "points": 36,
+        "comments": 10,
         "discussion": "https://dev.to/csm18/cps-c-project-scaffold-1in",
         "tags": [
           "c",
@@ -14785,72 +14989,22 @@
         ]
       },
       {
-        "title": "What was your win this week?",
-        "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
-        "points": 25,
-        "comments": 9,
-        "discussion": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
+        "title": "The Café Replaced Its Espresso Machine. Then Nobody Could Find Their Coffee",
+        "url": "https://dev.to/thethirdcup/the-cafe-replaced-its-espresso-machine-then-nobody-could-find-their-coffee-1j9k",
+        "points": 31,
+        "comments": 18,
+        "discussion": "https://dev.to/thethirdcup/the-cafe-replaced-its-espresso-machine-then-nobody-could-find-their-coffee-1j9k",
         "tags": [
-          "weeklyretro"
-        ]
-      },
-      {
-        "title": "Catbot Skin Update and Performance Optimization 🪞",
-        "url": "https://dev.to/annavi11arrea1/catbot-skin-update-and-performance-optimization-1n5g",
-        "points": 24,
-        "comments": 5,
-        "discussion": "https://dev.to/annavi11arrea1/catbot-skin-update-and-performance-optimization-1n5g",
-        "tags": [
-          "ai",
-          "blender",
-          "claude"
-        ]
-      },
-      {
-        "title": "Day 98: A Route to a Table and a Requirement That Looked Like Filler",
-        "url": "https://dev.to/ndcodes/day-98-a-route-to-a-table-and-a-requirement-that-looked-like-filler-1b5c",
-        "points": 24,
-        "comments": 0,
-        "discussion": "https://dev.to/ndcodes/day-98-a-route-to-a-table-and-a-requirement-that-looked-like-filler-1b5c",
-        "tags": [
-          "devops",
-          "terraform",
-          "azure"
+          "discuss",
+          "api",
+          "testing"
         ]
       }
     ]
   },
   "deepdives": {
-    "fetchedAt": "2026-12-04T14:39:12.183Z",
+    "fetchedAt": "2026-12-05T06:34:38.588Z",
     "candidates": {
-      "https://blog.cloudflare.com/ruby2shell-waf-protection": {
-        "source": "Cloudflare",
-        "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-        "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-        "published": "2026-11-20T20:24:38.000Z",
-        "summary": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap."
-      },
-      "https://blog.cloudflare.com/phpaftershell-waf-protection": {
-        "source": "Cloudflare",
-        "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-        "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-        "published": "2026-11-20T20:00:45.000Z",
-        "summary": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP flaws fixed in the same release."
-      },
-      "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent": {
-        "source": "Figma",
-        "title": "Workflow lab: Turning context into a plan with Specs and the Figma agent",
-        "url": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
-        "published": "2026-11-20T22:17:00.000Z",
-        "summary": "Bringing scattered context onto the canvas helps teams connect the diagrams, designs, and technical decisions they need to build, all in one place. This workflow shows how Specs and the Figma agent provide a container for that context so implementation is easy."
-      },
-      "https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws": {
-        "source": "AWS Architecture",
-        "title": "How Bee implemented Zero Operator Access for personal AI on AWS",
-        "url": "https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/",
-        "published": "2026-11-20T18:49:05.000Z",
-        "summary": "Bee, an Amazon company, built a personal AI wearable with no mechanism for operators (Bee engineers, other Amazon employees, or AWS infrastructure operators) to access customer data. Learn how Bee uses Amazon EC2 instance attestation and the AWS Nitro System to achieve Zero Operator Access (ZOA)."
-      },
       "https://progrium.xyz/articles/2026/single-binary-postgres": {
         "source": "Lobsters",
         "title": "How I Got Postgres into a Single Binary",
@@ -15250,376 +15404,26 @@
         "url": "https://shopify.engineering/option-standardization",
         "published": "2026-12-04T13:51:58.000Z",
         "summary": "“Color,” “Colour,” or “Style”: How Shopify uses LLMs to reconcile product options and recover missing choices for AI shopping."
+      },
+      "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search": {
+        "source": "Meta",
+        "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+        "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+        "published": "2026-12-04T18:56:54.000Z",
+        "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations. By treating engagement history as an indexed set [...]"
+      },
+      "https://shopify.engineering/bfcm-war-room": {
+        "source": "Shopify",
+        "title": "Inside Shopify's BFCM war room",
+        "url": "https://shopify.engineering/bfcm-war-room",
+        "published": "2026-12-04T16:25:40.000Z",
+        "summary": "A glimpse at the people and infrastructure behind 13.1 million requests per second and $18.1 billion in merchant sales during BFCM ’26."
       }
     }
   },
   "world": {
-    "fetchedAt": "2026-12-04T14:39:12.183Z",
+    "fetchedAt": "2026-12-05T06:34:38.588Z",
     "candidates": {
-      "https://yourstory.com/2026/12/4basecare-indian-cancer-data-ai-treatment": {
-        "source": "YourStory",
-        "title": "4baseCare uses cancer data to build diagnostic tests and an AI treatment platform",
-        "url": "https://yourstory.com/2026/12/4basecare-indian-cancer-data-ai-treatment",
-        "published": "2026-12-02T01:45:00.000Z",
-        "summary": "Bengaluru startup 4baseCare is building cancer tests based on genomic data from patients and an AI platform to help doctors identify treatments using similar patient cases."
-      },
-      "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=rss&at_campaign=rss": {
-        "source": "BBC Technology",
-        "title": "Could hackers take control of your car?",
-        "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-02T00:49:42.000Z",
-        "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers."
-      },
-      "https://yourstory.com/2026/12/amazon-unveils-ergo-custom-hardware-to-fuel-agentic-cloud-era": {
-        "source": "YourStory",
-        "title": "Amazon unveils Ergo, custom hardware to fuel agentic cloud era",
-        "url": "https://yourstory.com/2026/12/amazon-unveils-ergo-custom-hardware-to-fuel-agentic-cloud-era",
-        "published": "2026-12-02T00:37:26.000Z",
-        "summary": "At re:Invent 2026, AWS introduced Amazon Ergo alongside custom chips, mathematical reasoning controls, and collaborative team workspaces, establishing a robust cloud foundation built specifically for autonomous digital agents."
-      },
-      "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline": {
-        "source": "TechCrunch",
-        "title": "The unfolding Jensen Huang scandal: a timeline",
-        "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-        "published": "2026-12-01T23:45:58.000Z",
-        "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
-      },
-      "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch": {
-        "source": "TechCrunch",
-        "title": "You can now use Claude by talking to your Apple Watch",
-        "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-        "published": "2026-12-01T23:25:16.000Z",
-        "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
-      },
-      "https://yourstory.com/2026/12/an-ai-chip-every-14-seconds-aws-chief-details-cloud-blitz-for-the-agentic-era": {
-        "source": "YourStory",
-        "title": "An AI chip every 14 seconds: AWS chief details cloud blitz for the agentic era",
-        "url": "https://yourstory.com/2026/12/an-ai-chip-every-14-seconds-aws-chief-details-cloud-blitz-for-the-agentic-era",
-        "published": "2026-12-01T23:07:56.000Z",
-        "summary": "AWS is re-engineering its global cloud infrastructure for autonomous AI agents, installing custom chips every 14 seconds while deploying automated reasoning security to prevent runaway machine-speed failures."
-      },
-      "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long": {
-        "source": "TechCrunch",
-        "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-        "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
-        "published": "2026-12-01T23:00:00.000Z",
-        "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide."
-      },
-      "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers": {
-        "source": "The Verge",
-        "title": "Congress passed a giant infrastructure bill",
-        "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-        "published": "2026-12-01T22:59:01.000Z",
-        "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but […]"
-      },
-      "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill": {
-        "source": "The Verge",
-        "title": "Jensen Huang’s congressional gauntlet is just getting started",
-        "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-        "published": "2026-12-01T22:53:54.000Z",
-        "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his […]"
-      },
-      "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight": {
-        "source": "Ars Technica",
-        "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
-        "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-        "published": "2026-12-01T22:51:08.000Z",
-        "summary": "The FAA head flagged a tech issue without committing to a better process."
-      },
-      "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest": {
-        "source": "The Verge",
-        "title": "Itch.io announces indie game festival after Steam cancellation",
-        "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-        "published": "2026-12-01T22:30:58.000Z",
-        "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get […]"
-      },
-      "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history": {
-        "source": "The Verge",
-        "title": "Google will allow you to opt out of AI training without losing your search history",
-        "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-        "published": "2026-12-01T22:15:33.000Z",
-        "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]"
-      },
-      "https://yourstory.com/2026/12/sam-altman-says-what-ai-can-do-will-totally-change-by-the-end-of-2027": {
-        "source": "YourStory",
-        "title": "Sam Altman says what AI can do will ‘totally change’ by end of 2027",
-        "url": "https://yourstory.com/2026/12/sam-altman-says-what-ai-can-do-will-totally-change-by-the-end-of-2027",
-        "published": "2026-12-01T22:11:40.000Z",
-        "summary": "Sam Altman expects AI to advance faster in 2027, helping people tackle complex engineering and scientific problems and achieve work that once required entire teams."
-      },
-      "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities": {
-        "source": "TechCrunch",
-        "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-        "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
-        "published": "2026-12-01T21:34:28.000Z",
-        "summary": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities."
-      },
-      "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores": {
-        "source": "The Verge",
-        "title": "Best Buy is selling physical movies in stores again",
-        "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
-        "published": "2026-12-01T21:33:49.000Z",
-        "summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its stores, and Best Buy CEO Jason Bonfig […]"
-      },
-      "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year": {
-        "source": "TechCrunch",
-        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-        "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-        "published": "2026-12-01T21:31:12.000Z",
-        "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
-      },
-      "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket": {
-        "source": "Ars Technica",
-        "title": "German company sets its sights on super heavy rocket after historic launch",
-        "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-        "published": "2026-12-01T21:21:33.000Z",
-        "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad."
-      },
-      "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder": {
-        "source": "TechCrunch",
-        "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-        "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-        "published": "2026-12-01T21:21:29.000Z",
-        "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
-      },
-      "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=rss&at_campaign=rss": {
-        "source": "BBC Technology",
-        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-        "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-01T21:10:26.000Z",
-        "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
-      },
-      "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn": {
-        "source": "Ars Technica",
-        "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-        "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
-        "published": "2026-12-01T21:10:04.000Z",
-        "summary": "Xerox is making new QR code stickers for the affected devices in the UK."
-      },
-      "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped": {
-        "source": "The Verge",
-        "title": "Anthropic seemed poised to end privacy — then its research dropped",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-        "published": "2026-12-01T21:07:43.000Z",
-        "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]"
-      },
-      "https://www.theregister.com/off-prem/2026/12/01/nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream/5313789": {
-        "source": "The Register",
-        "title": "Nvidia signs on to Elon Musk’s space datacenter pipe dream",
-        "url": "https://www.theregister.com/off-prem/2026/12/01/nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream/5313789",
-        "published": "2026-12-01T21:02:49.000Z",
-        "summary": "Getting GPUs into orbit may be the easy part"
-      },
-      "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave": {
-        "source": "Ars Technica",
-        "title": "Making cement in seconds just needs a really big microwave",
-        "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-        "published": "2026-12-01T21:01:18.000Z",
-        "summary": "Approach can also recycle material from ground-up concrete."
-      },
-      "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden": {
-        "source": "TechCrunch",
-        "title": "There’s a lot of open-source robotics data all of a sudden",
-        "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-        "published": "2026-12-01T20:50:04.000Z",
-        "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
-      },
-      "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report": {
-        "source": "The Verge",
-        "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-        "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-        "published": "2026-12-01T20:45:10.000Z",
-        "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]"
-      },
-      "https://www.theverge.com/tech/1048365/meta-irl-local-events-app": {
-        "source": "The Verge",
-        "title": "Meta is launching a new app to help you find local events",
-        "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
-        "published": "2026-12-01T20:18:03.000Z",
-        "summary": "Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS and on Android, and it already has an App Store listing that includes an […]"
-      },
-      "https://www.theregister.com/ai-and-ml/2026/12/01/crowdgpt-invites-everyone-to-pitch-in-gpu-cycles-for-its-ai-barn-raising-project/5313783": {
-        "source": "The Register",
-        "title": "CrowdGPT invites everyone to pitch in GPU cycles for its AI barn-raising project",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/01/crowdgpt-invites-everyone-to-pitch-in-gpu-cycles-for-its-ai-barn-raising-project/5313783",
-        "published": "2026-12-01T20:17:55.000Z",
-        "summary": "Why rely on dedicated GPU clusters when volunteers have a whole bunch of home computers?"
-      },
-      "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations": {
-        "source": "TechCrunch",
-        "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-        "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-        "published": "2026-12-01T20:16:23.000Z",
-        "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
-      },
-      "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale": {
-        "source": "TechCrunch",
-        "title": "Meta’s Muse Charm is officially on sale",
-        "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-        "published": "2026-12-01T20:11:18.000Z",
-        "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
-      },
-      "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale": {
-        "source": "The Verge",
-        "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-        "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-        "published": "2026-12-01T19:39:34.000Z",
-        "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, […]"
-      },
-      "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation": {
-        "source": "TechCrunch",
-        "title": "AI data startup Eon raises $250M at $7B valuation",
-        "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-        "published": "2026-12-01T19:38:52.000Z",
-        "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion."
-      },
-      "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=rss&at_campaign=rss": {
-        "source": "BBC Technology",
-        "title": "Canada warns some public websites may go offline after AI cyber threats",
-        "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-01T19:35:47.000Z",
-        "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions."
-      },
-      "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps": {
-        "source": "The Verge",
-        "title": "Wrapped 2026: the annual app recaps are back again",
-        "url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
-        "published": "2026-12-01T19:17:51.000Z",
-        "summary": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in with shareable yearly summaries of their own. […]"
-      },
-      "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means": {
-        "source": "Ars Technica",
-        "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-        "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-        "published": "2026-12-01T19:17:08.000Z",
-        "summary": "New algorithm is wildly impractical. Here's why it matters anyway."
-      },
-      "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752": {
-        "source": "The Register",
-        "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
-        "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
-        "published": "2026-12-01T19:15:38.000Z",
-        "summary": "Uncle Sam's alert follows similar disclosures from the UK and Canada"
-      },
-      "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more": {
-        "source": "Ars Technica",
-        "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
-        "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
-        "published": "2026-12-01T19:00:41.000Z",
-        "summary": "New features are rolling out on Android starting today."
-      },
-      "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find": {
-        "source": "TechCrunch",
-        "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-        "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-        "published": "2026-12-01T18:59:25.000Z",
-        "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
-      },
-      "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress": {
-        "source": "Ars Technica",
-        "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-        "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
-        "published": "2026-12-01T18:40:54.000Z",
-        "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia."
-      },
-      "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest": {
-        "source": "Ars Technica",
-        "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
-        "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
-        "published": "2026-12-01T18:30:04.000Z",
-        "summary": "Best Buy said it would stop selling physical movie discs in 2024."
-      },
-      "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron": {
-        "source": "Ars Technica",
-        "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
-        "url": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
-        "published": "2026-12-01T18:07:21.000Z",
-        "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\""
-      },
-      "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745": {
-        "source": "The Register",
-        "title": "Faced with AI agent quack-up, AWS embraces Duck",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
-        "published": "2026-12-01T18:03:35.000Z",
-        "summary": "Cloud biz picks DuckDB as its universal analytics SQL engine"
-      },
-      "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust": {
-        "source": "TechCrunch",
-        "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-        "published": "2026-12-01T17:45:00.000Z",
-        "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
-      },
-      "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out": {
-        "source": "Ars Technica",
-        "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
-        "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
-        "published": "2026-12-01T17:32:56.000Z",
-        "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views."
-      },
-      "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677": {
-        "source": "The Register",
-        "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
-        "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
-        "published": "2026-12-01T17:23:00.000Z",
-        "summary": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems"
-      },
-      "https://www.thehindu.com/sci-tech/technology/anthropic-says-no-immediate-threat-to-online-security/article71766539.ece": {
-        "source": "The Hindu",
-        "title": "Anthropic says no immediate threat to online security",
-        "url": "https://www.thehindu.com/sci-tech/technology/anthropic-says-no-immediate-threat-to-online-security/article71766539.ece",
-        "published": "2026-12-01T17:01:44.000Z",
-        "summary": "The findings come as global unease mounts over how well leading labs can control increasingly autonomous systems and how quantum computers may be able to crack cryptography systems that have long protected sensitive user data"
-      },
-      "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531": {
-        "source": "The Register",
-        "title": "AWS presents a new way to rein in rogue agents",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
-        "published": "2026-12-01T16:30:00.000Z",
-        "summary": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules"
-      },
-      "https://www.theregister.com/on-prem/2026/12/01/hpe-gives-private-ai-agents-tighter-reins-and-a-spending-limit/5313652": {
-        "source": "The Register",
-        "title": "HPE gives private AI agents tighter reins and a spending limit",
-        "url": "https://www.theregister.com/on-prem/2026/12/01/hpe-gives-private-ai-agents-tighter-reins-and-a-spending-limit/5313652",
-        "published": "2026-12-01T15:45:00.000Z",
-        "summary": "Model routing arrives in early 2027, followed by larger GPU configurations and dedicated CPU execution"
-      },
-      "https://www.theregister.com/networks/2026/12/01/bt-payments-site-still-offline-after-days-long-down-time/5313669": {
-        "source": "The Register",
-        "title": "BT payments site still offline after days-long down time",
-        "url": "https://www.theregister.com/networks/2026/12/01/bt-payments-site-still-offline-after-days-long-down-time/5313669",
-        "published": "2026-12-01T15:27:26.000Z",
-        "summary": "Business customers unable to pay online while telecom giant's payment portal is unavailable for unspecified reasons"
-      },
-      "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science": {
-        "source": "Ars Technica",
-        "title": "Is accountability coming for Trump administration's war on science?",
-        "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
-        "published": "2026-12-01T15:14:44.000Z",
-        "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee."
-      },
-      "https://spectrum.ieee.org/erector-set-inventor": {
-        "source": "IEEE Spectrum",
-        "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
-        "url": "https://spectrum.ieee.org/erector-set-inventor",
-        "published": "2026-12-01T15:00:01.000Z",
-        "summary": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures. Over the next few decades, the"
-      },
-      "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network": {
-        "source": "MIT Technology Review",
-        "title": "Building the next cognitive network",
-        "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-        "published": "2026-12-01T15:00:00.000Z",
-        "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently "
-      },
-      "https://www.theregister.com/cyber-crime/2026/12/01/iran-linked-crew-takes-aim-at-us-waterworks-britains-energy-sector/5313622": {
-        "source": "The Register",
-        "title": "Iran-linked crew takes aim at US waterworks, Britain's energy sector",
-        "url": "https://www.theregister.com/cyber-crime/2026/12/01/iran-linked-crew-takes-aim-at-us-waterworks-britains-energy-sector/5313622",
-        "published": "2026-12-01T14:44:00.000Z",
-        "summary": "CyberAv3ngers graduates from defacing industrial equipment to meddling with safety controls"
-      },
       "https://www.thehindu.com/sci-tech/technology/why-is-amazon-shutting-down-kindle-marketplace-in-india-explained/article71768253.ece": {
         "source": "The Hindu",
         "title": "Why is Amazon shutting down Kindle marketplace in India | Explained",
@@ -15668,111 +15472,6 @@
         "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
         "published": "2026-12-02T07:00:00.000Z",
         "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet."
-      },
-      "https://yourstory.com/2026/12/anthropic-ktaka-govt-to-partner-to-train-students-in-ai-skills-boost-citizen-services": {
-        "source": "YourStory",
-        "title": "Anthropic, K'taka govt to partner to train students in AI skills, boost citizen services",
-        "url": "https://yourstory.com/2026/12/anthropic-ktaka-govt-to-partner-to-train-students-in-ai-skills-boost-citizen-services",
-        "published": "2026-12-02T06:29:38.000Z",
-        "summary": "The initiative was announced after a meeting in Bengaluru on Wednesday between Mariano-Florentino (Tino) Cuéllar, Anthropic’s Chief Global Affairs Officer and the Minister for Home, Electronics, IT and BT, and e-Governance, Priyank Kharge."
-      },
-      "https://yourstory.com/2026/12/physicswallah-to-acquire-30-stake-college-vidya-rs-60-cr-51-teamlease-edtech-741-cr": {
-        "source": "YourStory",
-        "title": "Physicswallah to acquire 30% stake in College Vidya for Rs 60 Cr, 51% in TeamLease Edtech for 74.14 Cr",
-        "url": "https://yourstory.com/2026/12/physicswallah-to-acquire-30-stake-college-vidya-rs-60-cr-51-teamlease-edtech-741-cr",
-        "published": "2026-12-02T06:01:10.000Z",
-        "summary": "PhysicsWallah said it will acquire a 30% stake in College Vidya for over Rs 60 crore and TeamLease Edtech for Rs 74.14 crore in the first tranche of the deal, the company said in a late-night regulatory filing on Tuesday."
-      },
-      "https://www.theregister.com/networks/2026/12/02/the-best-heretical-ideas-in-networking-so-far/5313909": {
-        "source": "The Register",
-        "title": "The Best Heretical Ideas in Networking (so far)",
-        "url": "https://www.theregister.com/networks/2026/12/02/the-best-heretical-ideas-in-networking-so-far/5313909",
-        "published": "2026-12-02T05:52:37.000Z",
-        "summary": "Gigabit networks seemed impractical, and buffer sizing debates raged for ages"
-      },
-      "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=rss&at_campaign=rss": {
-        "source": "BBC Technology",
-        "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-        "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-02T04:45:43.000Z",
-        "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company."
-      },
-      "https://www.thehindu.com/sci-tech/technology/has-anthropics-ai-cracked-the-foundations-of-cryptographic-systems/article71767797.ece": {
-        "source": "The Hindu",
-        "title": "Has AI cracked the foundations of cryptographic systems?",
-        "url": "https://www.thehindu.com/sci-tech/technology/has-anthropics-ai-cracked-the-foundations-of-cryptographic-systems/article71767797.ece",
-        "published": "2026-12-02T04:45:09.000Z",
-        "summary": "While a stable and powerful quantum computer, using a specific method called Shor’s algorithm, can break RSA-2048 and ECC encryption systems, classical computers simply can’t. That’s why, when the rumour mill began to grind over the weekend, security experts were worried about the Pandora’s box this new capability of AI could open"
-      },
-      "https://www.theregister.com/offbeat/2026/12/02/airbus-flies-autonomous-helicopter-it-thinks-could-become-a-mothership-for-drones/5313901": {
-        "source": "The Register",
-        "title": "Airbus flies autonomous helicopter it thinks could become a mothership for drones",
-        "url": "https://www.theregister.com/offbeat/2026/12/02/airbus-flies-autonomous-helicopter-it-thinks-could-become-a-mothership-for-drones/5313901",
-        "published": "2026-12-02T04:40:57.000Z",
-        "summary": "Getting rid of a cockpit on the workhorse H145 means more room for cargo and fewer fears when carrying it into nasty places"
-      },
-      "https://yourstory.com/2026/12/words-of-wisdom-from-warren-buffett": {
-        "source": "YourStory",
-        "title": "Words of wisdom from Warren Buffett that will get you thinking",
-        "url": "https://yourstory.com/2026/12/words-of-wisdom-from-warren-buffett",
-        "published": "2026-12-02T04:05:58.000Z",
-        "summary": "The legendary investor had an innate sense of humour and an unfiltered approach when it came to talking about the cold, hard facts of life."
-      },
-      "https://www.thehindu.com/sci-tech/technology/why-is-deepseek-the-low-cost-ai-challenger-that-shunned-outside-investors-raising-nearly-23-billion-explained/article71766017.ece": {
-        "source": "The Hindu",
-        "title": "Why is DeepSeek, the low-cost AI challenger that shunned outside investors, raising nearly $23 billion? | Explained",
-        "url": "https://www.thehindu.com/sci-tech/technology/why-is-deepseek-the-low-cost-ai-challenger-that-shunned-outside-investors-raising-nearly-23-billion-explained/article71766017.ece",
-        "published": "2026-12-02T03:25:15.000Z",
-        "summary": "The Chinese AI company initially relied on its founder and his investment firm to finance its research. After resisting external funding, it has raised capital in two successive rounds. What changed?"
-      },
-      "https://www.thehindu.com/sci-tech/technology/amazon-to-shut-india-kindle-store-move-e-book-sales-to-us-site/article71767703.ece": {
-        "source": "The Hindu",
-        "title": "Amazon to shut India Kindle store, move e-book sales to U.S. site",
-        "url": "https://www.thehindu.com/sci-tech/technology/amazon-to-shut-india-kindle-store-move-e-book-sales-to-us-site/article71767703.ece",
-        "published": "2026-12-02T02:52:57.000Z",
-        "summary": "The Kindle retreat comes as the U.S.-based ‌company expands its data centre, cloud and e-commerce businesses in India"
-      },
-      "https://www.thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece": {
-        "source": "The Hindu",
-        "title": "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling",
-        "url": "https://www.thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece",
-        "published": "2026-12-02T02:47:33.000Z",
-        "summary": "The comments from the two Republican committee chairmen contrasted with the stance of President Donald Trump, who has stood by Mr. Huang throughout the crisis"
-      },
-      "https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893": {
-        "source": "The Register",
-        "title": "Huawei Cloud starts renting its flagship GPU clusters to the world",
-        "url": "https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893",
-        "published": "2026-12-02T01:45:10.000Z",
-        "summary": "A few Ascend 950s get out, Nvidia hardware can’t (officially) get in"
-      },
-      "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855": {
-        "source": "The Register",
-        "title": "Amazon is back in the LLM race with open-weights Ergo",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
-        "published": "2026-12-02T00:19:27.000Z",
-        "summary": "Cogito ergo zero sum game"
-      },
-      "https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830": {
-        "source": "The Register",
-        "title": "The Trainium4 choo-choo is still rolling down the track, with bigger promises than before",
-        "url": "https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830",
-        "published": "2026-12-01T23:43:48.000Z",
-        "summary": "AWS boss promises faster Trainium4, HBM-less accelerators to challenge Groq, Cerebras"
-      },
-      "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838": {
-        "source": "The Register",
-        "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
-        "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
-        "published": "2026-12-01T23:38:28.000Z",
-        "summary": "Security safeguards were disabled for the test, but the models are evolving fast"
-      },
-      "https://www.thehindu.com/news/international/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-plans-to-apologise-for-affairs/article71766144.ece": {
-        "source": "The Hindu",
-        "title": "Nvidia’s Jensen Huang tells House panels he did not believe woman with whom he had affair was spy",
-        "url": "https://www.thehindu.com/news/international/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-plans-to-apologise-for-affairs/article71766144.ece",
-        "published": "2026-12-01T18:23:21.000Z",
-        "summary": "Jensen Huang, who arrived for the first of back-to-back hearings, also planned to use his testimony to wade into a debate central to the AI race, arguing his views against strict U.S. export controls"
       },
       "https://www.theregister.com/offbeat/2026/12/02/microsoft-veteran-reminds-devs-that-version-control-wont-number-their-releases/5313691": {
         "source": "The Register",
@@ -15836,13 +15535,6 @@
         "url": "https://www.thehindu.com/sci-tech/technology/amazon-cuts-white-collar-jobs-across-units-as-company-hosts-flashy-aws-show/article71767731.ece",
         "published": "2026-12-02T08:48:16.000Z",
         "summary": "The ‌job cuts affected fewer than 1,000 workers, according to a ‌person familiar with the matter"
-      },
-      "https://yourstory.com/2026/12/warren-buffett-dead": {
-        "source": "YourStory",
-        "title": "Rest in peace, Warren Buffett (1930–2026)",
-        "url": "https://yourstory.com/2026/12/warren-buffett-dead",
-        "published": "2026-12-02T02:52:04.000Z",
-        "summary": "Warren Buffett has died at 96. Read about his investing philosophy, annual letters, and bets in India."
       },
       "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=rss&at_campaign=rss": {
         "source": "BBC Technology",
@@ -15913,13 +15605,6 @@
         "url": "https://yourstory.com/2026/12/why-gen-z-turns-to-nostalgia-for-comfort-in-a-changing-world",
         "published": "2026-12-02T10:30:00.000Z",
         "summary": "From childhood cartoons and retro fashion to old music, discover why Gen Z is turning to nostalgia for comfort, connection and a sense of belonging."
-      },
-      "https://yourstory.com/2026/12/byjus-manipal-end-aakash-battle-zero21-is-scaling-its-ev-retrofit-biz": {
-        "source": "YourStory",
-        "title": "BYJU’S, Manipal end Aakash battle; How Zero21 is scaling its EV retrofit biz",
-        "url": "https://yourstory.com/2026/12/byjus-manipal-end-aakash-battle-zero21-is-scaling-its-ev-retrofit-biz",
-        "published": "2026-12-02T02:00:00.000Z",
-        "summary": "The National Company Law Tribunal has approved a comprehensive settlement between the Manipal Education and Medical Group, BYJU’s parent Think & Learn Private Limited, and GLAS Trust Company, ending the ownership and governance dispute over Aakash Educational Services Ltd."
       },
       "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries": {
         "source": "The Verge",
@@ -16326,13 +16011,6 @@
         "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
         "published": "2026-12-02T13:10:00.000Z",
         "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…"
-      },
-      "https://spectrum.ieee.org/ieee-president-note-december-2026": {
-        "source": "IEEE Spectrum",
-        "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
-        "url": "https://spectrum.ieee.org/ieee-president-note-december-2026",
-        "published": "2026-12-01T19:00:01.000Z",
-        "summary": "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes. Serving as your 2026 president has been one of the greatest honors of my professional life, and it has offered a rare vantage point to witness the full reach of IEEE’s mission. Over the course of this year, I have seen IEEE not as a set of independent p"
       },
       "https://yourstory.com/2026/12/flipkart-names-rohit-bhagat-as-executive-chair-ceo": {
         "source": "YourStory",
@@ -17222,47 +16900,376 @@
         "url": "https://www.thehindu.com/society/parenting-anxious-age-what-does-good-enough-look-like/article71739514.ece",
         "published": "2026-12-03T05:25:58.000Z",
         "summary": "In a time of global tension, digital overload and endless advice about raising children, experts say 2027 calls for a radical rethink: less perfection, more presence"
+      },
+      "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=rss&at_campaign=rss": {
+        "source": "BBC Technology",
+        "title": "Anthropic investor calls for global AI regulations or risk extinction",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-05T06:01:17.000Z",
+        "summary": "Billionaire investor tells the BBC if governments do not act he expects \"human extinction in the next few years\"."
+      },
+      "https://www.thehindu.com/sci-tech/technology/openai-finances-under-pressure-ahead-of-planned-ipo-reports/article71779905.ece": {
+        "source": "The Hindu",
+        "title": "OpenAI finances under pressure ahead of planned IPO: reports",
+        "url": "https://www.thehindu.com/sci-tech/technology/openai-finances-under-pressure-ahead-of-planned-ipo-reports/article71779905.ece",
+        "published": "2026-12-05T04:42:51.000Z",
+        "summary": "\"We're going to become a public company, which means we'll have increasing scrutiny on our business metrics,\" OpenAI President Greg Brockman wrote"
+      },
+      "https://yourstory.com/2026/12/why-people-are-becoming-selective-about-their-friendships": {
+        "source": "YourStory",
+        "title": "Why people are becoming selective about their friendships",
+        "url": "https://yourstory.com/2026/12/why-people-are-becoming-selective-about-their-friendships",
+        "published": "2026-12-05T04:30:00.000Z",
+        "summary": "Explore why people are becoming more selective about their social circles, prioritising meaningful friendships, emotional support and mutual respect."
+      },
+      "https://www.thehindu.com/sci-tech/technology/chinese-linked-hackers-said-to-have-hacked-several-us-agencies-report/article71779909.ece": {
+        "source": "The Hindu",
+        "title": "Chinese-linked hackers said to have hacked several U.S. agencies: Report",
+        "url": "https://www.thehindu.com/sci-tech/technology/chinese-linked-hackers-said-to-have-hacked-several-us-agencies-report/article71779909.ece",
+        "published": "2026-12-05T04:27:48.000Z",
+        "summary": "The hackers used an advanced AI hacking ‌tool, ​The New York ⁠Times reported on ‌Friday"
+      },
+      "https://www.thehindu.com/sci-tech/technology/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning/article71779903.ece": {
+        "source": "The Hindu",
+        "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+        "url": "https://www.thehindu.com/sci-tech/technology/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning/article71779903.ece",
+        "published": "2026-12-05T04:15:20.000Z",
+        "summary": "Experts have looked for clues in the NSA statement, issued on Wednesday, to determine which cryptographic algorithms might be at risk"
+      },
+      "https://www.thehindu.com/sci-tech/technology/bitcoin-slumps-10-to-fall-below-50000-as-tech-doubts-deepen/article71779912.ece": {
+        "source": "The Hindu",
+        "title": "Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen",
+        "url": "https://www.thehindu.com/sci-tech/technology/bitcoin-slumps-10-to-fall-below-50000-as-tech-doubts-deepen/article71779912.ece",
+        "published": "2026-12-05T03:46:32.000Z",
+        "summary": "Having dropped 12% on Thursday, the world's most popular cryptocurrency hit $48,234 on Friday evening in New York"
+      },
+      "https://www.thehindu.com/sci-tech/technology/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/article71779859.ece": {
+        "source": "The Hindu",
+        "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs",
+        "url": "https://www.thehindu.com/sci-tech/technology/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/article71779859.ece",
+        "published": "2026-12-05T03:00:47.000Z",
+        "summary": "Nvidia has missed a deadline for filing a quarterly report due to weaknesses in its internal controls over financial reporting"
+      },
+      "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues": {
+        "source": "TechCrunch",
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "published": "2026-12-05T01:29:08.000Z",
+        "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+      },
+      "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b": {
+        "source": "TechCrunch",
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "published": "2026-12-05T00:14:47.000Z",
+        "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+      },
+      "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license": {
+        "source": "The Verge",
+        "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+        "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+        "published": "2026-12-04T23:32:35.000Z",
+        "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]"
+      },
+      "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm": {
+        "source": "The Verge",
+        "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+        "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+        "published": "2026-12-04T22:57:28.000Z",
+        "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]"
+      },
+      "https://www.theverge.com/tldr/1050779/dare-for-adults": {
+        "source": "The Verge",
+        "title": "Drugs aren’t good for everyone",
+        "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+        "published": "2026-12-04T22:57:14.000Z",
+        "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]"
+      },
+      "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent": {
+        "source": "Ars Technica",
+        "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+        "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+        "published": "2026-12-04T22:52:03.000Z",
+        "summary": "Large companies must offer a real person within 15 minutes or schedule a call."
+      },
+      "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun": {
+        "source": "TechCrunch",
+        "title": "Yo is back to remind us of a time when the internet was fun",
+        "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+        "published": "2026-12-04T22:22:13.000Z",
+        "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more."
+      },
+      "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt": {
+        "source": "Ars Technica",
+        "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+        "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+        "published": "2026-12-04T22:14:15.000Z",
+        "summary": "LA used 100+ people and 2 helicopters in search for man."
+      },
+      "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips": {
+        "source": "TechCrunch",
+        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "published": "2026-12-04T22:07:35.000Z",
+        "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+      },
+      "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810": {
+        "source": "The Register",
+        "title": "Attackers batter open source medical record system a day after bugs disclosed",
+        "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+        "published": "2026-12-04T21:50:23.000Z",
+        "summary": "If you use OpenEMR, update to the latest fixed version ASAP"
+      },
+      "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook": {
+        "source": "The Verge",
+        "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+        "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+        "published": "2026-12-04T21:42:36.000Z",
+        "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]"
+      },
+      "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=rss&at_campaign=rss": {
+        "source": "BBC Technology",
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-04T21:14:42.000Z",
+        "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
+      },
+      "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing": {
+        "source": "Ars Technica",
+        "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+        "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+        "published": "2026-12-04T21:12:07.000Z",
+        "summary": "Jensen Huang wants to believe Nvidia did nothing wrong."
+      },
+      "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says": {
+        "source": "TechCrunch",
+        "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "published": "2026-12-04T21:02:42.000Z",
+        "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+      },
+      "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback": {
+        "source": "TechCrunch",
+        "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+        "published": "2026-12-04T20:51:06.000Z",
+        "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India."
+      },
+      "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777": {
+        "source": "The Register",
+        "title": "Researchers try and pin down exactly how fickle AI is with its changing answers",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+        "published": "2026-12-04T20:46:21.000Z",
+        "summary": "Embedding benchmark suggests self-hosting alone is no guarantee of reproducibility"
+      },
+      "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls": {
+        "source": "Ars Technica",
+        "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+        "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+        "published": "2026-12-04T20:37:49.000Z",
+        "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”"
+      },
+      "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march": {
+        "source": "Ars Technica",
+        "title": "Chrome will stop trusting popular HTTPS certificates in March",
+        "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+        "published": "2026-12-04T20:09:20.000Z",
+        "summary": "Google is suddenly hitting the gas on post-quantum HTTPS."
+      },
+      "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society": {
+        "source": "Ars Technica",
+        "title": "Ars Live: How to make sure AI benefits society",
+        "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+        "published": "2026-12-04T19:48:39.000Z",
+        "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+      },
+      "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine": {
+        "source": "Ars Technica",
+        "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+        "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+        "published": "2026-12-04T19:39:23.000Z",
+        "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation."
+      },
+      "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026": {
+        "source": "The Verge",
+        "title": "The Verge’s 2026 holiday gift guide",
+        "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+        "published": "2026-12-04T19:27:07.000Z",
+        "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]"
+      },
+      "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger": {
+        "source": "TechCrunch",
+        "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+        "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+        "published": "2026-12-04T18:52:15.000Z",
+        "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+      },
+      "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": {
+        "source": "The Verge",
+        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+        "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+        "published": "2026-12-04T18:45:03.000Z",
+        "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]"
+      },
+      "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece": {
+        "source": "The Hindu",
+        "title": "The case for a better bargain on AI investments in India",
+        "url": "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece",
+        "published": "2026-12-04T18:42:59.000Z",
+        "summary": "India could become a major global computing hub, but the value it retains will depend on the cost in power, water and public support"
+      },
+      "https://www.theregister.com/os-platforms/2026/12/04/fyshos-01-a-first-glimpse-of-tydes-all-new-all-go-desktop/5314728": {
+        "source": "The Register",
+        "title": "FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop",
+        "url": "https://www.theregister.com/os-platforms/2026/12/04/fyshos-01-a-first-glimpse-of-tydes-all-new-all-go-desktop/5314728",
+        "published": "2026-12-04T18:33:00.000Z",
+        "summary": "Although the environment is new, some of the components have been in the works for years"
+      },
+      "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program": {
+        "source": "Ars Technica",
+        "title": "The European Space Agency is seeking its own human spaceflight program",
+        "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+        "published": "2026-12-04T18:27:06.000Z",
+        "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\""
+      },
+      "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721": {
+        "source": "The Register",
+        "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
+        "published": "2026-12-04T18:03:45.000Z",
+        "summary": "Model gets it right 36% of the time from individual 10-second recordings"
+      },
+      "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale": {
+        "source": "The Verge",
+        "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+        "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+        "published": "2026-12-04T17:53:03.000Z",
+        "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […]"
+      },
+      "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge": {
+        "source": "Ars Technica",
+        "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+        "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+        "published": "2026-12-04T17:37:42.000Z",
+        "summary": "How a university team mixed people and tech to decide who needs treatment fast."
+      },
+      "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8": {
+        "source": "Ars Technica",
+        "title": "Research roundup: 6 cool science stories we almost missed",
+        "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+        "published": "2026-12-04T17:10:18.000Z",
+        "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more."
+      },
+      "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707": {
+        "source": "The Register",
+        "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+        "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+        "published": "2026-12-04T17:02:00.000Z",
+        "summary": "Three-month deadline set to raise resilience of web infrastructure"
+      },
+      "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity": {
+        "source": "Ars Technica",
+        "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+        "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+        "published": "2026-12-04T16:16:49.000Z",
+        "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS."
+      },
+      "https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612": {
+        "source": "The Register",
+        "title": "Microsoft updates Teams with unexpected meeting avoidance feature",
+        "url": "https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612",
+        "published": "2026-12-04T16:15:00.000Z",
+        "summary": "Desktop clients and browsers hit intermittent join failures, fix expected by December 9"
+      },
+      "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets": {
+        "source": "The Verge",
+        "title": "Sonos adds iPhone home screen widgets to its iOS app",
+        "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+        "published": "2026-12-04T16:00:12.000Z",
+        "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos […]"
+      },
+      "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix": {
+        "source": "The Verge",
+        "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+        "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+        "published": "2026-12-04T16:00:00.000Z",
+        "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film […]"
+      },
+      "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571": {
+        "source": "The Register",
+        "title": "Your coding agents are burying you in pull requests. Now what?",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571",
+        "published": "2026-12-04T16:00:00.000Z",
+        "summary": "PARTNER CONTENT: Code review and functional testing need to keep pace with AI coding agents if faster code generation is going to translate to faster releases"
+      },
+      "https://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701": {
+        "source": "The Register",
+        "title": "Good news, everyone! Fortnite on Linux is in beta",
+        "url": "https://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701",
+        "published": "2026-12-04T15:42:11.000Z",
+        "summary": "Commercial reality pushes for signed, sealed kernels and more"
+      },
+      "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute": {
+        "source": "The Verge",
+        "title": "Jensen Huang’s testimony does not compute",
+        "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+        "published": "2026-12-04T15:03:43.000Z",
+        "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have […]"
+      },
+      "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027": {
+        "source": "Ars Technica",
+        "title": "An unprecedented El Niño is making a bad climate situation worse",
+        "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+        "published": "2026-12-04T14:59:01.000Z",
+        "summary": "The weather pattern could push nearly 50 million more people into food insecurity."
+      },
+      "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694": {
+        "source": "The Register",
+        "title": "AI-wielding crooks help themselves to DoorDash user data",
+        "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+        "published": "2026-12-04T14:46:00.000Z",
+        "summary": "Delivery giant turns the same technology against intruders, but won't say how many people were affected"
+      },
+      "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595": {
+        "source": "The Register",
+        "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
+        "url": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
+        "published": "2026-12-04T14:01:00.000Z",
+        "summary": "Password resets alone won't evict crooks who've registered their own devices in victims' Entra ID environments"
+      },
+      "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation": {
+        "source": "YourStory",
+        "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
+        "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
+        "published": "2026-12-04T12:21:20.000Z",
+        "summary": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion."
+      },
+      "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december": {
+        "source": "YourStory",
+        "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
+        "url": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december",
+        "published": "2026-12-04T12:06:42.000Z",
+        "summary": "The Initial Public Offering (IPO) will comprise a fresh issue of up to Rs 3,350 crore, with no Offer For Sale (OFS) by existing shareholders."
+      },
+      "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece": {
+        "source": "The Hindu",
+        "title": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
+        "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
+        "published": "2026-12-04T07:35:59.000Z",
+        "summary": "It was in many ways a remarkable grilling of a man whose advanced chips are at the centre of artificial intelligence technology that could transform the economy"
+      },
+      "https://yourstory.com/2026/12/indias-rs-15000-crore-consulting-market-has-a-missing-middle-redseer": {
+        "source": "YourStory",
+        "title": "India's Rs 15,000 Cr consulting market has a missing middle: Redseer",
+        "url": "https://yourstory.com/2026/12/indias-rs-15000-crore-consulting-market-has-a-missing-middle-redseer",
+        "published": "2026-12-03T12:30:48.000Z",
+        "summary": "A homegrown firm says the growth is real, but the supply is not built for the companies that need it most."
       }
     }
   },
   "asks": {
-    "fetchedAt": "2026-12-04T14:39:12.183Z",
+    "fetchedAt": "2026-12-05T06:34:38.588Z",
     "candidates": {
-      "https://news.ycombinator.com/item?id=50716606": {
-        "title": "Ask HN: Who is hiring? (December 2026)",
-        "url": "https://news.ycombinator.com/item?id=50716606",
-        "points": 35,
-        "comments": 106,
-        "created": "2026-12-01T16:01:40.000Z"
-      },
-      "https://news.ycombinator.com/item?id=50716605": {
-        "title": "Ask HN: Who wants to be hired? (December 2026)",
-        "url": "https://news.ycombinator.com/item?id=50716605",
-        "points": 13,
-        "comments": 231,
-        "created": "2026-12-01T16:01:40.000Z"
-      },
-      "https://news.ycombinator.com/item?id=50722618": {
-        "title": "Tell HN: It's not just Claude, Codex (6.2-Astra Ultra) is also sabotaging work",
-        "url": "https://news.ycombinator.com/item?id=50722618",
-        "points": 11,
-        "comments": 3,
-        "created": "2026-12-01T23:30:01.000Z"
-      },
-      "https://news.ycombinator.com/item?id=50721503": {
-        "title": "Did social media kill personal spaces on the internet?",
-        "url": "https://news.ycombinator.com/item?id=50721503",
-        "points": 11,
-        "comments": 14,
-        "created": "2026-12-01T21:47:29.000Z"
-      },
-      "https://news.ycombinator.com/item?id=50720530": {
-        "title": "Ask HN: What Are You Working On (December 2026)",
-        "url": "https://news.ycombinator.com/item?id=50720530",
-        "points": 11,
-        "comments": 22,
-        "created": "2026-12-01T20:21:26.000Z"
-      },
       "https://news.ycombinator.com/item?id=50736332": {
         "title": "The New York Times is shutting down their API",
         "url": "https://news.ycombinator.com/item?id=50736332",
@@ -17297,40 +17304,26 @@
         "points": 12,
         "comments": 35,
         "created": "2026-12-04T03:15:18.000Z"
+      },
+      "https://news.ycombinator.com/item?id=50752017": {
+        "title": "Ask HN: What are you using for an IDE these days?",
+        "url": "https://news.ycombinator.com/item?id=50752017",
+        "points": 12,
+        "comments": 19,
+        "created": "2026-12-03T20:34:03.000Z"
+      },
+      "https://news.ycombinator.com/item?id=50763837": {
+        "title": "Ask HN: Will we need gyms for our brains in the age of AI?",
+        "url": "https://news.ycombinator.com/item?id=50763837",
+        "points": 11,
+        "comments": 7,
+        "created": "2026-12-04T17:22:09.000Z"
       }
     }
   },
   "launches": {
-    "fetchedAt": "2026-12-04T14:39:12.183Z",
+    "fetchedAt": "2026-12-05T06:34:38.588Z",
     "candidates": {
-      "https://www.producthunt.com/products/rankthesearch": {
-        "source": "Product Hunt",
-        "title": "RankTheSearch",
-        "url": "https://www.producthunt.com/products/rankthesearch",
-        "published": "2026-11-27T21:53:53.000Z",
-        "summary": "Make the TikTok posts your buyers are already searching for Discussion | Link"
-      },
-      "https://www.producthunt.com/products/stacktrace": {
-        "source": "Product Hunt",
-        "title": "Stacktrace",
-        "url": "https://www.producthunt.com/products/stacktrace",
-        "published": "2026-11-27T22:38:05.000Z",
-        "summary": "Real-time steering and guardrails for AI agents Discussion | Link"
-      },
-      "https://www.producthunt.com/products/wender": {
-        "source": "Product Hunt",
-        "title": "Wender Desktop",
-        "url": "https://www.producthunt.com/products/wender",
-        "published": "2026-11-27T17:15:03.000Z",
-        "summary": "A 100% free Paper alternative Discussion | Link"
-      },
-      "https://www.producthunt.com/products/opencrawl": {
-        "source": "Product Hunt",
-        "title": "OpenCrawl",
-        "url": "https://www.producthunt.com/products/opencrawl",
-        "published": "2026-11-27T22:38:08.000Z",
-        "summary": "Multiplayer for your coding agents Discussion | Link"
-      },
       "https://www.producthunt.com/products/pulldog": {
         "source": "Product Hunt",
         "title": "Pulldog",
@@ -17358,13 +17351,6 @@
         "url": "https://www.producthunt.com/products/context-dev",
         "published": "2026-11-29T03:57:43.000Z",
         "summary": "Find research papers from what you half remember Discussion | Link"
-      },
-      "https://www.producthunt.com/products/munito-ai": {
-        "source": "Product Hunt",
-        "title": "Munito AI",
-        "url": "https://www.producthunt.com/products/munito-ai",
-        "published": "2026-11-27T22:38:15.000Z",
-        "summary": "EU inference API for open models, private by default Discussion | Link"
       },
       "https://www.producthunt.com/products/parallel-4": {
         "source": "Product Hunt",
@@ -17429,13 +17415,6 @@
         "published": "2026-11-29T15:47:37.000Z",
         "summary": "AI agent for product data, listings and visuals Discussion | Link"
       },
-      "https://www.producthunt.com/products/superserve": {
-        "source": "Product Hunt",
-        "title": "Superserve",
-        "url": "https://www.producthunt.com/products/superserve",
-        "published": "2026-11-27T22:38:18.000Z",
-        "summary": "Virtual machines for long-running agents Discussion | Link"
-      },
       "https://www.producthunt.com/products/afterbuzz": {
         "source": "Product Hunt",
         "title": "Afterbuzz",
@@ -17449,13 +17428,6 @@
         "url": "https://www.producthunt.com/products/6-30",
         "published": "2026-11-30T02:19:16.000Z",
         "summary": "A calculator that actually sets alarms Discussion | Link"
-      },
-      "https://www.producthunt.com/products/rystic": {
-        "source": "Product Hunt",
-        "title": "Rystic",
-        "url": "https://www.producthunt.com/products/rystic",
-        "published": "2026-11-27T22:38:21.000Z",
-        "summary": "Realistic API simulators for testing your agents Discussion | Link"
       },
       "https://www.producthunt.com/products/heydot": {
         "source": "Product Hunt",
@@ -17597,13 +17569,6 @@
         "published": "2026-11-30T19:07:43.000Z",
         "summary": "Incorporate your LLC or Delaware C-corp today Discussion | Link"
       },
-      "https://www.producthunt.com/products/jinko": {
-        "source": "Product Hunt",
-        "title": "Jinko",
-        "url": "https://www.producthunt.com/products/jinko",
-        "published": "2026-11-27T22:38:24.000Z",
-        "summary": "Travel search and booking infrastructure for AI agents Discussion | Link"
-      },
       "https://www.producthunt.com/products/friday-work": {
         "source": "Product Hunt",
         "title": "Friday",
@@ -17722,13 +17687,6 @@
         "url": "https://www.producthunt.com/products/hawky-3",
         "published": "2026-12-01T18:07:10.000Z",
         "summary": "Paid Marketing Agentified Discussion | Link"
-      },
-      "https://www.producthunt.com/products/withvibe": {
-        "source": "Product Hunt",
-        "title": "withvibe",
-        "url": "https://www.producthunt.com/products/withvibe",
-        "published": "2026-11-27T17:21:32.000Z",
-        "summary": "Self-hosted AI dev environments your whole team can join Discussion | Link"
       },
       "https://www.producthunt.com/products/assemblyai": {
         "source": "Product Hunt",
@@ -17996,13 +17954,6 @@
         "published": "2026-11-30T09:40:15.000Z",
         "summary": "Spot fake exploits and hidden malware in GitHub repos Discussion | Link"
       },
-      "https://www.producthunt.com/products/pictory": {
-        "source": "Product Hunt",
-        "title": "Pictory",
-        "url": "https://www.producthunt.com/products/pictory",
-        "published": "2026-11-27T17:12:04.000Z",
-        "summary": "Make complete videos in Pictory, Claude, or ChatGPT Discussion | Link"
-      },
       "https://www.producthunt.com/products/minimax": {
         "source": "Product Hunt",
         "title": "MiniMax M4",
@@ -18156,11 +18107,18 @@
         "url": "https://www.producthunt.com/products/macex",
         "published": "2026-12-03T16:23:16.000Z",
         "summary": "The Pro Finder for your Mac. Find files by describing them! Discussion | Link"
+      },
+      "https://www.producthunt.com/products/loupe-7": {
+        "source": "Product Hunt",
+        "title": "Loupe",
+        "url": "https://www.producthunt.com/products/loupe-7",
+        "published": "2026-12-04T02:31:31.000Z",
+        "summary": "Point at your Mac app. Your agent fixes it. Discussion | Link"
       }
     }
   },
   "indiaIndustry": {
-    "fetchedAt": "2026-12-04T14:39:12.183Z",
+    "fetchedAt": "2026-12-05T06:34:38.588Z",
     "candidates": {
       "https://www.thehindu.com/business/industry/accenture-jio-to-invest-480-million-in-5050-ai-joint-venture/article71768926.ece": {
         "source": "The Hindu Business",
@@ -18350,159 +18308,6 @@
         "url": "https://inc42.com/buzz/accel-sells-70-lakh-swiggy-shares-cuts-stake-to-2-23/",
         "published": "2026-12-02T06:37:57.000Z",
         "summary": "VC firm Accel’s investment entity Accel Leaders 3 Holdings (Mauritius) sold 70 Lakh Swiggy shares through open-market transactions on Monday…"
-      },
-      "https://inc42.com/buzz/deloitte-in-talks-to-acquihire-rockets-50-member-team-ahead-of-shutdown-report": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "Deloitte In Talks To Acquihire Rocket’s 50-Member Team Ahead Of Shutdown: Report",
-        "url": "https://inc42.com/buzz/deloitte-in-talks-to-acquihire-rockets-50-member-team-ahead-of-shutdown-report/",
-        "published": "2026-12-02T06:14:58.000Z",
-        "summary": "Consulting firm Deloitte is in talks to acquihire around 50 employees of Accel-backed AI startup Rocket, which is winding down…"
-      },
-      "https://manufacturing.economictimes.indiatimes.com/news/industry/warren-buffett-the-oracle-of-omaha-dies-at-96/136361730": {
-        "source": "ET Manufacturing",
-        "region": "India",
-        "section": "industry",
-        "title": "Warren Buffett, the 'Oracle of Omaha,' dies at 96",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/warren-buffett-the-oracle-of-omaha-dies-at-96/136361730",
-        "published": "2026-12-02T06:13:49.000Z",
-        "summary": "Warren Buffett, the billionaire known as the 'Oracle of Omaha,' passed away at 96, leaving behind a legacy of investment acumen. He was instrumental in transforming Berkshire Hathaway into a powerhouse of vast success."
-      },
-      "https://inc42.com/buzz/paytm-shares-fall-4-6-after-vijay-shekhar-sharma-owned-entity-proposes-stake-sale": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "Paytm Shares Fall 4.6% After Vijay Shekhar Sharma-Owned Entity Proposes Stake Sale",
-        "url": "https://inc42.com/buzz/paytm-shares-fall-4-6-after-vijay-shekhar-sharma-owned-entity-proposes-stake-sale/",
-        "published": "2026-12-02T05:49:52.000Z",
-        "summary": "Shares of Paytm fell 4.6% to an intraday low of ₹1,731 apiece on the BSE after founder and CEO Vijay…"
-      },
-      "https://manufacturing.economictimes.indiatimes.com/news/industry/man-industries-bags-1200-crore-pipe-supply-orders/136360888": {
-        "source": "ET Manufacturing",
-        "region": "India",
-        "section": "industry",
-        "title": "MAN Industries bags ₹1,200 crore pipe supply orders",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/man-industries-bags-1200-crore-pipe-supply-orders/136360888",
-        "published": "2026-12-02T05:48:08.000Z",
-        "summary": "The orders are scheduled for execution over six to nine months and will take the company's unexecuted order book to approximately ₹4,500 crore."
-      },
-      "https://www.thehindu.com/business/industry/dr-reddys-resumes-commercial-supplies-of-semaglutide/article71766173.ece": {
-        "source": "The Hindu Business",
-        "region": "India",
-        "section": "industry",
-        "title": "Dr. Reddy’s resumes commercial supplies of semaglutide",
-        "url": "https://www.thehindu.com/business/Industry/dr-reddys-resumes-commercial-supplies-of-semaglutide/article71766173.ece",
-        "published": "2026-12-02T04:50:51.000Z",
-        "summary": "The issue has been resolved, following the completion of the required validation activities."
-      },
-      "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "PhysicsWallah To Buy Stakes In College Vidya, TeamLease EdTech For ₹134 Cr",
-        "url": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
-        "published": "2026-12-02T04:28:07.000Z",
-        "summary": "Listed edtech major PhysicsWallah’s (PW) board has approved acquisitions of stakes in College Vidya and TeamLease EdTech, with an initial…"
-      },
-      "https://inc42.com/buzz/aakash-ownership-battle-ends-2026s-star-studded-bets-more": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "Aakash Ownership Battle Ends, 2026’s Star-Studded Bets & More",
-        "url": "https://inc42.com/buzz/aakash-ownership-battle-ends-2026s-star-studded-bets-more/",
-        "published": "2026-12-02T02:30:43.000Z",
-        "summary": "Aakash Ownership Battle Ends After years of courtroom battles, the Aakash embroglio is now over. BYJU’S parent Think & Learn…"
-      },
-      "https://inc42.com/buzz/pakistan-directs-netflix-to-block-indian-content-in-tit-for-tat": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "Pakistan Directs Netflix To Block Indian Content In Tit-For-Tat",
-        "url": "https://inc42.com/buzz/pakistan-directs-netflix-to-block-indian-content-in-tit-for-tat/",
-        "published": "2026-12-01T20:35:23.000Z",
-        "summary": "The Pakistan Telecommunication Authority (PTA) has asked Netflix to suspend Indian-origin content in Pakistan. This comes days after Indian officials…"
-      },
-      "https://www.thehindu.com/business/industry/auto-industry-posts-modest-5-growth-as-gst-led-surge-fades/article71765947.ece": {
-        "source": "The Hindu Business",
-        "region": "India",
-        "section": "industry",
-        "title": "Auto industry posts modest 5% growth as GST-led surge fades",
-        "url": "https://www.thehindu.com/business/Industry/auto-industry-posts-modest-5-growth-as-gst-led-surge-fades/article71765947.ece",
-        "published": "2026-12-01T17:33:37.000Z",
-        "summary": "The industry is estimated to have clocked wholesale volumes of 4.40-4.45 lakh units during the month, according to back-of-the-envelope calculations by market leader Maruti Suzuki India Ltd (MSIL)."
-      },
-      "https://www.thehindu.com/business/industry/singapore-airlines-commits-8700-crore-to-air-india-funding/article71766366.ece": {
-        "source": "The Hindu Business",
-        "region": "India",
-        "section": "industry",
-        "title": "Singapore Airlines commits ₹8,700 crore to Air India funding",
-        "url": "https://www.thehindu.com/business/Industry/singapore-airlines-commits-8700-crore-to-air-india-funding/article71766366.ece",
-        "published": "2026-12-01T17:29:28.000Z",
-        "summary": "The commitment follows Tata Sons’ November 30 decision to allocate ₹23,000 crore to Air India over FY27 and FY28, with ₹11,500 crore earmarked for each financial year."
-      },
-      "https://www.thehindu.com/business/economy/diesel-consumption-falls-32-in-november-petrol-demand-rises-97/article71766348.ece": {
-        "source": "The Hindu Business",
-        "region": "India",
-        "section": "industry",
-        "title": "Diesel consumption falls 3.2% in November; petrol demand rises 9.7%",
-        "url": "https://www.thehindu.com/business/Economy/diesel-consumption-falls-32-in-november-petrol-demand-rises-97/article71766348.ece",
-        "published": "2026-12-01T17:23:51.000Z",
-        "summary": "Consumption of ATF declined 2.2%, LPG 13.2% in November."
-      },
-      "https://www.thehindu.com/business/industry/nmdcs-iron-ore-output-rose-20-in-oct-sales-8/article71766146.ece": {
-        "source": "The Hindu Business",
-        "region": "India",
-        "section": "industry",
-        "title": "NMDC’s iron ore output rose 20% in Nov., sales 8%",
-        "url": "https://www.thehindu.com/business/Industry/nmdcs-iron-ore-output-rose-20-in-oct-sales-8/article71766146.ece",
-        "published": "2026-12-01T17:18:58.000Z",
-        "summary": ""
-      },
-      "https://www.thehindu.com/business/economy/coal-indias-power-sector-supplies-surge-12-in-november-amid-elevated-festive-demand/article71766008.ece": {
-        "source": "The Hindu Business",
-        "region": "India",
-        "section": "industry",
-        "title": "Coal India’s power-sector supplies surge 12% in November amid elevated festive demand",
-        "url": "https://www.thehindu.com/business/Economy/coal-indias-power-sector-supplies-surge-12-in-november-amid-elevated-festive-demand/article71766008.ece",
-        "published": "2026-12-01T17:17:43.000Z",
-        "summary": "India’s power consumption increased 11% in November to 136.54 billion units."
-      },
-      "https://www.thehindu.com/business/industry/energy-efficient-buildings-can-cut-power-bills-by-40-saint-gobain-india-ceo/article71765918.ece": {
-        "source": "The Hindu Business",
-        "region": "India",
-        "section": "industry",
-        "title": "Energy-efficient buildings can cut power bills by 40%: Saint-Gobain India CEO",
-        "url": "https://www.thehindu.com/business/Industry/energy-efficient-buildings-can-cut-power-bills-by-40-saint-gobain-india-ceo/article71765918.ece",
-        "published": "2026-12-01T17:02:23.000Z",
-        "summary": "Rising material prices and inflation have made lifecycle cost considerations increasingly important for construction companies."
-      },
-      "https://inc42.com/buzz/allahabad-hc-seeks-google-meta-response-over-pil-on-obscene-songs": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "Allahabad HC Seeks Google, Meta Response Over PIL On Obscene Songs",
-        "url": "https://inc42.com/buzz/allahabad-hc-seeks-google-meta-response-over-pil-on-obscene-songs/",
-        "published": "2026-12-01T15:13:42.000Z",
-        "summary": "The Allahabad High Court (HC) has sought responses from Google, Meta and four music streaming platforms over a public interest…"
-      },
-      "https://inc42.com/buzz/fabhotels-parent-travelstack-turns-profitable-in-fy26-reports-%e2%82%b943-cr-profit": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "FabHotels Parent Travelstack Turns Profitable In FY26, Posts ₹43 Cr Profit",
-        "url": "https://inc42.com/buzz/fabhotels-parent-travelstack-turns-profitable-in-fy26-reports-%e2%82%b943-cr-profit/",
-        "published": "2026-12-01T15:10:00.000Z",
-        "summary": "IPO-bound traveltech company Travelstack posted a net profit of ₹43.2 Cr in the financial year ending March 2026 (FY26), against…"
-      },
-      "https://inc42.com/buzz/amazon-to-shut-kindle-e-book-store-in-india": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "Amazon To Shut Kindle E-Book Store In India",
-        "url": "https://inc42.com/buzz/amazon-to-shut-kindle-e-book-store-in-india/",
-        "published": "2026-12-01T14:42:08.000Z",
-        "summary": "Amazon is winding down its locally tailored Kindle ebook business in India. In a blog post today, the ecommerce giant…"
       },
       "https://www.thehindu.com/business/industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece": {
         "source": "The Hindu Business",
@@ -19241,6 +19046,78 @@
         "url": "https://www.thehindu.com/business/Industry/with-fleet-down-to-six-spicejet-flight-services-shrink-to-20-per-day/article71739872.ece",
         "published": "2026-12-04T06:12:59.000Z",
         "summary": "According to the sources, SpiceJet promoter Ajay Singh met Ministry of Civil Aviation officials to update them on the airline’s situation"
+      },
+      "https://inc42.com/buzz/kedaara-capital-buys-stake-in-mosaic-wellness-through-secondary-deal": {
+        "source": "Inc42",
+        "region": "India",
+        "section": "industry",
+        "title": "Kedaara Capital Buys Stake In Mosaic Wellness Through Secondary Deal",
+        "url": "https://inc42.com/buzz/kedaara-capital-buys-stake-in-mosaic-wellness-through-secondary-deal/",
+        "published": "2026-12-05T06:03:16.000Z",
+        "summary": "PE firm Kedaara Capital has acquired a stake in Mosaic Wellness, the parent of consumer health brands Man Matters, Be…"
+      },
+      "https://manufacturing.economictimes.indiatimes.com/news/industry/rbi-raises-repo-rate-to-6-liberalises-foreign-investment-to-deepen-indias-debt-market/136470686": {
+        "source": "ET Manufacturing",
+        "region": "India",
+        "section": "industry",
+        "title": "RBI raises repo rate to 6%, liberalises foreign investment to deepen India’s debt market",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/rbi-raises-repo-rate-to-6-liberalises-foreign-investment-to-deepen-indias-debt-market/136470686",
+        "published": "2026-12-05T04:20:49.000Z",
+        "summary": "RBI raises the repo rate by 50 basis points to 6% to contain inflation while liberalising foreign investment regulations to deepen India’s debt market, diversify funding sources and attract global capital."
+      },
+      "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week": {
+        "source": "Inc42",
+        "region": "India",
+        "section": "industry",
+        "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
+        "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
+        "published": "2026-12-05T03:30:05.000Z",
+        "summary": "After a relatively muted November, Indian startup funding activity bounced back sharply in the first week of December. Homegrown new-age…"
+      },
+      "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece": {
+        "source": "The Hindu Business",
+        "region": "India",
+        "section": "industry",
+        "title": "The case for a better bargain on AI investments in India",
+        "url": "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece",
+        "published": "2026-12-04T18:42:59.000Z",
+        "summary": "India could become a major global computing hub, but the value it retains will depend on the cost in power, water and public support"
+      },
+      "https://www.thehindu.com/news/national/spicejet-announces-temporary-pause-in-flight-services/article71778440.ece": {
+        "source": "The Hindu Business",
+        "region": "India",
+        "section": "industry",
+        "title": "SpiceJet announces ‘temporary pause’ in flight services",
+        "url": "https://www.thehindu.com/news/national/spicejet-announces-temporary-pause-in-flight-services/article71778440.ece",
+        "published": "2026-12-04T17:43:35.000Z",
+        "summary": "In the interim, the airline will continue to operate charter flights every day"
+      },
+      "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report": {
+        "source": "Inc42",
+        "region": "India",
+        "section": "industry",
+        "title": "Flipkart Seeks RBI Nod To Transfer Lending Business To PhonePe: Report",
+        "url": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/",
+        "published": "2026-12-04T15:24:51.000Z",
+        "summary": "Flipkart has reportedly approached the Reserve Bank of India (RBI) to transfer its NBFC licence to PhonePe, as per a…"
+      },
+      "https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap": {
+        "source": "Inc42",
+        "region": "India",
+        "section": "industry",
+        "title": "Shalimar Paints Receive Exchanges Nod For Infra.Market Share Swap",
+        "url": "https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap/",
+        "published": "2026-12-04T15:16:02.000Z",
+        "summary": "Building materials unicorn Infra.Market moved a step closer to entering the public markets via a reverse merger with listed Shalimar…"
+      },
+      "https://inc42.com/buzz/razorpay-eyes-international-consumer-business-expansion-after-core-b2b-turns-profitable": {
+        "source": "Inc42",
+        "region": "India",
+        "section": "industry",
+        "title": "Razorpay Eyes International, Consumer Business Expansion After Core B2B Turns Profitable",
+        "url": "https://inc42.com/buzz/razorpay-eyes-international-consumer-business-expansion-after-core-b2b-turns-profitable/",
+        "published": "2026-12-04T14:18:55.000Z",
+        "summary": "IPO-bound fintech unicorn Razorpay is looking to expand its international and consumer businesses after its core India B2B segment turned…"
       }
     }
   }
