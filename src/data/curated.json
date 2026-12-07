@@ -875,9 +875,29 @@
     "https://news.ycombinator.com/item?id=50740889": {
       "why": "It wraps the CNCF Distribution registry behind Nginx, so plain docker login, push and pull work unchanged, and a web page previews tag deletes before confirming.",
       "pickedOn": "2026-12-06"
+    },
+    "xikhar/pixelcore": {
+      "why": "Ships a zero-dependency WebGL2 engine that computes lighting from primitives instead of painting frames, plus headless tools for capture and recording.",
+      "pickedOn": "2026-12-07"
+    },
+    "google-deepmind/formal-papers": {
+      "why": "DeepMind's AI-generated Lean 4 formalizations tag missing theory as megatheorems backed by visible axioms, so per-paper dependencies can be tracked until proved.",
+      "pickedOn": "2026-12-07"
+    },
+    "https://news.ycombinator.com/item?id=50770393": {
+      "why": "A free open-source SPICE simulator for circuit work; commenters see it as a useful addition but flag that code quality and maintainability still need work.",
+      "pickedOn": "2026-12-07"
+    },
+    "https://news.ycombinator.com/item?id=50772972": {
+      "why": "Rust bootloader reusing MCUboot on-flash formats with post-quantum FN-DSA-512 signatures; the README calls it an experimental prototype, not production-ready.",
+      "pickedOn": "2026-12-07"
+    },
+    "https://news.ycombinator.com/item?id=50779630": {
+      "why": "Boots mainline Linux with a shell, networking and a small desktop on an unexpanded 4 MB, no-MMU Macintosh Plus from 800K floppies.",
+      "pickedOn": "2026-12-07"
     }
   },
-  "updatedAt": "2026-12-06T06:37:10.730Z",
+  "updatedAt": "2026-12-07T06:37:16.865Z",
   "deepdives": {
     "https://blog.cloudflare.com/voidzero-update": {
       "title": "Four months of VoidZero at Cloudflare: making the open-source JavaScript toolchain faster for all humans and agents",
@@ -2302,6 +2322,16 @@
       "topic": "performance",
       "why": "Walks through ten incremental optimizations from a scalar loop to SIMD that lift ASCII validation from 2.5 to 114 GB/s, with lessons portable to other languages.",
       "pickedOn": "2026-12-06"
+    },
+    "https://www.forester-notes.org/k9ux": {
+      "title": "How we sped up Forester by 10x",
+      "url": "https://www.forester-notes.org/K9UX/",
+      "source": "Lobsters",
+      "published": "2026-12-06T10:25:27.399Z",
+      "discussion": "https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x",
+      "topic": "performance",
+      "why": "Shows how caching repeated Datalog attribution queries and using multicore OCaml cut a full forest build from 15.6s to 1.4s, with per-commit measurements.",
+      "pickedOn": "2026-12-07"
     }
   },
   "deepdiveSkips": {
@@ -2408,72 +2438,6 @@
     "https://shopify.engineering/bfcm-war-room": "2026-12-06"
   },
   "newsDays": {
-    "2026-11-22": [
-      {
-        "title": "Google launches Gemini 4 Neon taking on Claude Opus 5.5 and GPT-6.2 Sol",
-        "url": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-4-neon-taking-on-claude-opus-55-and-gpt-62-sol/article71727599.ece",
-        "source": "The Hindu",
-        "published": "2026-11-21T08:33:51.000Z",
-        "topic": "ai",
-        "why": "Google launched Gemini 4 Neon for coding, reasoning and enterprise work, saying it beat Claude Opus 5.5 and GPT-6.2 Sol on benchmarks, priced at $3/$15 per million tokens."
-      },
-      {
-        "title": "Nvidia's accounting is a focus of U.S. SEC investigation, sources say",
-        "url": "https://www.thehindu.com/sci-tech/technology/nvidias-accounting-is-a-focus-of-us-sec-investigation-sources-say/article71727338.ece",
-        "source": "The Hindu",
-        "published": "2026-11-21T05:58:43.000Z",
-        "topic": "business",
-        "why": "The US SEC is examining Nvidia's accounting, Reuters reported, and Nvidia shares fell about 13% Friday as the probe added to the chipmaker's legal troubles."
-      },
-      {
-        "title": "Anthropic shares fall a day after blockbuster opening",
-        "url": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-11-20T15:16:52.000Z",
-        "topic": "business",
-        "why": "Anthropic shares closed down 8.5%, near their IPO price, as a broad AI-investment selloff pushed the S&P 500 and Dow into correction territory."
-      },
-      {
-        "title": "In a year of AI solving maths problems, Anthropic may have just solved the biggest",
-        "url": "https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-11-20T23:08:57.000Z",
-        "topic": "science",
-        "why": "An Anthropic mathematician claimed he used Claude to produce a Lean proof of the 167-year-old Riemann hypothesis; verification will take time."
-      },
-      {
-        "title": "NASA Mars rover and orbiter suffer glitches",
-        "url": "https://www.theregister.com/science/2026/11/21/nasa-mars-rover-and-orbiter-suffer-glitches/5311360",
-        "source": "The Register",
-        "published": "2026-11-21T07:47:00.000Z",
-        "topic": "science",
-        "why": "NASA's Perseverance rover paused science due to low data rates, while the Odyssey orbiter lost a reaction wheel and may have only months of thruster fuel left."
-      },
-      {
-        "title": "PHP 8.6: Things are gonna get a lot more strict around here",
-        "url": "https://www.theregister.com/devops/2026/11/20/php-86-things-are-gonna-get-a-lot-more-strict-around-here/5311486",
-        "source": "The Register",
-        "published": "2026-11-20T23:28:47.000Z",
-        "topic": "security",
-        "why": "PHP 8.6 shipped with stricter security-friendly defaults after a swarm of vulnerabilities forced coordinated patches for critical remote code execution flaws."
-      },
-      {
-        "title": "Pune startup develops atomic clock prototype amid growing export curbs on critical technologies",
-        "url": "https://www.thehindu.com/sci-tech/technology/pune-startup-develops-atomic-clock-prototype-amid-growing-export-curbs-on-critical-technologies/article71727456.ece",
-        "source": "The Hindu",
-        "published": "2026-11-21T06:33:51.000Z",
-        "topic": "hardware",
-        "why": "Pune startup QuPrayog built a laboratory-scale rubidium atomic clock prototype, aiming at indigenous precision timing as export controls limit access."
-      },
-      {
-        "title": "Startup sues Apple in India over tap-to-share contacts feature",
-        "url": "https://techcrunch.com/2026/11/20/startup-sues-apple-in-india-over-tap-to-share-contacts-feature/",
-        "source": "TechCrunch",
-        "published": "2026-11-21T04:00:00.000Z",
-        "topic": "policy",
-        "why": "US startup GG Technologies sued Apple in India, seeking about $162 million and an import injunction over the iPhone's NameDrop contact-sharing feature."
-      }
-    ],
     "2026-11-23": [
       {
         "title": "CII proposes 15 financial sector reforms to boost long-term growth ambitions",
@@ -3330,6 +3294,72 @@
         "published": "2026-12-04T11:00:00.000Z",
         "topic": "policy",
         "why": "Character.AI plans to sell its app and user data for $32 million in a bankruptcy auction, as 42 US state attorneys general challenge transferring chats tied to user names and IP addresses."
+      }
+    ],
+    "2026-12-07": [
+      {
+        "title": "Flipkart seeks RBI nod to hand its lending licence to PhonePe",
+        "url": "https://yourstory.com/2026/12/lipkart-seeks-rbi-nod-to-hand-its-lending-licence-to-phonepe",
+        "source": "YourStory",
+        "published": "2026-12-06T13:44:17.000Z",
+        "topic": "business",
+        "why": "Flipkart has asked India's RBI to transfer its non-bank lending licence to PhonePe ahead of a planned IPO, a move that would let the payments app lend directly to its users if approved."
+      },
+      {
+        "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+        "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+        "source": "Ars Technica",
+        "published": "2026-12-06T12:15:42.000Z",
+        "topic": "software",
+        "why": "Steam's cancellation of Next Fest has left indie developers scrambling, with Ars Technica reporting that waiting four more months is not an option for studios 'on the cusp of insolvency.'"
+      },
+      {
+        "title": "U.K. MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+        "url": "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece",
+        "source": "The Hindu",
+        "published": "2026-12-06T07:44:51.000Z",
+        "topic": "policy",
+        "why": "The head of Britain's MI6 warned that AI poses 'potentially catastrophic risks' and called for cooperation between the West and China to keep humans in control of the technology."
+      },
+      {
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-05T20:56:26.000Z",
+        "topic": "security",
+        "why": "OpenAI and Anthropic said they found weaknesses in encryption mathematics while testing unreleased AI models, prompting an NSA warning and industry calls to accelerate post-quantum migration."
+      },
+      {
+        "title": "US official: China tested a new kind of space weapon nobody else has",
+        "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+        "source": "Ars Technica",
+        "published": "2026-12-05T20:24:32.000Z",
+        "topic": "hardware",
+        "why": "A U.S. official said China tested a new kind of space weapon that no other country has, with Ars Technica reporting China appears to have done something the United States has not."
+      },
+      {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "source": "TechCrunch",
+        "published": "2026-12-05T18:51:03.000Z",
+        "topic": "ai",
+        "why": "YouTube will exclude music that is 'fully AI' from subscription revenue payouts and add a tool for artists to request removal of AI voice clones, while stopping short of removing such tracks."
+      },
+      {
+        "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+        "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+        "source": "Ars Technica",
+        "published": "2026-12-05T12:00:40.000Z",
+        "topic": "policy",
+        "why": "Researchers found that one in four videos TikTok recommended to fake teen accounts violated its own safety policies, including looksmaxxing and self-harm content, Ars Technica reported."
+      },
+      {
+        "title": "MPs probe the price of Britain's AI infrastructure ambitions",
+        "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
+        "source": "The Register",
+        "published": "2026-12-05T09:24:00.000Z",
+        "topic": "policy",
+        "why": "A UK parliamentary committee has launched a call for evidence on the government's plan for large datacenters, asking whether Britain has the power and water and what communities gain."
       }
     ]
   },
@@ -4301,6 +4331,69 @@
           }
         ]
       }
+    ],
+    "2026-12-07": [
+      {
+        "title": "LockoutKit",
+        "problem": "MFA and passkey changes make account lockouts more likely, yet recovery steps are scattered and human support is often unreachable.",
+        "firstBuild": "A mobile app with guided recovery runbooks for 10 major services, a timestamped log of every attempt and support ticket, and pre-written escalation messages, storing no passwords.",
+        "mobileFit": "The locked account often cannot be opened on the phone, and the phone is what you use to receive codes, call support, and document what happened.",
+        "validation": "Ask people locked out in the past year whether they would pay $5 for a service-specific recovery checklist and attempt log, and which service they would start with.",
+        "evidence": [
+          {
+            "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+            "url": "https://news.ycombinator.com/item?id=50773852",
+            "source": "Ask HN"
+          },
+          {
+            "title": "Ask HN: Is anyone else sick of the relentless push for passkeys?",
+            "url": "https://news.ycombinator.com/item?id=50775547",
+            "source": "Ask HN"
+          }
+        ]
+      },
+      {
+        "title": "FeedTalk",
+        "problem": "Parents cannot see what short-video algorithms recommend to their teens, and a study found a quarter of recommendations to fake teen accounts violated safety policies.",
+        "firstBuild": "A mobile app that imports a teen's TikTok data export, summarizes recurring topics and risky themes, and generates a 10-minute parent-teen review script.",
+        "mobileFit": "The feed, data export, and screen recording all live on the phone, so the review can happen where the recommendations do.",
+        "validation": "Ask parents of teens whether they would do a weekly 10-minute co-review and whether they would trust the app with a data export.",
+        "evidence": [
+          {
+            "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+            "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+            "source": "Ars Technica"
+          }
+        ]
+      },
+      {
+        "title": "CloneClaim",
+        "problem": "Musicians discover AI voice clones on streaming and video platforms but lack a clear way to capture evidence and file removal requests.",
+        "firstBuild": "A guided takedown kit that records URLs, timestamps, and screen evidence for suspected voice clones, then fills platform-specific removal templates and tracks responses.",
+        "mobileFit": "Artists usually find clones while browsing on their phone, and the phone can capture screen evidence and send the request immediately.",
+        "validation": "Ask indie musicians whether they have found an AI voice clone and whether a guided evidence-and-takedown workflow would have helped.",
+        "evidence": [
+          {
+            "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+            "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+            "source": "TechCrunch"
+          }
+        ]
+      },
+      {
+        "title": "CircuitSnap",
+        "problem": "Students and hobbyists sketch circuits on paper but must re-enter them into desktop SPICE tools before they can simulate anything.",
+        "firstBuild": "A camera-first app that recognizes five basic components from a hand-drawn schematic, builds a SPICE netlist on-device, and shows DC and transient waveforms.",
+        "mobileFit": "The phone camera captures the sketch at the bench, and the simulation runs locally without a laptop.",
+        "validation": "Ask EE students whether they would use photo-to-simulation in lab and which five components must work first.",
+        "evidence": [
+          {
+            "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+            "url": "https://news.ycombinator.com/item?id=50770393",
+            "source": "Hacker News"
+          }
+        ]
+      }
     ]
   },
   "indiaIndustryDays": {
@@ -4566,6 +4659,64 @@
         "published": "2026-12-05T12:03:28.000Z",
         "topic": "manufacturing",
         "why": "Telangana is pitching clean mobility and green manufacturing at its global summit, offering 25% capital subsidy for solar and wind equipment and 20% for battery manufacturing units."
+      }
+    ],
+    "2026-12-07": [
+      {
+        "title": "Indian Oil approves projects worth ₹16,649 crore for green ammonia, petrochemicals",
+        "url": "https://www.thehindu.com/business/Industry/indian-oil-approves-projects-worth-16649-crore-for-green-ammonia-petrochemicals/article71783573.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-06T12:00:13.000Z",
+        "topic": "manufacturing",
+        "why": "Indian Oil approved ₹16,649 crore of projects including a 500,000-tonne-per-year green ammonia plant in Nagapattinam, Tamil Nadu, the first such plant by an oil marketing company, advancing its green-hydrogen push."
+      },
+      {
+        "title": "India inks ₹23,000 crore deals with UK, Germany in auto and pharma sectors",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-inks-23000-crore-deals-with-uk-germany-in-auto-and-pharma-sectors/136494730",
+        "source": "ET Manufacturing",
+        "published": "2026-12-06T06:21:48.000Z",
+        "topic": "manufacturing",
+        "why": "Haryana signed ₹22,953 crore in investment agreements with the UK and Germany in auto and pharma during the chief minister's visit, aimed at advanced manufacturing and deeper global supply-chain integration."
+      },
+      {
+        "title": "Textile sector sees revival of investments",
+        "url": "https://www.thehindu.com/business/textile-sector-sees-revival-of-investments/article71781677.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-05T16:08:09.000Z",
+        "topic": "manufacturing",
+        "why": "Lakshmi Machine Works said its order book is full for nearly a year as textile mills expand and modernise, launching a recycled-fibre draw frame and automated can transport at India ITME 2026 to serve that demand."
+      },
+      {
+        "title": "Govt links lithium, nickel processing incentives to assured raw material supply",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/govt-links-lithium-nickel-processing-incentives-to-assured-raw-material-supply/136476696",
+        "source": "ET Manufacturing",
+        "published": "2026-12-05T10:00:05.000Z",
+        "topic": "policy",
+        "why": "The government tied lithium and nickel processing incentives—₹1,000 crore for lithium and ₹1,800 crore for nickel—to assured raw material supply, aiming to build domestic processing capacity despite no operational mines."
+      },
+      {
+        "title": "MOIL commissions ₹165 crore high-speed shaft at Gumgaon mine to boost mining capacity",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/moil-commissions-165-crore-high-speed-shaft-at-gumgaon-mine-to-boost-mining-capacity/136473731",
+        "source": "ET Manufacturing",
+        "published": "2026-12-05T07:30:18.000Z",
+        "topic": "manufacturing",
+        "why": "MOIL commissioned a ₹165.20 crore, 350-metre-deep shaft at its Gumgaon manganese mine in Maharashtra, raising underground hoisting capacity and worker safety as it reviews expansion and mechanisation."
+      },
+      {
+        "title": "CBIC digitises customs warehousing from January 1, sets stage for major trade facilitation reform",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/cbic-digitises-customs-warehousing-from-january-1-sets-stage-for-major-trade-facilitation-reform/136494254",
+        "source": "ET Manufacturing",
+        "published": "2026-12-06T05:49:41.000Z",
+        "topic": "policy",
+        "why": "CBIC's customs warehousing rules from January 1, 2027 require electronic cargo tracking, digital inventory management and electronic reporting, a regulatory shift meant to improve traceability and trade efficiency."
+      },
+      {
+        "title": "Telangana eyes clean mobility, green manufacturing",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/telangana-eyes-clean-mobility-green-manufacturing/136479800",
+        "source": "ET Manufacturing",
+        "published": "2026-12-05T12:03:28.000Z",
+        "topic": "manufacturing",
+        "why": "Telangana is pitching Hyundai, BMW, Tata Motors and others at its Invest Telangana summit, backing clean mobility with a 25% subsidy for solar and wind equipment and 20% for battery manufacturing."
       }
     ]
   }
