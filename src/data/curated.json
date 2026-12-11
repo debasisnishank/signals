@@ -955,9 +955,29 @@
     "https://news.ycombinator.com/item?id=50818064": {
       "why": "Google's Rust verifier lowers programs to Lean 4 and emits a receipt of what is proven versus assumed; authors call it alpha, useful for finding bugs rather than certifying correctness.",
       "pickedOn": "2026-12-10"
+    },
+    "erkamyaman/sleepytoken": {
+      "why": "Not a cron scheduler: it mines your notes and agent session logs, ranks ideas, writes a SPEC, then runs parallel agents that hand off via NOTES.md when one hits a limit.",
+      "pickedOn": "2026-12-11"
+    },
+    "tiann/iDroid": {
+      "why": "Ships its own ikernel as a stand-in for Apple's XNU, so unmodified iOS runs at native arm64 speed inside an ordinary Android app; still explicitly a work in progress.",
+      "pickedOn": "2026-12-11"
+    },
+    "facebookresearch/universal-brain": {
+      "why": "One transformer with per-device input layers reads five brain-recording modalities, released with weights and the 74-task benchmark so the results can be rerun.",
+      "pickedOn": "2026-12-11"
+    },
+    "weightspacelabs/theta": {
+      "why": "A VAE over raw model weights lets you encode, compare and decode networks; checkpoints plus ResNet and CIFAR accuracy numbers make the claims checkable.",
+      "pickedOn": "2026-12-11"
+    },
+    "https://news.ycombinator.com/item?id=50837516": {
+      "why": "Qwen's model emits SVG markup as one shared representation for drawings, text layout and audio, with a JS decoder, paper and demo rather than a chart alone.",
+      "pickedOn": "2026-12-11"
     }
   },
-  "updatedAt": "2026-12-10T06:36:35.553Z",
+  "updatedAt": "2026-12-11T06:35:15.473Z",
   "deepdives": {
     "https://blog.cloudflare.com/voidzero-update": {
       "title": "Four months of VoidZero at Cloudflare: making the open-source JavaScript toolchain faster for all humans and agents",
@@ -2496,6 +2516,72 @@
       "topic": "reliability",
       "why": "A detailed postmortem of a 52-minute ingestion outage tracing the triggering changesets, how failure propagated, and the remediation work that followed.",
       "pickedOn": "2026-12-10"
+    },
+    "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026": {
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "source": "GitHub",
+      "published": "2026-12-10T01:36:41.000Z",
+      "topic": "reliability",
+      "why": "Details GitHub's migration of MySQL primaries to Azure, a second region, and priority-based load shedding to contain failures during rapid infrastructure change.",
+      "pickedOn": "2026-12-11"
+    },
+    "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos": {
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "source": "Cloudflare",
+      "published": "2026-12-10T14:02:57.000Z",
+      "topic": "infrastructure",
+      "why": "Explains how Cloudflare rearchitected Git hosting for tens of millions of short-lived repos, optimizing creation speed, isolation, and idle overhead over monorepo scaling.",
+      "pickedOn": "2026-12-11"
+    },
+    "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta": {
+      "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+      "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+      "source": "Meta",
+      "published": "2026-12-10T18:00:32.000Z",
+      "topic": "infrastructure",
+      "why": "Describes Meta's OHTTP deployment splitting user identity from request content via relay and gateway so no single party can link them.",
+      "pickedOn": "2026-12-11"
+    },
+    "https://blog.github.com/security/update-on-the-may-2026-github-security-incident": {
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "source": "GitHub",
+      "published": "2026-12-10T22:01:44.000Z",
+      "topic": "reliability",
+      "why": "Postmortem of a stolen OAuth token via a malicious VS Code extension that let an attacker exfiltrate internal repos, with root cause and remediation lessons.",
+      "pickedOn": "2026-12-11"
+    },
+    "https://owl.billpg.com/what-type-of-uuid-should-i-use": {
+      "title": "What type of UUID should I use? (2025)",
+      "url": "https://owl.billpg.com/what-type-of-uuid-should-i-use/",
+      "source": "Lobsters",
+      "published": "2026-12-09T22:11:29.210Z",
+      "discussion": "https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025",
+      "topic": "databases",
+      "why": "Explains UUID types and why time-ordered type 7 IDs suit database indexes, covering the ordering trade-off for distributed ID generation.",
+      "pickedOn": "2026-12-11"
+    },
+    "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem": {
+      "title": "Solving the k8s-1m Problem",
+      "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
+      "source": "Lobsters",
+      "published": "2026-12-09T17:19:05.845Z",
+      "discussion": "https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem",
+      "topic": "performance",
+      "why": "Explains why Kubernetes' etcd-backed scheduling path caps pod launch throughput and what a redesign needs to schedule a million pods.",
+      "pickedOn": "2026-12-11"
+    },
+    "https://www.benjoffe.com/fast-hebrew-date": {
+      "title": "A 10x faster Hebrew Date algorithm",
+      "url": "https://www.benjoffe.com/fast-hebrew-date",
+      "source": "Lobsters",
+      "published": "2026-12-10T21:14:46.552Z",
+      "discussion": "https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm",
+      "topic": "performance",
+      "why": "Shows how to make Hebrew calendar date conversion as fast as Gregorian algorithms using branchless, table-free 32-bit arithmetic, with benchmarks.",
+      "pickedOn": "2026-12-11"
     }
   },
   "deepdiveSkips": {
@@ -2622,75 +2708,16 @@
     "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses": "2026-12-10",
     "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing": "2026-12-10",
     "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program": "2026-12-10",
-    "https://muratbuffalo.blogspot.com/2026/12/best-of-metadata-in-2026.html": "2026-12-10"
+    "https://muratbuffalo.blogspot.com/2026/12/best-of-metadata-in-2026.html": "2026-12-10",
+    "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures": "2026-12-11",
+    "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi": "2026-12-11",
+    "https://www.youtube.com/watch?v=xj351lovpf0": "2026-12-11",
+    "https://blog.cloudflare.com/introducing-cloud-workload-security": "2026-12-11",
+    "https://blog.cloudflare.com/1111-withdrawal-from-belgium": "2026-12-11",
+    "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet": "2026-12-11",
+    "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data": "2026-12-11"
   },
   "newsDays": {
-    "2026-11-26": [
-      {
-        "title": "US Treasury financial crimes unit becomes latest fed breach victim",
-        "url": "https://www.theregister.com/security/2026/11/25/us-treasury-financial-crimes-unit-becomes-latest-fed-breach-victim/5312165",
-        "source": "The Register",
-        "published": "2026-11-25T16:40:16.000Z",
-        "topic": "security",
-        "why": "The US Treasury's FinCEN took some systems offline and extended filing deadlines after unauthorized access to a limited subset of its systems, disrupting bank reporting."
-      },
-      {
-        "title": "Huawei found guilty of stealing trade secrets but acquitted of racketeering",
-        "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-11-25T02:59:27.000Z",
-        "topic": "business",
-        "why": "A Brooklyn jury found Huawei guilty on 10 of 12 counts, including conspiracy to steal trade secrets, bank fraud and sanctions violations, but acquitted it of racketeering."
-      },
-      {
-        "title": "AI is straining America’s open records systems",
-        "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-        "source": "MIT Technology Review",
-        "published": "2026-11-25T10:00:00.000Z",
-        "topic": "policy",
-        "why": "AI-drafted and startup-driven public records requests are overwhelming US agencies, prompting some states to pass laws making it easier to deny them, potentially reducing transparency."
-      },
-      {
-        "title": "How foreign AI romance apps are reshaping youth intimacy in Africa",
-        "url": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "source": "Rest of World",
-        "published": "2026-11-25T11:00:00.000Z",
-        "topic": "ai",
-        "why": "With no African country specifically regulating AI companion apps, downloads jumped nearly 60% in South Africa and Nigeria last year, drawing in children as young as 10."
-      },
-      {
-        "title": "Allstate suffers multi-day tech outage ahead of Thanksgiving",
-        "url": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
-        "source": "TechCrunch",
-        "published": "2026-11-25T15:08:37.000Z",
-        "topic": "software",
-        "why": "Allstate's website and app have been down since Monday, blocking US customers from filing claims, paying bills and checking policies before Thanksgiving, with no cause given yet."
-      },
-      {
-        "title": "NASA's nuclear-powered Mars delivery service takes shape",
-        "url": "https://www.theregister.com/science/2026/11/25/nasas-nuclear-powered-mars-delivery-service-takes-shape/5312147",
-        "source": "The Register",
-        "published": "2026-11-25T15:30:00.000Z",
-        "topic": "science",
-        "why": "NASA settled design changes for SR-1 Freedom, a fission-powered spacecraft targeting a late-2028 launch to carry three helicopters to Mars, leaving roughly two years to build and test it."
-      },
-      {
-        "title": "Why tiny cars are taking off across Europe",
-        "url": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-11-25T00:34:05.000Z",
-        "topic": "hardware",
-        "why": "Registrations of no-licence micro-cars in France rose from about 13,000 in 2019 to 25,000 last year, with teenagers now a quarter of sales as the vehicles spread across Europe."
-      },
-      {
-        "title": "A familiar Iranian hacking group has found a new way to cause chaos",
-        "url": "https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/",
-        "source": "Ars Technica",
-        "published": "2026-11-25T14:29:43.000Z",
-        "topic": "security",
-        "why": "France blames an Iranian cyber unit for sabotaging hundreds of supermarket freezers, illustrating a new way for the group to cause disruption."
-      }
-    ],
     "2026-11-27": [
       {
         "title": "Federal judge blocks the FCC from reviewing ABC’s licenses early",
@@ -3539,6 +3566,72 @@
         "published": "2026-12-09T14:00:01.000Z",
         "topic": "hardware",
         "why": "Nvidia and Emerald AI are building a 96 MW Virginia data center, due in early 2027, that will cut power use about 20% by slowing and pausing compute when the grid is strained."
+      }
+    ],
+    "2026-12-11": [
+      {
+        "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+        "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+        "source": "Ars Technica",
+        "published": "2026-12-10T21:02:53.000Z",
+        "topic": "security",
+        "why": "Attackers are mass-exploiting a critical Windows vulnerability, with thousands of organizations already hit by NemesIIS exploits and many unaware, making urgent patching critical."
+      },
+      {
+        "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
+        "url": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
+        "source": "The Hindu",
+        "published": "2026-12-11T03:51:03.000Z",
+        "topic": "business",
+        "why": "Nvidia plans to retain ownership of AI systems supplied to cloud providers and add inspections and end-user checks to stop advanced chips being diverted to China."
+      },
+      {
+        "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
+        "url": "https://www.thehindu.com/sci-tech/technology/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain/article71802598.ece",
+        "source": "The Hindu",
+        "published": "2026-12-11T03:40:22.000Z",
+        "topic": "ai",
+        "why": "Anthropic raised its assessed risk of AI models automating AI research from “low” to “uncertain,” saying it can no longer confidently call the risk low as capabilities advance."
+      },
+      {
+        "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+        "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-11T03:02:59.000Z",
+        "topic": "security",
+        "why": "The government is investigating a breach that appears to expose royals’ and former prime ministers’ passports, after a researcher shared redacted documents he attributes to the data."
+      },
+      {
+        "title": "Internet Society warns US ban on carrier RETN ‘threatens the open internet’",
+        "url": "https://www.theregister.com/networks/2026/12/11/internet-society-warns-us-ban-on-carrier-retn-threatens-the-open-internet/5315987",
+        "source": "The Register",
+        "published": "2026-12-11T02:43:25.000Z",
+        "topic": "policy",
+        "why": "The Internet Society warned that a US ban on UK carrier RETN, which bars American networks from carrying its traffic, threatens the open, globally connected internet."
+      },
+      {
+        "title": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+        "source": "The Register",
+        "published": "2026-12-10T23:26:11.000Z",
+        "topic": "software",
+        "why": "Google moved TensorFlow into maintenance mode with version 2.22, ending new feature development and effectively ceding the AI framework contest to PyTorch."
+      },
+      {
+        "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+        "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+        "source": "Ars Technica",
+        "published": "2026-12-10T22:31:22.000Z",
+        "topic": "science",
+        "why": "NIH director Jay Bhattacharya said research into “Havana syndrome” was manipulated and unethical and that a new investigation will be conducted outside the NIH."
+      },
+      {
+        "title": "New Data Center Demos an Energy-Saving Mode",
+        "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+        "source": "IEEE Spectrum",
+        "published": "2026-12-09T14:00:01.000Z",
+        "topic": "hardware",
+        "why": "Nvidia and Emerald AI are building a 96-megawatt Virginia data center that will cut power use about 20% when the grid is strained by slowing compute workloads."
       }
     ]
   },
@@ -4757,6 +4850,69 @@
           }
         ]
       }
+    ],
+    "2026-12-11": [
+      {
+        "title": "MachineMap",
+        "problem": "Beginners at a gym cannot tell which muscles a machine or exercise targets, so they default to random routines and risk injury.",
+        "firstBuild": "An offline exercise atlas where the user picks a machine from a photo or a list and sees highlighted muscles, seat adjustments, and three beginner sets.",
+        "mobileFit": "The phone is already in hand at the rack, and the camera plus a tap-to-highlight body map make the answer available in seconds without a desktop.",
+        "validation": "Will beginners photograph or select a machine mid-workout if the result is one screen and requires no account?",
+        "evidence": [
+          {
+            "title": "Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
+            "url": "https://news.ycombinator.com/item?id=50837739",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "DeskPresence",
+        "problem": "Login sessions stay trusted long after a laptop leaves its owner, and push-based MFA prompts are ignored or approved reflexively.",
+        "firstBuild": "A phone app plus a small desktop agent that keeps the session unlocked only while the phone is within Bluetooth or UWB range, locks on walk-away, and logs each proximity event.",
+        "mobileFit": "The phone is the credential the person already carries, and background BLE/UWB ranging works without opening an app or reading a code.",
+        "validation": "Would a small IT team pilot proximity lock and unlock for a week, and what false-lock rate would make them abandon it?",
+        "evidence": [
+          {
+            "title": "NearAuth – Your phone being next to your laptop is the second factor",
+            "url": "https://news.ycombinator.com/item?id=50829555",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Ultra-wideband pt. 1 – how it works",
+            "url": "https://news.ycombinator.com/item?id=50833907",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "Recheck",
+        "problem": "People repeat small operational mistakes because the lesson stays in their head instead of appearing as a check at the moment of the task.",
+        "firstBuild": "A quick-capture app where a mistake becomes a one-line checklist item tied to a time, place, or recurring task, with a widget that shows only the next check.",
+        "mobileFit": "Mistakes happen away from a desk, and geofence or time triggers plus a lock-screen widget can surface the right check at the right moment.",
+        "validation": "After logging five real mistakes, would users act on triggered checklist reminders, or is capture alone enough?",
+        "evidence": [
+          {
+            "title": "Ask HN: How do I make less mistakes?",
+            "url": "https://news.ycombinator.com/item?id=50808369",
+            "source": "Ask HN"
+          }
+        ]
+      },
+      {
+        "title": "AssessmentBrief",
+        "problem": "People seeking ADHD or similar assessments cannot reconstruct months of daily symptoms and impairment when the appointment finally arrives.",
+        "firstBuild": "A private daily check-in that records sleep, focus, missed tasks, and context in under 30 seconds and exports a dated timeline for a clinician.",
+        "mobileFit": "Symptoms show up in ordinary moments, so a phone prompt and one-tap capture are the only realistic way to collect consistent evidence before the appointment.",
+        "validation": "Would people on a waitlist keep a 30-second daily log for four weeks if the payoff is a clinician-ready summary?",
+        "evidence": [
+          {
+            "title": "Ten years ago I asked HN for help",
+            "url": "https://news.ycombinator.com/item?id=50805617",
+            "source": "Ask HN"
+          }
+        ]
+      }
     ]
   },
   "indiaIndustryDays": {
@@ -5254,6 +5410,40 @@
         "published": "2026-12-09T10:30:09.000Z",
         "topic": "iot",
         "why": "Yokogawa expanded manufacturing and calibration of AXG electromagnetic flowmeters at two Pune plants and targets over 50% local content, deepening industrial automation production under Make in India."
+      }
+    ],
+    "2026-12-11": [
+      {
+        "title": "JSW to raise stake in MG Motor India to 47.5%",
+        "url": "https://www.thehindu.com/business/jsw-to-raise-stake-in-mg-motor-india-to-475/article71800924.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-10T17:03:08.000Z",
+        "topic": "manufacturing",
+        "why": "JSW Group will raise its stake in JSW MG Motor India from 35% to 47.5% via fresh capital, funding localisation, new models and expansion of the Halol plant in Gujarat."
+      },
+      {
+        "title": "India ranks 18th globally in AI-in-medicine patenting; desi inventors emerge as key contributors",
+        "url": "https://www.thehindu.com/business/Industry/india-ranks-18th-globally-in-ai-in-medicine-patenting-desi-inventors-emerge-as-key-contributors/article71800292.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-10T16:28:23.000Z",
+        "topic": "innovation",
+        "why": "India ranks 18th globally in AI-in-medicine patenting with 478 international patent families and is the largest relative exporter of inventive activity, per a European Patent Office study."
+      },
+      {
+        "title": "Shree Cement to pump ₹10,000 crore into Rajasthan over three years",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/shree-cement-to-pump-10000-crore-into-rajasthan-over-three-years/136627636",
+        "source": "ET Manufacturing",
+        "published": "2026-12-10T14:40:25.000Z",
+        "topic": "manufacturing",
+        "why": "Shree Cement plans to invest an additional ₹10,000 crore in Rajasthan over three years for projects in Nagaur and Jaisalmer, on top of ₹20,000 crore invested over two decades."
+      },
+      {
+        "title": "Vedanta to invest ₹80,000 crore in Rajasthan to double Hindustan Zinc capacity",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/vedanta-to-invest-80000-cr-in-rajasthan-for-hindustan-zinc-expansion/136622375",
+        "source": "ET Manufacturing",
+        "published": "2026-12-10T11:53:33.000Z",
+        "topic": "manufacturing",
+        "why": "Vedanta will invest ₹80,000 crore in Rajasthan to double Hindustan Zinc's annual capacity to 2 million tonnes of zinc and 1,500 tonnes of silver, aiming to be the world's largest producer."
       }
     ]
   }
