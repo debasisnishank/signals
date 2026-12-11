@@ -600,6 +600,35 @@ h2 {
   white-space: nowrap;
 }
 
+.site-footer {
+  width: calc(100% - 2rem);
+  max-width: 1100px;
+  margin: var(--space-lg) auto var(--space-md);
+  padding: var(--space-md) 0 0;
+  border-top: 1px solid var(--clr-rule);
+  color: var(--clr-muted);
+  font-family: var(--font-section);
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+.site-footer p { margin: 0; }
+.site-footer a {
+  display: inline-block;
+  margin-left: 0.25rem;
+  padding: 0.35rem 0.2rem;
+  color: var(--clr-anchor);
+}
+@media (max-width: 640px) {
+  .site-footer {
+    width: calc(100% - 2rem);
+    margin-top: var(--space-md);
+    padding-top: var(--space-sm);
+    font-size: 0.78rem;
+  }
+  .site-footer a { margin: 0.25rem 0 0; }
+}
+
 /* The toggle keeps its margin at every width, so `right` must clear it at all
    sizes — only the type shrinks. */
 @media (max-width: 560px) {
