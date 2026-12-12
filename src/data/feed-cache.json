@@ -1,12 +1,12 @@
 {
   "tech": {
-    "fetchedAt": "2026-12-11T23:13:34.251Z",
+    "fetchedAt": "2026-12-12T06:35:18.874Z",
     "repos": [
       {
         "name": "wrong-nebula/sculta",
         "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
         "language": "Rust",
-        "stars": 18443,
+        "stars": 18646,
         "url": "https://github.com/wrong-nebula/sculta",
         "created": "2026-12-02T18:09:07Z",
         "topics": [
@@ -20,7 +20,7 @@
         "name": "larpcity/larp",
         "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
         "language": "HLSL",
-        "stars": 16075,
+        "stars": 16204,
         "url": "https://github.com/larpcity/larp",
         "created": "2026-12-05T11:09:19Z",
         "topics": []
@@ -29,7 +29,7 @@
         "name": "tiann/iDroid",
         "description": "Open an app. You're in iOS.",
         "language": "C++",
-        "stars": 7982,
+        "stars": 8634,
         "url": "https://github.com/tiann/iDroid",
         "created": "2026-12-09T12:52:57Z",
         "topics": [
@@ -38,35 +38,16 @@
           "virtual-machine"
         ],
         "hn": {
-          "points": 524,
-          "comments": 187,
+          "points": 526,
+          "comments": 188,
           "url": "https://news.ycombinator.com/item?id=50833569"
-        }
-      },
-      {
-        "name": "EL4CTEO/fast-anything",
-        "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
-        "language": "Rust",
-        "stars": 7283,
-        "url": "https://github.com/EL4CTEO/fast-anything",
-        "created": "2026-11-21T14:40:27Z",
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "claude-code",
-          "claude-code-plugin"
-        ],
-        "hn": {
-          "points": 215,
-          "comments": 175,
-          "url": "https://news.ycombinator.com/item?id=50596155"
         }
       },
       {
         "name": "mxhm11cr/WSM",
         "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
         "language": "C++",
-        "stars": 7096,
+        "stars": 7128,
         "url": "https://github.com/mxhm11cr/WSM",
         "created": "2026-12-02T08:36:55Z",
         "topics": [],
@@ -80,7 +61,7 @@
         "name": "alesha-pro/llm.asm",
         "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
         "language": "Assembly",
-        "stars": 7054,
+        "stars": 7069,
         "url": "https://github.com/alesha-pro/llm.asm",
         "created": "2026-11-25T07:28:51Z",
         "topics": [
@@ -99,7 +80,7 @@
         "name": "nexu-io/opengame",
         "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
         "language": "TypeScript",
-        "stars": 6705,
+        "stars": 6732,
         "url": "https://github.com/nexu-io/opengame",
         "created": "2026-11-25T10:35:45Z",
         "topics": [
@@ -113,7 +94,7 @@
         "name": "HKUDS/Game-Anything",
         "description": "Game-Anything: Play Games. Learn Anything",
         "language": "JavaScript",
-        "stars": 6210,
+        "stars": 6286,
         "url": "https://github.com/HKUDS/Game-Anything",
         "created": "2026-12-06T05:12:35Z",
         "topics": [
@@ -124,10 +105,24 @@
         ]
       },
       {
+        "name": "DeadInternetStudios/100x-engineer-skill",
+        "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+        "language": "JavaScript",
+        "stars": 6236,
+        "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+        "created": "2026-11-23T11:06:07Z",
+        "topics": [
+          "agent-skill",
+          "agent-tools",
+          "agentic-engineering",
+          "ai-agent-skills"
+        ]
+      },
+      {
         "name": "51bodila/all-uncensored-ai",
         "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
         "language": "Python",
-        "stars": 4891,
+        "stars": 5254,
         "url": "https://github.com/51bodila/all-uncensored-ai",
         "created": "2026-12-10T16:25:28Z",
         "topics": [
@@ -138,63 +133,38 @@
         ]
       },
       {
-        "name": "Misakago/langcore-live2d-studio",
-        "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-        "language": "TypeScript",
-        "stars": 2615,
-        "url": "https://github.com/Misakago/langcore-live2d-studio",
-        "created": "2026-12-09T12:17:22Z",
-        "topics": [
-          "2d-animation",
-          "agent-skills",
-          "ai-agent",
-          "anime"
-        ]
-      },
-      {
         "name": "anomalyco/tear",
         "description": "Deterministic simulation and model-based testing. Verify your code.",
         "language": "TypeScript",
-        "stars": 1489,
+        "stars": 1557,
         "url": "https://github.com/anomalyco/tear",
         "created": "2026-12-10T17:27:35Z",
         "topics": []
       },
       {
-        "name": "facebookresearch/universal-brain",
-        "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-        "language": "Jupyter Notebook",
-        "stars": 1367,
-        "url": "https://github.com/facebookresearch/universal-brain",
-        "created": "2026-12-09T09:17:43Z",
-        "topics": [],
-        "hn": {
-          "points": 336,
-          "comments": 223,
-          "url": "https://news.ycombinator.com/item?id=50832741"
-        }
-      },
-      {
-        "name": "maobao-ai/banana3-25d-parallax",
-        "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
-        "language": "Python",
-        "stars": 880,
-        "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-        "created": "2026-12-09T16:31:18Z",
-        "topics": []
-      },
-      {
-        "name": "warpdotdev/open-factory-spec",
-        "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-        "language": null,
-        "stars": 662,
-        "url": "https://github.com/warpdotdev/open-factory-spec",
-        "created": "2026-12-09T22:12:08Z",
+        "name": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+        "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "language": "HTML",
+        "stars": 961,
+        "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+        "created": "2026-12-12T01:20:05Z",
         "topics": [
-          "agentic-ai",
-          "ai-agents",
-          "coding-agents",
-          "developer-tools"
+          "lossless-scal-download",
+          "lossless-scaling-patched"
+        ]
+      },
+      {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+        "language": "Python",
+        "stars": 505,
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "created": "2026-12-11T04:21:45Z",
+        "topics": [
+          "llama-cpp",
+          "local-ai",
+          "looped-transformer",
+          "mlx"
         ]
       },
       {
@@ -238,15 +208,66 @@
           "fullscreen",
           "gaming"
         ]
+      },
+      {
+        "name": "AmberVendorRuminate/btcrecover-Enhanced",
+        "description": "Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline.",
+        "language": null,
+        "stars": 474,
+        "url": "https://github.com/AmberVendorRuminate/btcrecover-Enhanced",
+        "created": "2026-12-10T23:55:23Z",
+        "topics": [
+          "bip39",
+          "bitcoin",
+          "electrum",
+          "gpu"
+        ]
+      },
+      {
+        "name": "Archivelyafill/ludusavi-Enhanced",
+        "description": "Unofficial enhanced fork of ludusavi 0.25.0 (MIT). Automatic encrypted save backups, dedup store, WebDAV/S3/SFTP sync, diff-verified restores. Windows x64.",
+        "language": null,
+        "stars": 472,
+        "url": "https://github.com/Archivelyafill/ludusavi-Enhanced",
+        "created": "2026-12-10T23:55:25Z",
+        "topics": [
+          "backup",
+          "dedup",
+          "encryption",
+          "game-saves"
+        ]
+      },
+      {
+        "name": "AdmiralForum50/QuickLook-Enhanced",
+        "description": "Unofficial enhanced fork of QuickLook 4.1.0 (GPL-3.0). Space-bar previews for 180+ formats incl. RAW, HEIC, archives, fonts. Low-RAM mode, GPU video, plugin SDK. Windows x64.",
+        "language": null,
+        "stars": 471,
+        "url": "https://github.com/AdmiralForum50/QuickLook-Enhanced",
+        "created": "2026-12-10T23:55:25Z",
+        "topics": [
+          "archive",
+          "file-preview",
+          "fonts",
+          "heic"
+        ]
       }
     ],
     "posts": [
       {
         "source": "showhn",
+        "title": "AI Era: an open timeline of artificial intelligence since 1700",
+        "url": "https://eraofai.org/",
+        "points": 43,
+        "comments": 15,
+        "discussion": "https://news.ycombinator.com/item?id=50861666",
+        "created": "2026-12-12T01:34:36.000Z"
+      },
+      {
+        "source": "showhn",
         "title": "GitHub Unwrapped – any GitHub profile as an animated story, no login",
         "url": "https://github-unwrapped.netlify.app",
-        "points": 49,
-        "comments": 23,
+        "points": 56,
+        "comments": 32,
         "discussion": "https://news.ycombinator.com/item?id=50854266",
         "created": "2026-12-11T15:19:34.000Z"
       },
@@ -254,7 +275,7 @@
         "source": "showhn",
         "title": "Underlay, Arch Linux full screen on a Mac without dual booting",
         "url": "https://seg6.space/underlay/",
-        "points": 96,
+        "points": 100,
         "comments": 54,
         "discussion": "https://news.ycombinator.com/item?id=50848651",
         "created": "2026-12-11T04:39:47.000Z"
@@ -263,37 +284,28 @@
         "source": "showhn",
         "title": "Danish public transport isochrones computed in the browser",
         "url": "https://www.isochrone.dk/",
-        "points": 47,
-        "comments": 8,
+        "points": 57,
+        "comments": 9,
         "discussion": "https://news.ycombinator.com/item?id=50839235",
         "created": "2026-12-10T15:10:29.000Z"
       },
       {
         "source": "showhn",
+        "title": "I built a retro game console for my kids",
+        "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+        "points": 194,
+        "comments": 48,
+        "discussion": "https://news.ycombinator.com/item?id=50838363",
+        "created": "2026-12-10T14:04:33.000Z"
+      },
+      {
+        "source": "showhn",
         "title": "Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
         "url": "https://muscle.fyi/",
-        "points": 54,
+        "points": 56,
         "comments": 18,
         "discussion": "https://news.ycombinator.com/item?id=50837739",
         "created": "2026-12-10T13:10:02.000Z"
-      },
-      {
-        "source": "showhn",
-        "title": "Ultra-wideband pt. 1 – how it works",
-        "url": "https://awill.co/uwb-pt1",
-        "points": 67,
-        "comments": 19,
-        "discussion": "https://news.ycombinator.com/item?id=50833907",
-        "created": "2026-12-10T05:26:16.000Z"
-      },
-      {
-        "source": "showhn",
-        "title": "Canaryfile. Post-quantum E2EE file sending",
-        "url": "https://canaryfile.com",
-        "points": 34,
-        "comments": 13,
-        "discussion": "https://news.ycombinator.com/item?id=50831784",
-        "created": "2026-12-10T00:56:54.000Z"
       },
       {
         "source": "launchhn",
@@ -306,19 +318,19 @@
       },
       {
         "source": "hn",
-        "title": "OpenFace – A permanent archive for open-source AI models",
-        "url": "https://openface.co/",
-        "points": 832,
-        "comments": 166,
-        "discussion": "https://news.ycombinator.com/item?id=50850418",
-        "created": "2026-12-11T08:57:01.000Z"
+        "title": "Cosmopolitan v5.0",
+        "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+        "points": 230,
+        "comments": 49,
+        "discussion": "https://news.ycombinator.com/item?id=50860580",
+        "created": "2026-12-11T23:10:41.000Z"
       },
       {
         "source": "hn",
-        "title": "Crush v1.0.0",
+        "title": "Crush v1.0",
         "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-        "points": 154,
-        "comments": 98,
+        "points": 213,
+        "comments": 129,
         "discussion": "https://news.ycombinator.com/item?id=50856699",
         "created": "2026-12-11T18:05:42.000Z"
       },
@@ -8070,7 +8082,7 @@
         "name": "alesha-pro/llm.asm",
         "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
         "language": "Assembly",
-        "stars": 7054,
+        "stars": 7069,
         "url": "https://github.com/alesha-pro/llm.asm",
         "created": "2026-11-25T07:28:51Z",
         "topics": [
@@ -8085,7 +8097,7 @@
           "url": "https://news.ycombinator.com/item?id=50648365"
         },
         "firstSeen": "2026-11-26",
-        "lastSeen": "2026-12-11",
+        "lastSeen": "2026-12-12",
         "starsAtFirstSeen": 587
       },
       "lsernau/grh-lean": {
@@ -8218,7 +8230,7 @@
         "name": "nexu-io/opengame",
         "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
         "language": "TypeScript",
-        "stars": 6705,
+        "stars": 6732,
         "url": "https://github.com/nexu-io/opengame",
         "created": "2026-11-25T10:35:45Z",
         "topics": [
@@ -8228,7 +8240,7 @@
           "claude-code"
         ],
         "firstSeen": "2026-11-26",
-        "lastSeen": "2026-12-11",
+        "lastSeen": "2026-12-12",
         "starsAtFirstSeen": 547
       },
       "DoubleGhosty/cool_fox": {
@@ -9041,12 +9053,12 @@
         "name": "mxhm11cr/WSM",
         "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
         "language": "C++",
-        "stars": 7096,
+        "stars": 7128,
         "url": "https://github.com/mxhm11cr/WSM",
         "created": "2026-12-02T08:36:55Z",
         "topics": [],
         "firstSeen": "2026-12-03",
-        "lastSeen": "2026-12-11",
+        "lastSeen": "2026-12-12",
         "starsAtFirstSeen": 1135,
         "hn": {
           "points": 153,
@@ -9484,19 +9496,19 @@
         "name": "larpcity/larp",
         "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
         "language": "HLSL",
-        "stars": 16075,
+        "stars": 16204,
         "url": "https://github.com/larpcity/larp",
         "created": "2026-12-05T11:09:19Z",
         "topics": [],
         "firstSeen": "2026-12-07",
-        "lastSeen": "2026-12-11",
+        "lastSeen": "2026-12-12",
         "starsAtFirstSeen": 6703
       },
       "HKUDS/Game-Anything": {
         "name": "HKUDS/Game-Anything",
         "description": "Game-Anything: Play Games. Learn Anything",
         "language": "JavaScript",
-        "stars": 6210,
+        "stars": 6286,
         "url": "https://github.com/HKUDS/Game-Anything",
         "created": "2026-12-06T05:12:35Z",
         "topics": [
@@ -9506,7 +9518,7 @@
           "edtech"
         ],
         "firstSeen": "2026-12-07",
-        "lastSeen": "2026-12-11",
+        "lastSeen": "2026-12-12",
         "starsAtFirstSeen": 1125
       },
       "atomsprout/vphone-windows": {
@@ -9615,7 +9627,7 @@
         "name": "wrong-nebula/sculta",
         "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
         "language": "Rust",
-        "stars": 18443,
+        "stars": 18646,
         "url": "https://github.com/wrong-nebula/sculta",
         "created": "2026-12-02T18:09:07Z",
         "topics": [
@@ -9625,7 +9637,7 @@
           "cad"
         ],
         "firstSeen": "2026-12-07",
-        "lastSeen": "2026-12-11",
+        "lastSeen": "2026-12-12",
         "starsAtFirstSeen": 12504
       },
       "microsoft/FreeHand": {
@@ -9712,7 +9724,7 @@
         "name": "DeadInternetStudios/100x-engineer-skill",
         "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
         "language": "JavaScript",
-        "stars": 6080,
+        "stars": 6236,
         "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
         "created": "2026-11-23T11:06:07Z",
         "topics": [
@@ -9722,7 +9734,7 @@
           "codex"
         ],
         "firstSeen": "2026-12-08",
-        "lastSeen": "2026-12-11",
+        "lastSeen": "2026-12-12",
         "starsAtFirstSeen": 5347
       },
       "shengshu-ai/Vidu-S3": {
@@ -9875,7 +9887,7 @@
         "name": "tiann/iDroid",
         "description": "Open an app. You're in iOS.",
         "language": "C++",
-        "stars": 7982,
+        "stars": 8634,
         "url": "https://github.com/tiann/iDroid",
         "created": "2026-12-09T12:52:57Z",
         "topics": [
@@ -9884,12 +9896,12 @@
           "virtual-machine"
         ],
         "hn": {
-          "points": 524,
-          "comments": 187,
+          "points": 526,
+          "comments": 188,
           "url": "https://news.ycombinator.com/item?id=50833569"
         },
         "firstSeen": "2026-12-10",
-        "lastSeen": "2026-12-11",
+        "lastSeen": "2026-12-12",
         "starsAtFirstSeen": 2318
       },
       "Misakago/langcore-live2d-studio": {
@@ -10015,12 +10027,12 @@
         "name": "anomalyco/tear",
         "description": "Deterministic simulation and model-based testing. Verify your code.",
         "language": "TypeScript",
-        "stars": 1489,
+        "stars": 1557,
         "url": "https://github.com/anomalyco/tear",
         "created": "2026-12-10T17:27:35Z",
         "topics": [],
         "firstSeen": "2026-12-10",
-        "lastSeen": "2026-12-11",
+        "lastSeen": "2026-12-12",
         "starsAtFirstSeen": 610
       },
       "weightspacelabs/theta": {
@@ -10044,7 +10056,7 @@
         "name": "51bodila/all-uncensored-ai",
         "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
         "language": "Python",
-        "stars": 4891,
+        "stars": 5254,
         "url": "https://github.com/51bodila/all-uncensored-ai",
         "created": "2026-12-10T16:25:28Z",
         "topics": [
@@ -10054,7 +10066,7 @@
           "llm"
         ],
         "firstSeen": "2026-12-10",
-        "lastSeen": "2026-12-11",
+        "lastSeen": "2026-12-12",
         "starsAtFirstSeen": 575
       },
       "maobao-ai/banana3-25d-parallax": {
@@ -10214,7 +10226,7 @@
           "gyro"
         ],
         "firstSeen": "2026-12-11",
-        "lastSeen": "2026-12-11",
+        "lastSeen": "2026-12-12",
         "starsAtFirstSeen": 477
       },
       "Archmorattle/ExplorerPatcher-Enhanced": {
@@ -10231,7 +10243,7 @@
           "shell"
         ],
         "firstSeen": "2026-12-11",
-        "lastSeen": "2026-12-11",
+        "lastSeen": "2026-12-12",
         "starsAtFirstSeen": 476
       },
       "ActivistHide/BorderlessGaming-Enhanced": {
@@ -10248,8 +10260,91 @@
           "gaming"
         ],
         "firstSeen": "2026-12-11",
-        "lastSeen": "2026-12-11",
+        "lastSeen": "2026-12-12",
         "starsAtFirstSeen": 475
+      },
+      "MeshInfiltratorGuide/Lossless-Scaling-Desktop": {
+        "name": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+        "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "language": "HTML",
+        "stars": 961,
+        "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+        "created": "2026-12-12T01:20:05Z",
+        "topics": [
+          "lossless-scal-download",
+          "lossless-scaling-patched"
+        ],
+        "firstSeen": "2026-12-12",
+        "lastSeen": "2026-12-12",
+        "starsAtFirstSeen": 961
+      },
+      "ACE-Music/ACE-Music-V1-Flash": {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+        "language": "Python",
+        "stars": 505,
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "created": "2026-12-11T04:21:45Z",
+        "topics": [
+          "llama-cpp",
+          "local-ai",
+          "looped-transformer",
+          "mlx"
+        ],
+        "firstSeen": "2026-12-12",
+        "lastSeen": "2026-12-12",
+        "starsAtFirstSeen": 505
+      },
+      "AmberVendorRuminate/btcrecover-Enhanced": {
+        "name": "AmberVendorRuminate/btcrecover-Enhanced",
+        "description": "Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline.",
+        "language": null,
+        "stars": 474,
+        "url": "https://github.com/AmberVendorRuminate/btcrecover-Enhanced",
+        "created": "2026-12-10T23:55:23Z",
+        "topics": [
+          "bip39",
+          "bitcoin",
+          "electrum",
+          "gpu"
+        ],
+        "firstSeen": "2026-12-12",
+        "lastSeen": "2026-12-12",
+        "starsAtFirstSeen": 474
+      },
+      "Archivelyafill/ludusavi-Enhanced": {
+        "name": "Archivelyafill/ludusavi-Enhanced",
+        "description": "Unofficial enhanced fork of ludusavi 0.25.0 (MIT). Automatic encrypted save backups, dedup store, WebDAV/S3/SFTP sync, diff-verified restores. Windows x64.",
+        "language": null,
+        "stars": 472,
+        "url": "https://github.com/Archivelyafill/ludusavi-Enhanced",
+        "created": "2026-12-10T23:55:25Z",
+        "topics": [
+          "backup",
+          "dedup",
+          "encryption",
+          "game-saves"
+        ],
+        "firstSeen": "2026-12-12",
+        "lastSeen": "2026-12-12",
+        "starsAtFirstSeen": 472
+      },
+      "AdmiralForum50/QuickLook-Enhanced": {
+        "name": "AdmiralForum50/QuickLook-Enhanced",
+        "description": "Unofficial enhanced fork of QuickLook 4.1.0 (GPL-3.0). Space-bar previews for 180+ formats incl. RAW, HEIC, archives, fonts. Low-RAM mode, GPU video, plugin SDK. Windows x64.",
+        "language": null,
+        "stars": 471,
+        "url": "https://github.com/AdmiralForum50/QuickLook-Enhanced",
+        "created": "2026-12-10T23:55:25Z",
+        "topics": [
+          "archive",
+          "file-preview",
+          "fonts",
+          "heic"
+        ],
+        "firstSeen": "2026-12-12",
+        "lastSeen": "2026-12-12",
+        "starsAtFirstSeen": 471
       }
     },
     "posts": {
@@ -14662,7 +14757,7 @@
         "discussion": "https://news.ycombinator.com/item?id=50634426",
         "created": "2026-11-24T20:44:15.000Z",
         "firstSeen": "2026-11-25",
-        "lastSeen": "2026-12-11"
+        "lastSeen": "2026-12-12"
       },
       "https://news.ycombinator.com/item?id=50637220": {
         "source": "hn",
@@ -14794,7 +14889,7 @@
         "discussion": "https://lobste.rs/s/w4kxiz/how_winhelp_files_work",
         "created": "2026-11-26T06:39:00.543Z",
         "firstSeen": "2026-11-26",
-        "lastSeen": "2026-12-11"
+        "lastSeen": "2026-12-12"
       },
       "https://news.ycombinator.com/item?id=50658191": {
         "source": "showhn",
@@ -15834,12 +15929,12 @@
         "source": "showhn",
         "title": "Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
         "url": "https://muscle.fyi/",
-        "points": 54,
+        "points": 56,
         "comments": 18,
         "discussion": "https://news.ycombinator.com/item?id=50837739",
         "created": "2026-12-10T13:10:02.000Z",
         "firstSeen": "2026-12-11",
-        "lastSeen": "2026-12-11"
+        "lastSeen": "2026-12-12"
       },
       "https://news.ycombinator.com/item?id=50846892": {
         "source": "hn",
@@ -15867,34 +15962,34 @@
         "source": "showhn",
         "title": "GitHub Unwrapped – any GitHub profile as an animated story, no login",
         "url": "https://github-unwrapped.netlify.app",
-        "points": 49,
-        "comments": 23,
+        "points": 56,
+        "comments": 32,
         "discussion": "https://news.ycombinator.com/item?id=50854266",
         "created": "2026-12-11T15:19:34.000Z",
         "firstSeen": "2026-12-11",
-        "lastSeen": "2026-12-11"
+        "lastSeen": "2026-12-12"
       },
       "https://news.ycombinator.com/item?id=50848651": {
         "source": "showhn",
         "title": "Underlay, Arch Linux full screen on a Mac without dual booting",
         "url": "https://seg6.space/underlay/",
-        "points": 96,
+        "points": 100,
         "comments": 54,
         "discussion": "https://news.ycombinator.com/item?id=50848651",
         "created": "2026-12-11T04:39:47.000Z",
         "firstSeen": "2026-12-11",
-        "lastSeen": "2026-12-11"
+        "lastSeen": "2026-12-12"
       },
       "https://news.ycombinator.com/item?id=50839235": {
         "source": "showhn",
         "title": "Danish public transport isochrones computed in the browser",
         "url": "https://www.isochrone.dk/",
-        "points": 47,
-        "comments": 8,
+        "points": 57,
+        "comments": 9,
         "discussion": "https://news.ycombinator.com/item?id=50839235",
         "created": "2026-12-10T15:10:29.000Z",
         "firstSeen": "2026-12-11",
-        "lastSeen": "2026-12-11"
+        "lastSeen": "2026-12-12"
       },
       "https://news.ycombinator.com/item?id=50850418": {
         "source": "hn",
@@ -15911,95 +16006,128 @@
         "source": "hn",
         "title": "Crush v1.0.0",
         "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-        "points": 154,
-        "comments": 98,
+        "points": 213,
+        "comments": 129,
         "discussion": "https://news.ycombinator.com/item?id=50856699",
         "created": "2026-12-11T18:05:42.000Z",
         "firstSeen": "2026-12-11",
-        "lastSeen": "2026-12-11"
+        "lastSeen": "2026-12-12"
+      },
+      "https://news.ycombinator.com/item?id=50861666": {
+        "source": "showhn",
+        "title": "AI Era: an open timeline of artificial intelligence since 1700",
+        "url": "https://eraofai.org/",
+        "points": 43,
+        "comments": 15,
+        "discussion": "https://news.ycombinator.com/item?id=50861666",
+        "created": "2026-12-12T01:34:36.000Z",
+        "firstSeen": "2026-12-12",
+        "lastSeen": "2026-12-12"
+      },
+      "https://news.ycombinator.com/item?id=50838363": {
+        "source": "showhn",
+        "title": "I built a retro game console for my kids",
+        "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+        "points": 194,
+        "comments": 48,
+        "discussion": "https://news.ycombinator.com/item?id=50838363",
+        "created": "2026-12-10T14:04:33.000Z",
+        "firstSeen": "2026-12-12",
+        "lastSeen": "2026-12-12"
+      },
+      "https://news.ycombinator.com/item?id=50860580": {
+        "source": "hn",
+        "title": "Cosmopolitan v5.0",
+        "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+        "points": 230,
+        "comments": 49,
+        "discussion": "https://news.ycombinator.com/item?id=50860580",
+        "created": "2026-12-11T23:10:41.000Z",
+        "firstSeen": "2026-12-12",
+        "lastSeen": "2026-12-12"
       }
     }
   },
   "reading": {
-    "fetchedAt": "2026-12-11T23:13:34.251Z",
+    "fetchedAt": "2026-12-12T06:35:18.874Z",
     "hn": [
       {
         "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
         "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-        "points": 1732,
-        "comments": 849,
+        "points": 1929,
+        "comments": 929,
         "discussion": "https://news.ycombinator.com/item?id=50852005"
       },
       {
         "title": "GPT-6.3 Astra",
         "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "points": 889,
-        "comments": 511,
+        "points": 1319,
+        "comments": 732,
         "discussion": "https://news.ycombinator.com/item?id=50857431"
-      },
-      {
-        "title": "OpenFace – A permanent archive for open-source AI models",
-        "url": "https://openface.co/",
-        "points": 832,
-        "comments": 166,
-        "discussion": "https://news.ycombinator.com/item?id=50850418"
-      },
-      {
-        "title": "Compromising Global Passport, Visa and Immigration Systems",
-        "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-        "points": 453,
-        "comments": 160,
-        "discussion": "https://news.ycombinator.com/item?id=50850084"
-      },
-      {
-        "title": "DeepSeek weighs $250B IPO, filing by February",
-        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-        "points": 448,
-        "comments": 435,
-        "discussion": "https://news.ycombinator.com/item?id=50836838"
       },
       {
         "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
         "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-        "points": 405,
-        "comments": 192,
+        "points": 548,
+        "comments": 310,
         "discussion": "https://news.ycombinator.com/item?id=50856761"
+      },
+      {
+        "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+        "url": "https://twitter.com/jcenters/status/2131159012800626885",
+        "points": 420,
+        "comments": 297,
+        "discussion": "https://news.ycombinator.com/item?id=50855390"
       },
       {
         "title": "A Statement from Cryptography Researchers",
         "url": "https://cryptography-letter.ai",
-        "points": 304,
-        "comments": 77,
+        "points": 407,
+        "comments": 119,
         "discussion": "https://news.ycombinator.com/item?id=50852427"
+      },
+      {
+        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "points": 366,
+        "comments": 152,
+        "discussion": "https://news.ycombinator.com/item?id=50859326"
       },
       {
         "title": "Jank is being renamed to ClojureNative",
         "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-        "points": 220,
-        "comments": 40,
+        "points": 350,
+        "comments": 68,
         "discussion": "https://news.ycombinator.com/item?id=50857365"
       },
       {
-        "title": "IBM banning communications about HashiCorp incident",
-        "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-        "points": 212,
-        "comments": 60,
-        "discussion": "https://news.ycombinator.com/item?id=50858627"
+        "title": "Portable Markdown – A PDF Alternative",
+        "url": "https://portablemarkdown.com",
+        "points": 322,
+        "comments": 143,
+        "discussion": "https://news.ycombinator.com/item?id=50859578"
       },
       {
-        "title": "What insurance claims say about Waymo safety",
-        "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-        "points": 167,
-        "comments": 157,
-        "discussion": "https://news.ycombinator.com/item?id=50857341"
+        "title": "Radius",
+        "url": "https://earendil.com/posts/radius/",
+        "points": 271,
+        "comments": 193,
+        "discussion": "https://news.ycombinator.com/item?id=50853931"
+      },
+      {
+        "title": "Detecting unreported random number generation in scientific papers",
+        "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+        "points": 246,
+        "comments": 37,
+        "discussion": "https://news.ycombinator.com/item?id=50859662"
       }
     ],
     "lobsters": [
       {
         "title": "jank is being renamed to ClojureNative",
         "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-        "points": 61,
-        "comments": 5,
+        "points": 98,
+        "comments": 8,
         "discussion": "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative",
         "tags": [
           "c++",
@@ -16010,10 +16138,20 @@
         ]
       },
       {
+        "title": "Hundreds of papers report randomly generated numbers as data",
+        "url": "https://blacklight.science/posts/papers-report-rng-data",
+        "points": 23,
+        "comments": 2,
+        "discussion": "https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly",
+        "tags": [
+          "science"
+        ]
+      },
+      {
         "title": "1.111B Class .xyz domains",
         "url": "https://gowtham.dev/blog/1-111-class.html",
-        "points": 36,
-        "comments": 14,
+        "points": 38,
+        "comments": 15,
         "discussion": "https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains",
         "tags": [
           "networking",
@@ -16021,9 +16159,20 @@
         ]
       },
       {
+        "title": "Sony's Camera BootROM Backdoor",
+        "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+        "points": 16,
+        "comments": 4,
+        "discussion": "https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor",
+        "tags": [
+          "reversing",
+          "security"
+        ]
+      },
+      {
         "title": "Servo 0.9.0 (or November in Servo)",
         "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
-        "points": 61,
+        "points": 65,
         "comments": 1,
         "discussion": "https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo",
         "tags": [
@@ -16033,41 +16182,39 @@
         ]
       },
       {
-        "title": "Sony's Camera BootROM Backdoor",
-        "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
-        "points": 12,
-        "comments": 1,
-        "discussion": "https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor",
-        "tags": [
-          "reversing",
-          "security"
-        ]
-      },
-      {
         "title": "Why write engineering blog posts?",
         "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
-        "points": 20,
-        "comments": 6,
+        "points": 25,
+        "comments": 7,
         "discussion": "https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts",
         "tags": [
           "practices"
         ]
       },
       {
-        "title": "A 10x faster Hebrew Date algorithm",
-        "url": "https://www.benjoffe.com/fast-hebrew-date",
-        "points": 53,
-        "comments": 14,
-        "discussion": "https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm",
+        "title": "Zellij: Our position on Rex and Superlogical",
+        "url": "https://zellij.dev/news/rex-closed-source",
+        "points": 18,
+        "comments": 1,
+        "discussion": "https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical",
         "tags": [
-          "c++",
-          "performance"
+          "culture"
+        ]
+      },
+      {
+        "title": "An Agreement with André, and What's Next",
+        "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+        "points": 6,
+        "comments": 2,
+        "discussion": "https://lobste.rs/s/xhcahz/agreement_with_andre_what_s_next",
+        "tags": [
+          "ruby"
         ]
       },
       {
         "title": "Inko 0.22.0 released",
         "url": "https://inko-lang.org/news/inko-0-22-0-released/",
-        "points": 12,
+        "points": 19,
         "comments": 7,
         "discussion": "https://lobste.rs/s/b6ajw0/inko_0_22_0_released",
         "tags": [
@@ -16076,33 +16223,14 @@
         ]
       },
       {
-        "title": "Formal Methods Theater",
-        "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-        "points": 52,
-        "comments": 14,
-        "discussion": "https://lobste.rs/s/dzwut4/formal_methods_theater",
+        "title": "A Statement from Cryptography Researchers",
+        "url": "https://cryptography-letter.ai/",
+        "points": 24,
+        "comments": 0,
+        "discussion": "https://lobste.rs/s/qtl2h5/statement_from_cryptography",
         "tags": [
-          "formalmethods"
-        ]
-      },
-      {
-        "title": "GitLab Pushes a Prompt Injection to Every Instance",
-        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-        "points": 34,
-        "comments": 9,
-        "discussion": "https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every",
-        "tags": [
-          "security"
-        ]
-      },
-      {
-        "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-        "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-        "points": 6,
-        "comments": 4,
-        "discussion": "https://lobste.rs/s/vsqorr/risc_v_isa_manuals_ratified_as_iso_iec",
-        "tags": [
-          "assembly"
+          "ai",
+          "cryptography"
         ]
       }
     ],
@@ -16110,8 +16238,8 @@
       {
         "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
         "url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
-        "points": 90,
-        "comments": 54,
+        "points": 104,
+        "comments": 58,
         "discussion": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
         "tags": [
           "typescript",
@@ -16120,13 +16248,27 @@
         ]
       },
       {
-        "title": "What was your win this week??",
-        "url": "https://dev.to/devteam/what-was-your-win-this-week-l95",
-        "points": 58,
-        "comments": 52,
-        "discussion": "https://dev.to/devteam/what-was-your-win-this-week-l95",
+        "title": "What if a zombie apocalypse started? (a 13-year-old's guide)",
+        "url": "https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i",
+        "points": 43,
+        "comments": 66,
+        "discussion": "https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i",
         "tags": [
-          "weeklyretro"
+          "jokes",
+          "showdev",
+          "security"
+        ]
+      },
+      {
+        "title": "100% Green Tests, 0% Ready for Real Code",
+        "url": "https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb",
+        "points": 43,
+        "comments": 23,
+        "discussion": "https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb",
+        "tags": [
+          "opensource",
+          "testing",
+          "showdev"
         ]
       },
       {
@@ -16142,39 +16284,15 @@
         ]
       },
       {
-        "title": "What if a zombie apocalypse started? (a 13-year-old's guide)",
-        "url": "https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i",
-        "points": 42,
-        "comments": 58,
-        "discussion": "https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i",
-        "tags": [
-          "jokes",
-          "showdev",
-          "security"
-        ]
-      },
-      {
-        "title": "100% Green Tests, 0% Ready for Real Code",
-        "url": "https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb",
-        "points": 41,
-        "comments": 13,
-        "discussion": "https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb",
-        "tags": [
-          "opensource",
-          "testing",
-          "showdev"
-        ]
-      },
-      {
-        "title": "Show DEV: Building RepoChronology — Watch Any GitHub Repo Morph Its Architecture From Commit #1 (PART: 1)",
-        "url": "https://dev.to/necoz/show-dev-building-repochronology-watch-any-github-repo-morph-its-architecture-from-commit-1-3520",
+        "title": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All",
+        "url": "https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12",
         "points": 36,
-        "comments": 3,
-        "discussion": "https://dev.to/necoz/show-dev-building-repochronology-watch-any-github-repo-morph-its-architecture-from-commit-1-3520",
+        "comments": 18,
+        "discussion": "https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12",
         "tags": [
-          "showdev",
-          "opensource",
-          "typescript"
+          "javascript",
+          "webdev",
+          "testing"
         ]
       },
       {
@@ -16190,14 +16308,26 @@
         ]
       },
       {
-        "title": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All",
-        "url": "https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12",
-        "points": 26,
-        "comments": 14,
-        "discussion": "https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12",
+        "title": "Show DEV: Building RepoChronology — Watch Any GitHub Repo Morph Its Architecture From Commit #1 (PART: 1)",
+        "url": "https://dev.to/necoz/show-dev-building-repochronology-watch-any-github-repo-morph-its-architecture-from-commit-1-3520",
+        "points": 36,
+        "comments": 5,
+        "discussion": "https://dev.to/necoz/show-dev-building-repochronology-watch-any-github-repo-morph-its-architecture-from-commit-1-3520",
         "tags": [
-          "javascript",
-          "webdev",
+          "showdev",
+          "opensource",
+          "typescript"
+        ]
+      },
+      {
+        "title": "The Research Colony: Pheromones, Genomes, and Negative Memory",
+        "url": "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
+        "points": 31,
+        "comments": 2,
+        "discussion": "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
+        "tags": [
+          "ai",
+          "python",
           "testing"
         ]
       },
@@ -16214,21 +16344,21 @@
         ]
       },
       {
-        "title": "The Research Colony: Pheromones, Genomes, and Negative Memory",
-        "url": "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
-        "points": 22,
-        "comments": 1,
-        "discussion": "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
+        "title": "The Table Found 1 Bad Row. The Graph Found 4.",
+        "url": "https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp",
+        "points": 20,
+        "comments": 0,
+        "discussion": "https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp",
         "tags": [
-          "ai",
-          "python",
-          "testing"
+          "database",
+          "neo4j",
+          "showdev"
         ]
       }
     ]
   },
   "deepdives": {
-    "fetchedAt": "2026-12-11T23:13:34.251Z",
+    "fetchedAt": "2026-12-12T06:35:18.874Z",
     "candidates": {
       "https://aphyr.com/posts/431-cumulative-measurement-error": {
         "source": "Kyle Kingsbury",
@@ -16881,155 +17011,8 @@
     }
   },
   "world": {
-    "fetchedAt": "2026-12-11T23:13:34.251Z",
+    "fetchedAt": "2026-12-12T06:35:18.874Z",
     "candidates": {
-      "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=rss&at_campaign=rss": {
-        "source": "BBC Technology",
-        "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-        "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-09T06:25:30.000Z",
-        "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'."
-      },
-      "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-launches-ear-note-earbuds-and-essential-ai-platform/article71794379.ece": {
-        "source": "The Hindu",
-        "title": "Nothing launches Ear (note) earbuds and Essential AI platform",
-        "url": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-launches-ear-note-earbuds-and-essential-ai-platform/article71794379.ece",
-        "published": "2026-12-09T06:25:07.000Z",
-        "summary": "The new audio wearable features an upgraded Super Mic case and ambient meeting capture powered by AI"
-      },
-      "https://www.thehindu.com/sci-tech/technology/australia-says-strong-arming-social-media-firms-is-starting-to-work/article71794056.ece": {
-        "source": "The Hindu",
-        "title": "Australia says strong-arming social media firms is starting to work",
-        "url": "https://www.thehindu.com/sci-tech/technology/australia-says-strong-arming-social-media-firms-is-starting-to-work/article71794056.ece",
-        "published": "2026-12-09T06:08:20.000Z",
-        "summary": "Around 60 nations have adopted or are considering adopting similar laws to Australia’s under-16 restriction, ‌the government says"
-      },
-      "https://www.thehindu.com/sci-tech/technology/chatgpt-safeguards-failed-within-seconds-alleges-canada-mass-shooting-complaint/article71794057.ece": {
-        "source": "The Hindu",
-        "title": "Retired ChatGPT model’s safeguards failed within seconds, alleges Canada mass shooting complaint",
-        "url": "https://www.thehindu.com/sci-tech/technology/chatgpt-safeguards-failed-within-seconds-alleges-canada-mass-shooting-complaint/article71794057.ece",
-        "published": "2026-12-09T05:10:43.000Z",
-        "summary": "The lawsuit accuses OpenAI of allowing ChatGPT to encourage the plan and then choosing not to alert police, despite the advice of its own safety team"
-      },
-      "https://www.thehindu.com/news/international/us-indictment-alleges-chinese-ceo-worked-withmegaspeed-to-divert-nvidia-technology-to-china/article71793969.ece": {
-        "source": "The Hindu",
-        "title": "U.S. indictment alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-        "url": "https://www.thehindu.com/news/international/us-indictment-alleges-chinese-ceo-worked-withmegaspeed-to-divert-nvidia-technology-to-china/article71793969.ece",
-        "published": "2026-12-09T05:08:24.000Z",
-        "summary": "The Jensen Huang scandal has drawn attention to how China obtained restricted AI chips, widely viewed as a linchpin in the U.S.-China AI race"
-      },
-      "https://www.thehindu.com/sci-tech/technology/amazon-kindle-ebook-readers-set-to-get-behind-the-scenes-notes-from-authors/article71794195.ece": {
-        "source": "The Hindu",
-        "title": "Amazon Kindle ebook readers set to get behind-the-scenes notes from authors",
-        "url": "https://www.thehindu.com/sci-tech/technology/amazon-kindle-ebook-readers-set-to-get-behind-the-scenes-notes-from-authors/article71794195.ece",
-        "published": "2026-12-09T04:55:59.000Z",
-        "summary": "Author Notes, a new feature in beta, will let readers access special comments and annotations shared by authors in their ebooks"
-      },
-      "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465": {
-        "source": "The Register",
-        "title": "Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus",
-        "url": "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465",
-        "published": "2026-12-09T04:40:12.000Z",
-        "summary": "Chaebol clearly thinks the datacenter boom has years to run"
-      },
-      "https://www.thehindu.com/sci-tech/technology/anthropic-prohibits-use-of-claude-to-break-encryption/article71794060.ece": {
-        "source": "The Hindu",
-        "title": "Anthropic prohibits use of Claude to break encryption",
-        "url": "https://www.thehindu.com/sci-tech/technology/anthropic-prohibits-use-of-claude-to-break-encryption/article71794060.ece",
-        "published": "2026-12-09T04:12:10.000Z",
-        "summary": "In recent months OpenAI and Anthropic have touted their technology's ability to solve major mathematical problems"
-      },
-      "https://www.thehindu.com/business/industry/microsoft-wants-governments-to-have-power-to-block-dangerous-ai-models-before-launch/article71792840.ece": {
-        "source": "The Hindu",
-        "title": "Microsoft wants governments to have power to block dangerous AI models before launch",
-        "url": "https://www.thehindu.com/business/Industry/microsoft-wants-governments-to-have-power-to-block-dangerous-ai-models-before-launch/article71792840.ece",
-        "published": "2026-12-09T03:54:56.000Z",
-        "summary": "Brad Smith warns AI is slipping beyond human control, with systems evading monitoring and enabling increasingly potent cyberattacks; calls for mandatory government safety evaluations of frontier models"
-      },
-      "https://yourstory.com/2026/12/pratilipi-storytelling-platform-regional-languages-ipo": {
-        "source": "YourStory",
-        "title": "How Pratilipi built for India’s evolving storytelling landscape",
-        "url": "https://yourstory.com/2026/12/pratilipi-storytelling-platform-regional-languages-ipo",
-        "published": "2026-12-09T03:47:39.000Z",
-        "summary": "Pratilipi, the Bengaluru storytelling platform with over 21 million stories in 12 languages, plans an IPO and expects profitability from January 2027."
-      },
-      "https://www.thehindu.com/sci-tech/technology/apple-macbook-proled-xdr-review-its-not-about-the-touch/article71780271.ece": {
-        "source": "The Hindu",
-        "title": "Apple MacBook ProLED XDR Review: It’s not about the Touch",
-        "url": "https://www.thehindu.com/sci-tech/technology/apple-macbook-proled-xdr-review-its-not-about-the-touch/article71780271.ece",
-        "published": "2026-12-09T03:15:38.000Z",
-        "summary": "With this laptop, Apple is courting colour-critical professionals, and possibly new-generation creators who largely edit videos at their fingertips, quite literally"
-      },
-      "https://www.thehindu.com/sci-tech/technology/usha-air-fryer-smart-ichef-45-l-satisfactory-for-the-first-time-buyer/article71790785.ece": {
-        "source": "The Hindu",
-        "title": "Usha Air Fryer smart ichef 4.5 L | Satisfactory for the first-time buyer",
-        "url": "https://www.thehindu.com/sci-tech/technology/usha-air-fryer-smart-ichef-45-l-satisfactory-for-the-first-time-buyer/article71790785.ece",
-        "published": "2026-12-09T02:57:02.000Z",
-        "summary": "The Usha Air Fryer smart ichef 4.5 L is a satisfactory kitchen aid for the first-time buyer, but experienced home chefs and larger families can look for a more premium gadget"
-      },
-      "https://yourstory.com/2026/12/spicejet-to-get-3-billion-lifeline-women-founders-making-digital-spaces-safer": {
-        "source": "YourStory",
-        "title": "Will SpiceJet get a €3 billion lifeline? Women founders making digital spaces safer for women",
-        "url": "https://yourstory.com/2026/12/spicejet-to-get-3-billion-lifeline-women-founders-making-digital-spaces-safer",
-        "published": "2026-12-09T02:00:00.000Z",
-        "summary": "US-based Cow Group is eyeing a stake in SpiceJet with a €3 billion turnaround plan. Meanwhile, women founders are working to make the internet a safer and more inclusive space for women."
-      },
-      "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457": {
-        "source": "The Register",
-        "title": "AI may have become dangerously radioactive, Microsoft president warns",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
-        "published": "2026-12-09T01:55:55.000Z",
-        "summary": "Calls for government to take over research and cloudy rivals to vet users"
-      },
-      "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=rss&at_campaign=rss": {
-        "source": "BBC Technology",
-        "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-        "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-09T01:52:49.000Z",
-        "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
-      },
-      "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=rss&at_campaign=rss": {
-        "source": "BBC Technology",
-        "title": "A resurgence for the soap that grows on trees",
-        "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-09T00:00:08.000Z",
-        "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale."
-      },
-      "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up": {
-        "source": "TechCrunch",
-        "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-        "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-        "published": "2026-12-08T23:54:44.000Z",
-        "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
-      },
-      "https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398": {
-        "source": "The Register",
-        "title": "Disgruntled Claude user gins up benchmark to nab nerfing AIs",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398",
-        "published": "2026-12-08T23:50:58.000Z",
-        "summary": "Biotech CEO tries to prove Claude is sabotaging his code, a charge Anthropic denies"
-      },
-      "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434": {
-        "source": "The Register",
-        "title": "Anthropic forbids Claude from being used to conjure hostile math",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434",
-        "published": "2026-12-08T23:42:50.000Z",
-        "summary": "The math police / They live inside of my head / The math police / They come to me in my bed"
-      },
-      "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms": {
-        "source": "Ars Technica",
-        "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
-        "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
-        "published": "2026-12-08T23:27:28.000Z",
-        "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge."
-      },
-      "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=rss&at_campaign=rss": {
-        "source": "BBC Technology",
-        "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-        "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-08T23:21:10.000Z",
-        "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend."
-      },
       "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026": {
         "source": "The Verge",
         "title": "The Verge’s 2026 gift guide for dads",
@@ -17729,13 +17712,6 @@
         "url": "https://yourstory.com/2026/12/swara-baby-products-stock-make-flat-debut-slips-over-1-percent-listing",
         "published": "2026-12-09T07:39:54.000Z",
         "summary": "Following the listing, the company commanded a market valuation of Rs 3,127.48 crore on the BSE and Rs 3,122.36 crore on the NSE, respectively."
-      },
-      "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures": {
-        "source": "YourStory",
-        "title": "Basil raises Rs 60 Cr in Series A round led by Vertex Ventures",
-        "url": "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures",
-        "published": "2026-12-09T04:12:30.000Z",
-        "summary": "Bengaluru-based kids’ lifestyle brand Basil has raised Rs 60 crore in a Series A funding round led by Vertex Ventures SEA & India to expand its product portfolio and strengthen its online and offline presence."
       },
       "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice": {
         "source": "The Verge",
@@ -18821,11 +18797,60 @@
         "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
         "published": "2026-12-10T22:56:36.000Z",
         "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex."
+      },
+      "https://www.thehindu.com/sci-tech/technology/why-realme-is-making-its-indian-distribution-partners-anxious/article71807054.ece": {
+        "source": "The Hindu",
+        "title": "Why Realme is making its Indian distribution partners anxious",
+        "url": "https://www.thehindu.com/sci-tech/technology/why-realme-is-making-its-indian-distribution-partners-anxious/article71807054.ece",
+        "published": "2026-12-12T06:27:58.000Z",
+        "summary": "Realme clarified that it values its long-standing relationships with its channel partners across India and recognises their contributions to building and growing the brand, adding that the partnerships will remain unchanged"
+      },
+      "https://yourstory.com/2026/12/razorpay-rize-brings-ai-to-solve-one-of-indias-biggest-startup-hurdles-getting-incorporated": {
+        "source": "YourStory",
+        "title": "Razorpay Rize Brings AI to Solve One of India's Biggest Startup Hurdles: Getting Incorporated",
+        "url": "https://yourstory.com/2026/12/razorpay-rize-brings-ai-to-solve-one-of-indias-biggest-startup-hurdles-getting-incorporated",
+        "published": "2026-12-12T05:30:00.000Z",
+        "summary": "Founders can complete key incorporation steps through a conversation with RAY, from selecting a business structure to preparing documents for MCA filing From idea to incorporation: How Razorpay Rize is using AI to help founders get started OR Razorpay Rize launches AI-led company registration"
+      },
+      "https://yourstory.com/2026/12/nature-art-stories-studio-alaya-artistry-creativity-photography": {
+        "source": "YourStory",
+        "title": "Nature, art, stories: the journey of studio Alaya Artistry",
+        "url": "https://yourstory.com/2026/12/nature-art-stories-studio-alaya-artistry-creativity-photography",
+        "published": "2026-12-12T02:45:00.000Z",
+        "summary": "In this photo essay, we feature the unique artworks of this Mumbai-based studio, the founder journey, and entrepreneurship tips."
+      },
+      "https://yourstory.com/2026/12/deeptech-different-investment-playbook-vcs-revenue-valuations": {
+        "source": "YourStory",
+        "title": "Why DeepTech needs a different investment playbook: What VCs look for beyond revenue and valuations",
+        "url": "https://yourstory.com/2026/12/deeptech-different-investment-playbook-vcs-revenue-valuations",
+        "published": "2026-12-12T02:35:00.000Z",
+        "summary": "DeepTech startups need a different yardstick for assessing their potential, with investors looking beyond revenue and growth to technical milestones, IP strength and commercialisation readiness."
+      },
+      "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot": {
+        "source": "TechCrunch",
+        "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+        "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+        "published": "2026-12-12T00:11:21.000Z",
+        "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+      },
+      "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": {
+        "source": "The Verge",
+        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "published": "2026-12-11T23:13:05.000Z",
+        "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]"
+      },
+      "https://yourstory.com/2026/12/nvidia-colette-kress-leads-executive-stock-awards-with-35-million-in-target-value": {
+        "source": "YourStory",
+        "title": "NVIDIA’s Colette Kress leads executive stock awards with $35M in target value",
+        "url": "https://yourstory.com/2026/12/nvidia-colette-kress-leads-executive-stock-awards-with-35-million-in-target-value",
+        "published": "2026-12-11T08:43:03.000Z",
+        "summary": "NVIDIA approved $15 million in retention RSUs for chief financial officer Colette Kress, chief commercial officer Nicholas Parker, operations chief Debora Shoquist and general counsel Timothy Teter."
       }
     }
   },
   "asks": {
-    "fetchedAt": "2026-12-11T23:13:34.251Z",
+    "fetchedAt": "2026-12-12T06:35:18.874Z",
     "candidates": {
       "https://news.ycombinator.com/item?id=50822944": {
         "title": "Why are we taking AI executives seriously?",
@@ -18883,13 +18908,6 @@
         "comments": 31,
         "created": "2026-12-10T15:17:24.000Z"
       },
-      "https://news.ycombinator.com/item?id=50819100": {
-        "title": "The only thing safe in the world is the Epstein files",
-        "url": "https://news.ycombinator.com/item?id=50819100",
-        "points": 12,
-        "comments": 2,
-        "created": "2026-12-09T06:22:49.000Z"
-      },
       "https://news.ycombinator.com/item?id=50856923": {
         "title": "Dark Mode for HN (Request)",
         "url": "https://news.ycombinator.com/item?id=50856923",
@@ -18931,11 +18949,18 @@
         "points": 11,
         "comments": 7,
         "created": "2026-12-10T19:24:20.000Z"
+      },
+      "https://news.ycombinator.com/item?id=50859956": {
+        "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+        "url": "https://news.ycombinator.com/item?id=50859956",
+        "points": 21,
+        "comments": 19,
+        "created": "2026-12-11T22:04:24.000Z"
       }
     }
   },
   "launches": {
-    "fetchedAt": "2026-12-11T23:13:34.251Z",
+    "fetchedAt": "2026-12-12T06:35:18.874Z",
     "candidates": {
       "https://www.producthunt.com/products/spyfolio": {
         "source": "Product Hunt",
@@ -19098,13 +19123,6 @@
         "published": "2026-12-07T21:22:37.000Z",
         "summary": "Claude Design alternative Discussion | Link"
       },
-      "https://www.producthunt.com/products/freebuff-2": {
-        "source": "Product Hunt",
-        "title": "Buffy by Freebuff",
-        "url": "https://www.producthunt.com/products/freebuff-2",
-        "published": "2026-12-05T04:19:53.000Z",
-        "summary": "Your 100% free, unlimited personal AI assistant Discussion | Link"
-      },
       "https://www.producthunt.com/products/agnost-ai": {
         "source": "Product Hunt",
         "title": "Evals by Agnost AI",
@@ -19209,13 +19227,6 @@
         "url": "https://www.producthunt.com/products/reflex-5",
         "published": "2026-12-08T00:01:36.000Z",
         "summary": "Build AI workflows into the software that runs your business Discussion | Link"
-      },
-      "https://www.producthunt.com/products/andromeda-surgical": {
-        "source": "Product Hunt",
-        "title": "Andromeda Surgical",
-        "url": "https://www.producthunt.com/products/andromeda-surgical",
-        "published": "2026-12-05T05:08:58.000Z",
-        "summary": "iPad training app for robotic semi-autonomous iPad surgery Discussion | Link"
       },
       "https://www.producthunt.com/products/sayo": {
         "source": "Product Hunt",
@@ -19843,125 +19854,8 @@
     }
   },
   "indiaIndustry": {
-    "fetchedAt": "2026-12-11T23:13:34.251Z",
+    "fetchedAt": "2026-12-12T06:35:18.874Z",
     "candidates": {
-      "https://inc42.com/buzz/phonepe-to-acquire-flipkarts-lending-arm-for-%e2%82%b956-7-cr": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "PhonePe To Acquire Flipkart’s Lending Arm For ₹56.7 Cr",
-        "url": "https://inc42.com/buzz/phonepe-to-acquire-flipkarts-lending-arm-for-%e2%82%b956-7-cr/",
-        "published": "2026-12-09T06:08:36.000Z",
-        "summary": "Fintech major PhonePe is set to acquire Flipkart’s lending arm, Flipkart Finance Pvt Ltd (FFPL), for ₹56.7 Cr, subject to…"
-      },
-      "https://inc42.com/buzz/apple-outage-hits-app-store-music-tv-in-india-and-other-countries": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "Apple Outage Hits App Store, Music, TV In India And Other Countries",
-        "url": "https://inc42.com/buzz/apple-outage-hits-app-store-music-tv-in-india-and-other-countries/",
-        "published": "2026-12-09T05:48:30.000Z",
-        "summary": "Apple’s App Store, Apple Music, Apple TV, iTunes Store, and Podcasts faced disruptions today, affecting users across multiple countries, including…"
-      },
-      "https://inc42.com/buzz/swiggy-jumps-nearly-10-amid-instamarts-plans-to-exit-10-cities": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "Swiggy Jumps Nearly 10% Amid Instamart’s Plans To Exit 10 Cities",
-        "url": "https://inc42.com/buzz/swiggy-jumps-nearly-10-amid-instamarts-plans-to-exit-10-cities/",
-        "published": "2026-12-09T05:29:46.000Z",
-        "summary": "Shares of foodtech major Swiggy jumped 9.9% to an intraday high of ₹193.35 on the BSE today, a day after…"
-      },
-      "https://www.thehindu.com/business/industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece": {
-        "source": "The Hindu Business",
-        "region": "India",
-        "section": "industry",
-        "title": "Union Cabinet likely to discuss passage of Sagarmala 2.0 with outlay of about ₹9,000 crore",
-        "url": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece",
-        "published": "2026-12-09T05:25:09.000Z",
-        "summary": "The Sagarmala Programme primarily focuses on modernising and building new ports and improving network connectivity"
-      },
-      "https://www.thehindu.com/business/industry/mahindra-unveils-new-avatar-of-xev-9e-at-prices-starting-2275-lakh/article71792600.ece": {
-        "source": "The Hindu Business",
-        "region": "India",
-        "section": "industry",
-        "title": "Mahindra unveils new avatar of XEV 9e at prices starting ₹22.75 lakh",
-        "url": "https://www.thehindu.com/business/Industry/mahindra-unveils-new-avatar-of-xev-9e-at-prices-starting-2275-lakh/article71792600.ece",
-        "published": "2026-12-09T05:14:53.000Z",
-        "summary": "The third avatar of XEV 9e, the STILUXE, replaces the existing line-up with four variants; bookings opened on December 8"
-      },
-      "https://www.thehindu.com/business/industry/phonepe-turns-profitable-for-first-time-with-pat-of-201-crore/article71794126.ece": {
-        "source": "The Hindu Business",
-        "region": "India",
-        "section": "industry",
-        "title": "PhonePe turns profitable for first time with PAT of ₹201 crore",
-        "url": "https://www.thehindu.com/business/Industry/phonepe-turns-profitable-for-first-time-with-pat-of-201-crore/article71794126.ece",
-        "published": "2026-12-09T05:02:18.000Z",
-        "summary": "The company showed a consolidated net profit of ₹201.2 crore as per latest filings with SEBI"
-      },
-      "https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions",
-        "url": "https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions/",
-        "published": "2026-12-09T04:53:37.000Z",
-        "summary": "Thermal energy storage startup EarthEn Energy has raised $4.2 Mn (about ₹38.87 Cr) in a seed funding round led by…"
-      },
-      "https://www.thehindu.com/business/industry/microsoft-wants-governments-to-have-power-to-block-dangerous-ai-models-before-launch/article71792840.ece": {
-        "source": "The Hindu Business",
-        "region": "India",
-        "section": "industry",
-        "title": "Microsoft wants governments to have power to block dangerous AI models before launch",
-        "url": "https://www.thehindu.com/business/Industry/microsoft-wants-governments-to-have-power-to-block-dangerous-ai-models-before-launch/article71792840.ece",
-        "published": "2026-12-09T03:54:56.000Z",
-        "summary": "Brad Smith warns AI is slipping beyond human control, with systems evading monitoring and enabling increasingly potent cyberattacks; calls for mandatory government safety evaluations of frontier models"
-      },
-      "https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-%e2%82%b9201-cr-in-h1-fy27": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "PhonePe Turns Profitable, Posts Profit Of ₹201 Cr In H1 FY27",
-        "url": "https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-%e2%82%b9201-cr-in-h1-fy27/",
-        "published": "2026-12-09T03:48:09.000Z",
-        "summary": "IPO-bound digital payments major PhonePe reported its first consolidated net profit of ₹201.2 Cr in the six months ended September…"
-      },
-      "https://manufacturing.economictimes.indiatimes.com/news/industry/india-canada-mega-trade-deal-will-be-much-more-than-reducing-tariffs-expert/136578379": {
-        "source": "ET Manufacturing",
-        "region": "India",
-        "section": "industry",
-        "title": "India, Canada mega trade deal will be much more than reducing tariffs: Expert",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-canada-mega-trade-deal-will-be-much-more-than-reducing-tariffs-expert/136578379",
-        "published": "2026-12-09T02:46:37.000Z",
-        "summary": "India and Canada are set to announce a significant trade agreement following Prime Minister Modi's visit this week. The Comprehensive Economic Partnership Agreement aims to enhance bilateral trade and investment, targeting $70 billion by 2030."
-      },
-      "https://manufacturing.economictimes.indiatimes.com/news/industry/australia-offers-97-mining-projects-to-indian-firms-seeks-long-term-mineral-supply-deals-envoy/136578366": {
-        "source": "ET Manufacturing",
-        "region": "India",
-        "section": "industry",
-        "title": "Australia offers 97 mining projects to Indian firms, seeks long-term mineral supply deals: Envoy",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/australia-offers-97-mining-projects-to-indian-firms-seeks-long-term-mineral-supply-deals-envoy/136578366",
-        "published": "2026-12-09T02:45:50.000Z",
-        "summary": "India's interest in Australia's mining sector is also gaining momentum, he said, noting that 55 senior representatives from Indian private sector companies and public sector undertakings attended the International Mining and Resources Conference (IMARC) in Australia this October, the highest-ever participation from India."
-      },
-      "https://inc42.com/buzz/the-mega-funding-feast-2026s-new-fund-launches-more": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "The Mega Funding Feast, 2026’s New Fund Launches & More",
-        "url": "https://inc42.com/buzz/the-mega-funding-feast-2026s-new-fund-launches-more/",
-        "published": "2026-12-09T02:30:57.000Z",
-        "summary": "Return Of The Big Cheques Mega deals are lighting up the Indian startup ecosystem. slice and Navi raised $100 Mn…"
-      },
-      "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories": {
-        "source": "Inc42",
-        "region": "India",
-        "section": "industry",
-        "title": "D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories",
-        "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/",
-        "published": "2026-12-09T00:30:54.000Z",
-        "summary": "D2C houseware and lunchbox brand Basil has raised ₹60 Cr ($6.5 Mn) in a Series A funding round led by…"
-      },
       "https://inc42.com/buzz/retailers-seek-%e2%82%b91000-minimum-order-rule-for-quick-commerce-apps": {
         "source": "Inc42",
         "region": "India",
@@ -20816,6 +20710,24 @@
         "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/karnataka-assures-support-to-canadian-firms-for-investment-expansion-minister/136647367",
         "published": "2026-12-11T07:50:12.000Z",
         "summary": "The Karnataka government is making strides to attract Canadian firms for investment across multiple sectors. M B Patil met with Ryan A Ward to discuss enhancing bilateral economic ties."
+      },
+      "https://manufacturing.economictimes.indiatimes.com/news/industry/india-canada-target-70-billion-trade-by-2030-says-pm-modi-during-toronto-address/136673455": {
+        "source": "ET Manufacturing",
+        "region": "India",
+        "section": "industry",
+        "title": "India, Canada target $70 billion trade by 2030, says PM Modi during Toronto address",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-canada-target-70-billion-trade-by-2030-says-pm-modi-during-toronto-address/136673455",
+        "published": "2026-12-12T05:40:25.000Z",
+        "summary": "Narendra Modi said India and Canada had set a 70-billion-dollar trade target for 2030 while pursuing a trade agreement. He said the proposed agreement would expand cooperation in energy, critical minerals, artificial intelligence, agriculture, investment, and employment."
+      },
+      "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week": {
+        "source": "Inc42",
+        "region": "India",
+        "section": "industry",
+        "title": "From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week",
+        "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/",
+        "published": "2026-12-12T03:30:14.000Z",
+        "summary": "Indian startup funding rebounded back sharply this week. Homegrown new-age tech ventures cumulatively raised $410.2 Mn between December 7 and…"
       }
     }
   }
