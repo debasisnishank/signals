@@ -975,9 +975,29 @@
     "https://news.ycombinator.com/item?id=50837516": {
       "why": "Qwen's model emits SVG markup as one shared representation for drawings, text layout and audio, with a JS decoder, paper and demo rather than a chart alone.",
       "pickedOn": "2026-12-11"
+    },
+    "Misakago/langcore-live2d-studio": {
+      "why": "Renders a 47-layer rigged avatar fully in-browser with WebGL2 and tracks 52 facial signals locally via MediaPipe, no SDK or CDN, and doubles as a click-through desktop pet.",
+      "pickedOn": "2026-12-12"
+    },
+    "anomalyco/tear": {
+      "why": "Runs a real app's actions in thousands of orders and controls async scheduling to expose check-then-act races and lost updates; property tests span TypeScript, Rust and Swift.",
+      "pickedOn": "2026-12-12"
+    },
+    "https://news.ycombinator.com/item?id=50846892": {
+      "why": "Drives a closed loop of planner and workers running real tools, storing findings in two linked graphs and binding each to the captured request and response.",
+      "pickedOn": "2026-12-12"
+    },
+    "https://news.ycombinator.com/item?id=50839235": {
+      "why": "Ships a day of timetable data to the browser and runs the RAPTOR algorithm locally, so isochrone maps render without a server call per interaction; the routing library is open source.",
+      "pickedOn": "2026-12-12"
+    },
+    "https://news.ycombinator.com/item?id=50856699": {
+      "why": "v1.0.0 is the first stable cut of Charm's terminal LLM coding agent, a maturity milestone from an established TUI tooling team rather than a feature reveal.",
+      "pickedOn": "2026-12-12"
     }
   },
-  "updatedAt": "2026-12-11T06:35:15.473Z",
+  "updatedAt": "2026-12-12T06:34:42.394Z",
   "deepdives": {
     "https://blog.cloudflare.com/voidzero-update": {
       "title": "Four months of VoidZero at Cloudflare: making the open-source JavaScript toolchain faster for all humans and agents",
@@ -2582,6 +2602,15 @@
       "topic": "performance",
       "why": "Shows how to make Hebrew calendar date conversion as fast as Gregorian algorithms using branchless, table-free 32-bit arithmetic, with benchmarks.",
       "pickedOn": "2026-12-11"
+    },
+    "https://blog.cloudflare.com/open-sourcing-infire": {
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "source": "Cloudflare",
+      "published": "2026-12-11T14:00:00.000Z",
+      "topic": "performance",
+      "why": "Building a Rust inference engine to raise throughput per GPU, with lessons on batching, KV cache management, and CUDA kernels.",
+      "pickedOn": "2026-12-12"
     }
   },
   "deepdiveSkips": {
@@ -2715,75 +2744,13 @@
     "https://blog.cloudflare.com/introducing-cloud-workload-security": "2026-12-11",
     "https://blog.cloudflare.com/1111-withdrawal-from-belgium": "2026-12-11",
     "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet": "2026-12-11",
-    "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data": "2026-12-11"
+    "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data": "2026-12-11",
+    "https://blog.cloudflare.com/pq-your-domain": "2026-12-12",
+    "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4": "2026-12-12",
+    "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4": "2026-12-12",
+    "https://gowtham.dev/blog/1-111-class.html": "2026-12-12"
   },
   "newsDays": {
-    "2026-11-27": [
-      {
-        "title": "Federal judge blocks the FCC from reviewing ABC’s licenses early",
-        "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
-        "source": "The Verge",
-        "published": "2026-11-26T16:38:00.000Z",
-        "topic": "policy",
-        "why": "A federal judge preliminarily blocked the FCC from pursuing an early review of ABC's broadcast licenses, finding the network likely to succeed on its claim that the agency retaliated over its content."
-      },
-      {
-        "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue",
-        "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-        "source": "TechCrunch",
-        "published": "2026-11-26T16:00:00.000Z",
-        "topic": "business",
-        "why": "Anthropic became the first major AI lab to go public with an $81.3 billion IPO, the same day GTA VI's $3.79 billion launch highlighted a hit built without generative AI."
-      },
-      {
-        "title": "Rackspace pulls plug on Spot cloud service after security breach",
-        "url": "https://www.theregister.com/cyber-crime/2026/11/26/rackspace-pulls-plug-on-spot-cloud-service-after-security-breach/5312352",
-        "source": "The Register",
-        "published": "2026-11-26T14:45:00.000Z",
-        "topic": "security",
-        "why": "Rackspace is shutting down its Spot cloud service on December 8 after attackers used leaked credentials to breach it, giving customers two weeks to migrate workloads and rotate credentials."
-      },
-      {
-        "title": "The next generation of bionic hands is here—and they can feel",
-        "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-        "source": "MIT Technology Review",
-        "published": "2026-11-26T09:59:00.000Z",
-        "topic": "science",
-        "why": "A clinical trial participant became the first to take home the LUKE bionic arm wired to nerves in his forearm, letting him feel pressure and handle delicate objects independently."
-      },
-      {
-        "title": "Australia’s Digital Duty of Care law: Why Big Tech is under pressure",
-        "url": "https://www.thehindu.com/sci-tech/technology/australias-digital-duty-of-care-law-why-big-tech-is-under-pressure/article71745512.ece",
-        "source": "The Hindu",
-        "published": "2026-11-26T06:52:42.000Z",
-        "topic": "policy",
-        "why": "Australia's parliament passed a Digital Duty of Care law making online services legally responsible for keeping users safe, with fines up to 5 percent of global turnover."
-      },
-      {
-        "title": "FCC approves SpaceX plan to put AI data centers in space",
-        "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-        "source": "TechCrunch",
-        "published": "2026-11-25T20:56:44.000Z",
-        "topic": "policy",
-        "why": "The FCC conditionally approved SpaceX's plan for up to 1 million orbital data-center satellites, dismissing opponents' concerns about debris, interference and astronomy as outside its authority."
-      },
-      {
-        "title": "How foreign AI romance apps are reshaping youth intimacy in Africa",
-        "url": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "source": "Rest of World",
-        "published": "2026-11-25T11:00:00.000Z",
-        "topic": "ai",
-        "why": "With no African country specifically regulating AI companion apps, downloads jumped nearly 60 percent in South Africa and Nigeria last year, drawing in children as young as 10."
-      },
-      {
-        "title": "Huawei found guilty of stealing trade secrets but acquitted of racketeering",
-        "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-11-25T02:59:27.000Z",
-        "topic": "business",
-        "why": "A Brooklyn jury found Huawei guilty of conspiring to steal trade secrets and of bank fraud but acquitted it of racketeering, and Huawei said it would defend its rights."
-      }
-    ],
     "2026-11-28": [
       {
         "title": "Musk's plan to send a million SpaceX data satellites into space approved",
@@ -3632,6 +3599,72 @@
         "published": "2026-12-09T14:00:01.000Z",
         "topic": "hardware",
         "why": "Nvidia and Emerald AI are building a 96-megawatt Virginia data center that will cut power use about 20% when the grid is strained by slowing compute workloads."
+      }
+    ],
+    "2026-12-12": [
+      {
+        "title": "Discord is ditching Electron for a new Rust-based client",
+        "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+        "source": "Ars Technica",
+        "published": "2026-12-11T22:24:07.000Z",
+        "topic": "software",
+        "why": "Discord is replacing its Electron desktop client with a Rust-based one, Discord Phoenix, which it says will load faster and use less memory."
+      },
+      {
+        "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+        "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+        "source": "The Register",
+        "published": "2026-12-11T21:56:04.000Z",
+        "topic": "ai",
+        "why": "Meta and Nvidia detailed PyTorch training optimizations in the TorchTitan library that they claim deliver 2x to 4x speedups on 64-GPU GB300 and Vera Rubin racks."
+      },
+      {
+        "title": "Ryanair reports data breach, affecting half a million passengers",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-11T21:22:27.000Z",
+        "topic": "security",
+        "why": "Ryanair said a breach at third-party payment provider APEXX exposed personal data of up to 500,000 passengers, though no payment information was accessed."
+      },
+      {
+        "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+        "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+        "source": "The Register",
+        "published": "2026-12-11T19:31:02.000Z",
+        "topic": "security",
+        "why": "Microsoft released an out-of-band patch for a critical IIS flaw, CVE-2026-105519, already under active attack, and US and Australian agencies urged urgent patching."
+      },
+      {
+        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+        "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+        "source": "TechCrunch",
+        "published": "2026-12-11T18:35:40.000Z",
+        "topic": "business",
+        "why": "Anthropic co-founder Tom Brown and his wife pledged personal stock worth about $2.4 billion to Trump Accounts for roughly 20 million US children born 2022 through 2026."
+      },
+      {
+        "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+        "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-11T16:02:35.000Z",
+        "topic": "hardware",
+        "why": "Chris Curry, who co-founded Acorn Computers and helped develop the BBC Micro that led to Arm's first processor, has died aged 80."
+      },
+      {
+        "title": "U.S. lawmakers blast Nvidia despite new move to fight chip smuggling",
+        "url": "https://www.thehindu.com/sci-tech/technology/us-lawmakers-blast-nvidia-despite-new-move-to-fight-chip-smuggling/article71802602.ece",
+        "source": "The Hindu",
+        "published": "2026-12-11T04:37:33.000Z",
+        "topic": "policy",
+        "why": "Nvidia CEO Jensen Huang presented new chip-smuggling safeguards at a classified US House hearing, but lawmakers still called the diversion scandal a security failure."
+      },
+      {
+        "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+        "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+        "source": "IEEE Spectrum",
+        "published": "2026-12-11T19:00:01.000Z",
+        "topic": "science",
+        "why": "IEEE Smart Village seed funding helped Nigerian firms Green Village Electricity and Darway Coast build rural minigrids and attract millions of dollars in outside investment."
       }
     ]
   },
@@ -4913,6 +4946,64 @@
           }
         ]
       }
+    ],
+    "2026-12-12": [
+      {
+        "title": "MuscleTarget",
+        "problem": "Gym beginners can't tell which muscle a machine or lift actually targets, so they copy whoever used it last and never train neglected areas like rear delts.",
+        "firstBuild": "A tappable 3D torso where picking a muscle (with a zoomed picker for sub-muscles like each deltoid head) shows three exercises with one form cue each and a one-tap set log.",
+        "mobileFit": "It is used standing at a rack with one hand, offline, so the phone beats a desktop atlas every time.",
+        "validation": "Ask ten gym beginners to name the muscle a seated cable row works and what they would do for rear delts, then see whether the picker answers it without a search.",
+        "evidence": [
+          {
+            "title": "Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
+            "url": "https://news.ycombinator.com/item?id=50837739",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "DoorToDoor",
+        "problem": "Renters shortlist flats from listing text and a map pin, then discover the real door-to-door commute at their actual departure hour only after signing.",
+        "firstBuild": "Save an address, a destination and a departure hour to get a reachability map plus the real door-to-door transit time for that hour, and compare two saved addresses side by side.",
+        "mobileFit": "Addresses get saved while standing outside the viewing, and the answer must reflect that specific hour's timetable on the device in hand.",
+        "validation": "Ask five current renters how they estimated commute before signing and whether a 7am door-to-door number would have dropped any flat from their shortlist.",
+        "evidence": [
+          {
+            "title": "Danish public transport isochrones computed in the browser",
+            "url": "https://news.ycombinator.com/item?id=50839235",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "FocusSlate",
+        "problem": "Solo shooters switching between camera bodies and manual lenses lose track of which take used which focal length and subject distance, and cannot check depth of field without a laptop or printed tables.",
+        "firstBuild": "Pick sensor and lens, enter subject distance to see near/far depth of field and hyperfocal distance, then log numbered shots and takes with lens, distance and a note, exportable as a shot list.",
+        "mobileFit": "It replaces the paper slate and DoF card on set, working offline one-handed from a pocket.",
+        "validation": "Ask three indie DPs how they check depth of field today and how they keep shot numbers straight across two bodies, and whether either step already happens on a phone.",
+        "evidence": [
+          {
+            "title": "gnomisunpu1979/dollyard-camera",
+            "url": "https://github.com/gnomisunpu1979/dollyard-camera",
+            "source": "GitHub"
+          }
+        ]
+      },
+      {
+        "title": "GridLog",
+        "problem": "Minigrid field technicians still record meter faults and readings on paper because rural coverage drops, so fault history and prepaid balances reach the office late or never.",
+        "firstBuild": "An offline-first fault log: photograph the meter and error code, attach customer and GPS, queue entries locally, sync when signal returns, and export the office view as CSV.",
+        "mobileFit": "Camera, GPS and offline storage are the whole job, and the phone is the only device a field technician carries.",
+        "validation": "Ask two minigrid operators to walk through how a field fault travels from a customer's meter to the billing system today, and where entries get lost.",
+        "evidence": [
+          {
+            "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+            "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+            "source": "IEEE Spectrum"
+          }
+        ]
+      }
     ]
   },
   "indiaIndustryDays": {
@@ -5444,6 +5535,72 @@
         "published": "2026-12-10T11:53:33.000Z",
         "topic": "manufacturing",
         "why": "Vedanta will invest ₹80,000 crore in Rajasthan to double Hindustan Zinc's annual capacity to 2 million tonnes of zinc and 1,500 tonnes of silver, aiming to be the world's largest producer."
+      }
+    ],
+    "2026-12-12": [
+      {
+        "title": "Vedanta Iron and Steel board approves amalgamation of ESL, Sesa Resources, Sesa Mining Corp",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/vedanta-iron-and-steel-board-approves-amalgamation-of-esl-sesa-resources-sesa-mining-corp/136661556",
+        "source": "ET Manufacturing",
+        "published": "2026-12-11T16:12:53.000Z",
+        "topic": "manufacturing",
+        "why": "Vedanta Iron and Steel's board approved merging ESL Steel, Sesa Resources and Sesa Mining into one listed entity, consolidating mining, processing and steelmaking under unified management."
+      },
+      {
+        "title": "Saint-Gobain India, Bengaluru Airport City tie up to set up sustainable urbanism centre",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/saint-gobain-india-bengaluru-airport-city-tie-up-to-set-up-sustainable-urbanism-centre/136657519",
+        "source": "ET Manufacturing",
+        "published": "2026-12-11T13:48:20.000Z",
+        "topic": "manufacturing",
+        "why": "Saint-Gobain India and Bengaluru Airport City will build CityLabs, a research centre for acoustic testing, construction prototyping and AI-driven building simulations aimed at cutting energy use."
+      },
+      {
+        "title": "NV Group to invest ₹400 crore in UP ethanol distillery, eyes FY28 IPO",
+        "url": "https://www.thehindu.com/business/Industry/nv-group-to-invest-400-crore-in-up-ethanol-distillery-eyes-fy28-ipo/article71804183.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-11T13:35:51.000Z",
+        "topic": "manufacturing",
+        "why": "NV Group will invest ₹400 crore in a 200-KLPD greenfield ethanol distillery and bottling plant in Uttar Pradesh, its fifth factory, targeting operations by 2028."
+      },
+      {
+        "title": "CJ Darcl inducts first batch of electric tractor trailers from Propel Industries",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/cj-darcl-inducts-first-batch-of-electric-tractor-trailers-from-propel-industries/136656174",
+        "source": "ET Manufacturing",
+        "published": "2026-12-11T13:15:00.000Z",
+        "topic": "manufacturing",
+        "why": "CJ Darcl Logistics inducted its first batch of Propel Industries' India-homologated 55-tonne electric tractor trailers to test electric mobility on heavy commercial freight routes."
+      },
+      {
+        "title": "Gland Pharma gets PAS nod from U.S. FDA for additional formulation site",
+        "url": "https://www.thehindu.com/business/Industry/gland-pharma-gets-pas-nod-from-us-fda-for-additional-formulation-site/article71804054.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-11T12:38:59.000Z",
+        "topic": "medical-devices",
+        "why": "Gland Pharma won US FDA prior approval for an added formulation manufacturing line at its Pashamylaram, Hyderabad site, expanding injectables capacity for the US market."
+      },
+      {
+        "title": "Yokogawa India opens 55,000 sq ft analyser systems facility in Bengaluru",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/yokogawa-india-opens-55000-sq-ft-analyser-systems-facility-in-bengaluru/136649736",
+        "source": "ET Manufacturing",
+        "published": "2026-12-11T09:26:02.000Z",
+        "topic": "iot",
+        "why": "Yokogawa India opened a 55,000 sq ft analyser system integration facility in Bengaluru, more than doubling capacity for engineering, assembly and testing of industrial automation systems."
+      },
+      {
+        "title": "India, Czech Republic elevate ties to strategic partnership, target doubling trade by 2030",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-czech-republic-elevate-ties-to-strategic-partnership-target-doubling-trade-by-2030/136652639",
+        "source": "ET Manufacturing",
+        "published": "2026-12-11T12:13:45.000Z",
+        "topic": "policy",
+        "why": "India and the Czech Republic elevated ties to a strategic partnership targeting $8 billion trade by 2030, naming automotive, aerospace, defence, railways and mining as priority sectors."
+      },
+      {
+        "title": "India's 450 space startups present significant opportunities for industry, MSMEs: Astronaut Shubhanshu Shukla",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/indias-450-space-startups-present-significant-opportunities-for-industry-msmes-astronaut-shubhanshu-shukla/136657534",
+        "source": "ET Manufacturing",
+        "published": "2026-12-11T13:43:27.000Z",
+        "topic": "space",
+        "why": "ISRO astronaut Shubhanshu Shukla said India's roughly 450 space startups across launch, satellite and data segments present major opportunities for domestic industry and MSMEs."
       }
     ]
   }
