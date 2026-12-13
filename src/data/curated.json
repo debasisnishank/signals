@@ -995,9 +995,29 @@
     "https://news.ycombinator.com/item?id=50856699": {
       "why": "v1.0.0 is the first stable cut of Charm's terminal LLM coding agent, a maturity milestone from an established TUI tooling team rather than a feature reveal.",
       "pickedOn": "2026-12-12"
+    },
+    "ACE-Music/ACE-Music-V1-Flash": {
+      "why": "Ships real open weights with MLX, PyTorch/vLLM and C++ backends; it writes melody and chords as editable ABC notation first, then streams audio while generating.",
+      "pickedOn": "2026-12-13"
+    },
+    "https://news.ycombinator.com/item?id=50860580": {
+      "why": "v5 of the libc that lets one binary run on Linux, macOS, Windows and BSD without a runtime; commenters describe building working SSH clients and servers with it.",
+      "pickedOn": "2026-12-13"
+    },
+    "https://news.ycombinator.com/item?id=50868786": {
+      "why": "A finished conversion: all 115 avatars land in four gzipped detail levels with a tested npm loader, turning a 10GB FBX/TGA dump into files three.js can stream.",
+      "pickedOn": "2026-12-13"
+    },
+    "https://news.ycombinator.com/item?id=50865651": {
+      "why": "A genuine open-source Little Snitch alternative with per-app rules, encrypted DNS and hold-until-allowed alerts, though commenters say its polish still trails commercial tools.",
+      "pickedOn": "2026-12-13"
+    },
+    "https://news.ycombinator.com/item?id=50864434": {
+      "why": "Joins from one signed seed and hands indexing, ranking and domain registration to a Rust DHT, so no bootstrap list is needed; a running network rather than a design doc.",
+      "pickedOn": "2026-12-13"
     }
   },
-  "updatedAt": "2026-12-12T06:34:42.394Z",
+  "updatedAt": "2026-12-13T06:37:22.536Z",
   "deepdives": {
     "https://blog.cloudflare.com/voidzero-update": {
       "title": "Four months of VoidZero at Cloudflare: making the open-source JavaScript toolchain faster for all humans and agents",
@@ -2751,72 +2771,6 @@
     "https://gowtham.dev/blog/1-111-class.html": "2026-12-12"
   },
   "newsDays": {
-    "2026-11-28": [
-      {
-        "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-        "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-11-26T09:27:44.000Z",
-        "topic": "science",
-        "why": "US regulators approved SpaceX's Starmind plan to launch a million satellites for orbital AI data centres; Amazon called it a lofty ambition and astronomers warned of harm to the night sky."
-      },
-      {
-        "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-        "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-        "source": "TechCrunch",
-        "published": "2026-11-26T20:03:54.000Z",
-        "topic": "business",
-        "why": "Nvidia told Dell, Super Micro and other partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia while it checks whether regional partners meet US export rules."
-      },
-      {
-        "title": "AI agents used in five cyber attacks in Switzerland, government says",
-        "url": "https://www.thehindu.com/sci-tech/technology/ai-agents-used-in-five-cyber-attacks-in-switzerland-government-says/article71749266.ece",
-        "source": "The Hindu",
-        "published": "2026-11-27T05:42:31.000Z",
-        "topic": "security",
-        "why": "Switzerland's federal cybersecurity office said AI agents were used in five recent cyberattacks on companies and critical infrastructure, and four of them succeeded in compromising systems."
-      },
-      {
-        "title": "UK government rejects national consultation on AI datacenters",
-        "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
-        "source": "The Register",
-        "published": "2026-11-27T12:38:00.000Z",
-        "topic": "policy",
-        "why": "The UK government rejected a UK-wide public consultation on AI datacentre environmental impacts despite a petition topping 39,000 signatures, pointing instead to project-level planning checks."
-      },
-      {
-        "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
-        "url": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
-        "source": "IEEE Spectrum",
-        "published": "2026-11-26T14:00:02.000Z",
-        "topic": "science",
-        "why": "NASA's Europa Clipper will swing past Earth on 3 December 2026 for a gravity assist to reach Jupiter in 2030, where it will study Europa's ice-covered ocean for possible habitats."
-      },
-      {
-        "title": "Bill for Birmingham's Oracle debacle reaches £128M",
-        "url": "https://www.theregister.com/public-sector/2026/11/27/bill-for-birminghams-oracle-debacle-reaches-128m/5312563",
-        "source": "The Register",
-        "published": "2026-11-27T14:03:00.000Z",
-        "topic": "business",
-        "why": "Birmingham City Council's troubled SAP-to-Oracle finance system move has cost £128.1 million, more than six times its 2019 estimate, contributing to the authority's financial collapse."
-      },
-      {
-        "title": "X finally gets parental controls after 20 years",
-        "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-        "source": "TechCrunch",
-        "published": "2026-11-26T19:31:50.000Z",
-        "topic": "software",
-        "why": "X introduced parental controls for teenage accounts, defaulting 13-to-17-year-olds to protected mode while letting teens see the restrictions applied and retain some control."
-      },
-      {
-        "title": "Smartphone shipments face another bleak year before modest 2028 comeback",
-        "url": "https://www.theregister.com/personal-tech/2026/11/27/smartphone-shipments-face-another-bleak-year-before-modest-2028-comeback/5312580",
-        "source": "The Register",
-        "published": "2026-11-27T15:33:00.000Z",
-        "topic": "hardware",
-        "why": "Counterpoint forecasts global smartphone shipments will fall 14% in 2026 and another 6% in 2027, citing memory costs up about 350% as chipmakers prioritise AI server demand."
-      }
-    ],
     "2026-11-29": [
       {
         "title": "Pensions and benefits services still down after 'cyber incident'",
@@ -3665,6 +3619,72 @@
         "published": "2026-12-11T19:00:01.000Z",
         "topic": "science",
         "why": "IEEE Smart Village seed funding helped Nigerian firms Green Village Electricity and Darway Coast build rural minigrids and attract millions of dollars in outside investment."
+      }
+    ],
+    "2026-12-13": [
+      {
+        "title": "U.S. lawmakers blast Nvidia despite new move to fight chip smuggling",
+        "url": "https://www.thehindu.com/sci-tech/technology/us-lawmakers-blast-nvidia-despite-new-move-to-fight-chip-smuggling/article71802602.ece",
+        "source": "The Hindu",
+        "published": "2026-12-11T04:37:33.000Z",
+        "topic": "policy",
+        "why": "US lawmakers criticized Nvidia over chip export controls despite the company's new anti-smuggling measures, warning Beijing could use the chips to strengthen its military and erode US technological advantage."
+      },
+      {
+        "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
+        "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
+        "source": "The Register",
+        "published": "2026-12-12T08:33:00.000Z",
+        "topic": "software",
+        "why": "Linux 7.4 will replace Android's C Binder driver with a Rust version, a security-driven swap that puts Rust in code running on billions of devices."
+      },
+      {
+        "title": "Ryanair reports data breach, affecting half a million passengers",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-11T21:22:27.000Z",
+        "topic": "security",
+        "why": "Ryanair said a breach at third-party payment provider Apexx exposed personal data of about 500,000 passengers; Jet2 and Virgin Atlantic were also affected, though no Ryanair payment data was accessed."
+      },
+      {
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "source": "The Verge",
+        "published": "2026-12-12T19:13:02.000Z",
+        "topic": "ai",
+        "why": "Security firm Tracebit showed video games could distract AI agents in a simulated AWS attack, reducing objectives achieved by 21% and more than doubling the time needed to complete them."
+      },
+      {
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "source": "TechCrunch",
+        "published": "2026-12-12T20:50:56.000Z",
+        "topic": "business",
+        "why": "Google reportedly paused work with AI data-labeling startup Mercor, which denies allegations it helped Chinese AI companies distill US models and says China sales are under 1% of revenue."
+      },
+      {
+        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+        "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-11T10:00:00.000Z",
+        "topic": "science",
+        "why": "At a London conference, IVF specialists said AI tools are spreading through fertility clinics without evidence they improve success rates and might even make outcomes worse."
+      },
+      {
+        "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+        "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+        "source": "The Register",
+        "published": "2026-12-11T21:56:04.000Z",
+        "topic": "ai",
+        "why": "Meta and Nvidia reported 2x to 4x PyTorch training speedups for Meta's Muse model from software optimizations alone, tested on Nvidia's GB300 and Vera Rubin rack systems."
+      },
+      {
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "source": "TechCrunch",
+        "published": "2026-12-12T18:00:00.000Z",
+        "topic": "policy",
+        "why": "Two former OpenAI and Anthropic safety employees joined nonprofit Encode to push legislation, including a California bill that would let the state limit compute used for frontier AI research."
       }
     ]
   },
@@ -5004,6 +5024,64 @@
           }
         ]
       }
+    ],
+    "2026-12-13": [
+      {
+        "title": "WallSitter",
+        "problem": "People revive old tablets as wall dashboards, then fight burn-in, tab reloads and always-on charging within weeks.",
+        "firstBuild": "A kiosk app with pixel shift, front-camera motion wake and sleep, nightly reload, and charge-cycle reminders.",
+        "mobileFit": "The spare phone or tablet runs it natively, using its screen, camera and local alarms without a server.",
+        "validation": "Ask people who have mounted a tablet what failed first and whether they still use it.",
+        "evidence": [
+          {
+            "title": "Turning an old iPad into an always-on wall dashboard",
+            "url": "https://news.ycombinator.com/item?id=50863119",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "TapPlay",
+        "problem": "Parents negotiate screen time repeatedly and kids bounce between apps with no physical boundary or predictable end.",
+        "firstBuild": "An NFC tag writer plus kid launcher that maps one token to one game, starts a visible timer, and locks when the token returns or time ends.",
+        "mobileFit": "NFC scanning, local timers and platform app-shielding make the phone the shared console and referee.",
+        "validation": "Ask parents whether a physical token reduces transition fights or just becomes another lost object.",
+        "evidence": [
+          {
+            "title": "I built a retro game console for my kids",
+            "url": "https://news.ycombinator.com/item?id=50838363",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "SeedCheck",
+        "problem": "One mistyped word in a crypto recovery phrase strands a wallet, and existing repair tools are desktop command-line programs.",
+        "firstBuild": "An offline phrase checker that flags invalid words, tests one- and two-word substitutions against the BIP39 checksum, and scans common derivation paths.",
+        "mobileFit": "Airplane mode on a phone keeps the phrase off a networked desktop and gives a guided entry screen without installing tooling.",
+        "validation": "Ask people who have recovered a wallet which step confused them and whether they would trust a phone in airplane mode.",
+        "evidence": [
+          {
+            "title": "AmberVendorRuminate/btcrecover-Enhanced",
+            "url": "https://github.com/AmberVendorRuminate/btcrecover-Enhanced",
+            "source": "GitHub"
+          }
+        ]
+      },
+      {
+        "title": "FilePeek",
+        "problem": "Photographers and designers bounce RAW, HEIC, archive and font files to a laptop because phone file apps will not preview them.",
+        "firstBuild": "A share-sheet extension that renders RAW and HEIC, lists archive contents, and samples fonts, all on-device.",
+        "mobileFit": "Share-sheet and Files integration make it a two-tap inspection while away from the desk.",
+        "validation": "Ask photographers which file types they currently email themselves just to inspect later.",
+        "evidence": [
+          {
+            "title": "AdmiralForum50/QuickLook-Enhanced",
+            "url": "https://github.com/AdmiralForum50/QuickLook-Enhanced",
+            "source": "GitHub"
+          }
+        ]
+      }
     ]
   },
   "indiaIndustryDays": {
@@ -5601,6 +5679,56 @@
         "published": "2026-12-11T13:43:27.000Z",
         "topic": "space",
         "why": "ISRO astronaut Shubhanshu Shukla said India's roughly 450 space startups across launch, satellite and data segments present major opportunities for domestic industry and MSMEs."
+      }
+    ],
+    "2026-12-13": [
+      {
+        "title": "OmniActive shifts from botanical extracts to science-led product innovation",
+        "url": "https://www.thehindu.com/business/Industry/omniactive-shifts-from-botanical-extracts-to-science-led-product-innovation/article71807799.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-12T13:14:29.000Z",
+        "topic": "innovation",
+        "why": "OmniActive Health Technologies is moving beyond botanical ingredient manufacturing into science-led product innovation across cognitive, sleep, metabolic and other health segments, backed by clinical validation."
+      },
+      {
+        "title": "India, Canada target $70 billion trade by 2030, says PM Modi during Toronto address",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-canada-target-70-billion-trade-by-2030-says-pm-modi-during-toronto-address/136673455",
+        "source": "ET Manufacturing",
+        "published": "2026-12-12T05:40:25.000Z",
+        "topic": "policy",
+        "why": "India and Canada set a $70 billion bilateral trade target for 2030 and are finalising a CEPA covering energy, critical minerals, AI and agriculture."
+      },
+      {
+        "title": "Garment industry to implement measures to attract and retain workers",
+        "url": "https://www.thehindu.com/news/cities/Coimbatore/garment-industry-to-implement-measures-to-attract-and-retain-workers/article71805263.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-11T17:19:25.000Z",
+        "topic": "manufacturing",
+        "why": "The apparel sector skill council and Tiruppur Exporters' Association are drafting a roadmap on workforce retention and upskilling after a study found 76% of factories struggle to find skilled workers."
+      },
+      {
+        "title": "Vedanta Iron and Steel board approves amalgamation of ESL, Sesa Resources, Sesa Mining Corp",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/vedanta-iron-and-steel-board-approves-amalgamation-of-esl-sesa-resources-sesa-mining-corp/136661556",
+        "source": "ET Manufacturing",
+        "published": "2026-12-11T16:12:53.000Z",
+        "topic": "manufacturing",
+        "why": "Vedanta Iron and Steel's board approved merging ESL Steel, Sesa Resources and Sesa Mining into one listed entity to unify its mining, processing and steel manufacturing value chain."
+      },
+      {
+        "title": "Saint-Gobain India, Bengaluru Airport City tie up to set up sustainable urbanism centre",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/saint-gobain-india-bengaluru-airport-city-tie-up-to-set-up-sustainable-urbanism-centre/136657519",
+        "source": "ET Manufacturing",
+        "published": "2026-12-11T13:48:20.000Z",
+        "topic": "innovation",
+        "why": "Saint-Gobain India and Bengaluru Airport City will set up CityLabs, a centre for acoustic testing, AI and digital-twin building simulations aimed at energy-efficient, low-carbon construction."
+      },
+      {
+        "title": "India's 450 space startups present significant opportunities for industry, MSMEs: Astronaut Shubhanshu Shukla",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/indias-450-space-startups-present-significant-opportunities-for-industry-msmes-astronaut-shubhanshu-shukla/136657534",
+        "source": "ET Manufacturing",
+        "published": "2026-12-11T13:43:27.000Z",
+        "topic": "space",
+        "why": "ISRO astronaut Shubhanshu Shukla said India's roughly 450 space startups across launch, satellite and data segments offer major opportunities for domestic industry and MSMEs."
       }
     ]
   }
