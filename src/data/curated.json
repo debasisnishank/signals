@@ -1035,9 +1035,29 @@
     "https://news.ycombinator.com/item?id=50870327": {
       "why": "A DOS-like single-user model on an ESP32-P4 with its own GUI, shell, AngelScript IDE and package manager, so programs get most of the machine instead of being scheduled.",
       "pickedOn": "2026-12-14"
+    },
+    "zhinea/tinydroid": {
+      "why": "A Wine-style compatibility layer, not an emulator: it uses about 6 MB idle and 25 MB with an app, but its own test set shows some apps still fail.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://news.ycombinator.com/item?id=51094636": {
+      "why": "Tops MUSDB18-HQ and ships a 444M on-device variant that runs about 40x faster than the 1B default, with reference inference code.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://news.ycombinator.com/item?id=51079151": {
+      "why": "Runs preprocessing, parsing, optimization, x86-64 codegen and ELF emission as CUDA kernels; experimental, and its 35-60x speedups skip a fair TCC comparison.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://news.ycombinator.com/item?id=51104864": {
+      "why": "A direct WebAssembly port rather than an emulated machine, with sound, printing and serial largely working; fine for Solitaire, rough for production use.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://news.ycombinator.com/item?id=51102137": {
+      "why": "Deterministic honeynet with no shell or real services: it lures agents with plausible leaks and endless fake hosts, and runs on bare Node 20 with no dependencies.",
+      "pickedOn": "2026-12-31"
     }
   },
-  "updatedAt": "2026-12-14T06:38:35.109Z",
+  "updatedAt": "2026-12-31T06:36:43.255Z",
   "deepdives": {
     "https://blog.cloudflare.com/voidzero-update": {
       "title": "Four months of VoidZero at Cloudflare: making the open-source JavaScript toolchain faster for all humans and agents",
@@ -2661,84 +2681,177 @@
       "topic": "databases",
       "why": "Shows how different descriptions of LSM trees diverge once deletes and MVCC are added, and how easy it is to break the asymptotic guarantees.",
       "pickedOn": "2026-12-14"
+    },
+    "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data": {
+      "title": "A Framework for Anonymizing Unstructured Data",
+      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "source": "Meta",
+      "published": "2026-12-17T00:30:37.000Z",
+      "topic": "architecture",
+      "why": "Shows how Meta lowers re-identification risk in training text via data transformation techniques that stay resistant to reversal.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://arxiv.org/abs/2612.23814": {
+      "title": "Faster Program Loading on Linux",
+      "url": "https://arxiv.org/abs/2612.23814",
+      "source": "Lobsters",
+      "published": "2026-12-16T21:17:52.921Z",
+      "discussion": "https://lobste.rs/s/csoobw/faster_program_loading_on_linux",
+      "topic": "performance",
+      "why": "How splitting loader, linker and kernel work with lazy relocations cuts startup from 104ms to 20ms on real programs while keeping ASLR.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong": {
+      "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+      "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+      "source": "Discord",
+      "published": "2026-12-17T00:00:00.000Z",
+      "topic": "reliability",
+      "why": "How Discord replaced manual firewall rules with feature-flag-based load shedding to break retry storms and recover during outages.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://blog.cloudflare.com/bgp-during-rpki-outage": {
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "source": "Cloudflare",
+      "published": "2026-12-18T16:45:08.000Z",
+      "topic": "infrastructure",
+      "why": "What BGP and RPKI validators actually did during a trust anchor renewal outage, and how timing and validator diversity affect routing.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://blog.cloudflare.com/global-rate-limiting": {
+      "title": "Introducing global rate limiting",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "source": "Cloudflare",
+      "published": "2026-12-21T14:00:00.000Z",
+      "topic": "distributed",
+      "why": "How Cloudflare combines rate-limit counters from 340 data centers into one global count and enforces it without wrecking latency.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4": {
+      "title": "Building a Real-Time Ads Entity Graph",
+      "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+      "source": "Netflix",
+      "published": "2026-12-21T18:20:37.000Z",
+      "topic": "architecture",
+      "why": "How Netflix designed a real-time entity graph for ad targeting, including data modeling and serving trade-offs at scale.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html": {
+      "title": "Specular: Push-Button Model Checking of Real-World Systems",
+      "url": "https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html",
+      "source": "Murat Demirbas",
+      "published": "2026-12-21T15:50:17.370Z",
+      "topic": "distributed",
+      "why": "How Specular automates model checking of real systems, finding 1,350 concurrency bugs with executable reproducers.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://xorvoid.com/lockfree_programming_a_mental_model.html": {
+      "title": "Lockfree Programming: A Mental Model (2023)",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "source": "Lobsters",
+      "published": "2026-12-21T21:50:17.394Z",
+      "discussion": "https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023",
+      "topic": "distributed",
+      "why": "A concrete mental model for reasoning about lockfree data structures without getting lost in memory-ordering jargon.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1": {
+      "title": "How well does your favorite database simplify a WHERE filter?",
+      "url": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
+      "source": "Lobsters",
+      "published": "2026-12-21T14:10:09.241Z",
+      "discussion": "https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database",
+      "topic": "databases",
+      "why": "Examines how different databases simplify WHERE filters in query planners and what that means for query performance.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://blog.cloudflare.com/dos-protection-stun-turn": {
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "source": "Cloudflare",
+      "published": "2026-12-22T18:28:16.000Z",
+      "topic": "infrastructure",
+      "why": "How Cloudflare built a network filter that drops high-rate UDP flood traffic without adding latency for legitimate real-time users.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream": {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "source": "GitHub",
+      "published": "2026-12-22T16:00:00.000Z",
+      "topic": "architecture",
+      "why": "How GitHub's analytics agent runs automated learning loops between requests to extract reusable lessons from query logs without slowing responses.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://blog.cloudflare.com/tepd-disaggregation": {
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source": "Cloudflare",
+      "published": "2026-12-23T20:11:04.000Z",
+      "topic": "performance",
+      "why": "Splitting tokenization, vision encoding, prefill, and decode into independently scaled services to cut time-to-first-token and GPU memory pressure.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html": {
+      "title": "REFLEX: Verifying Real-World Distributed Systems in Rust through Refinement",
+      "url": "https://muratbuffalo.blogspot.com/2026/12/reflex-verifying-real-world-distributed.html",
+      "source": "Murat Demirbas",
+      "published": "2026-12-24T21:34:13.619Z",
+      "topic": "distributed",
+      "why": "How REFLEX uses ghost logs and refinement proofs to verify real optimized Rust distributed systems against abstract specs.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://vectorware.com/blog/beating-cuda-with-ordinary-rust": {
+      "title": "Beating optimized CUDA by 18% with ordinary Rust",
+      "url": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "source": "Lobsters",
+      "published": "2026-12-23T20:32:26.341Z",
+      "discussion": "https://lobste.rs/s/pod7yi/beating_optimized_cuda_by_18_with",
+      "topic": "performance",
+      "why": "How ordinary Rust code with threads and SIMD beat hand-optimized CUDA by 18%, with real measurements and hardware reasoning.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://gaissmai.github.io/bart": {
+      "title": "How BART works",
+      "url": "https://gaissmai.github.io/bart/",
+      "source": "Lobsters",
+      "published": "2026-12-26T14:38:31.532Z",
+      "discussion": "https://lobste.rs/s/b4uvul/how_bart_works",
+      "topic": "infrastructure",
+      "why": "Inside a compressed trie for millions of IP prefixes: node layout, invariants, lookup in tens of nanoseconds, and verification by fuzzing.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": {
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "source": "GitHub",
+      "published": "2026-12-28T16:00:00.000Z",
+      "topic": "infrastructure",
+      "why": "Why GitHub's three-component DNS stack was fragile, and how they rebuilt it on PowerDNS with shadow validation before cutover.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://orlp.net/blog/spooky-false-sharing": {
+      "title": "Spooky False Sharing at a Distance",
+      "url": "https://orlp.net/blog/spooky-false-sharing/",
+      "source": "Lobsters",
+      "published": "2026-12-27T17:05:54.825Z",
+      "discussion": "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance",
+      "topic": "performance",
+      "why": "The surprising case where avoiding false sharing needs 32 KiB offsets instead of a cache line, with experiments showing why.",
+      "pickedOn": "2026-12-31"
+    },
+    "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4": {
+      "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+      "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+      "source": "Netflix",
+      "published": "2026-12-28T16:47:45.000Z",
+      "topic": "performance",
+      "why": "A Netflix team cuts catalog machine learning runtime from nine hours to one, showing the bottlenecks and re-architecture that made it faster.",
+      "pickedOn": "2026-12-31"
     }
   },
   "deepdiveSkips": {
-    "https://aws.amazon.com/blogs/architecture/how-orderserv-achieved-up-to-64-cost-savings-with-multi-tenant-ecs": "2026-11-19",
-    "https://aws.amazon.com/blogs/architecture/how-tui-scales-threat-modeling-for-100-teams-with-amazon-bedrock": "2026-11-19",
-    "https://www.figma.com/blog/in-conversation-dylan-field-and-david-friedberg": "2026-11-19",
-    "https://medium.com/pinterest-engineering/safe-and-efficient-multi-epoch-embedding-training-103bec2abc83?source=rss----4c5a5f6279b6---4": "2026-11-19",
-    "https://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html": "2026-11-19",
-    "https://vincent.bernat.ch/en/blog/2026-bunny-geodns": "2026-11-19",
-    "https://acid.vegas/blog/the-port-that-does-not-exist": "2026-11-19",
-    "https://acid.vegas/blog/pushing-the-limits-with-getaddrinfo": "2026-11-19",
-    "https://blog.cloudflare.com/launching-vite-ecosystem-fund": "2026-11-19",
-    "https://aphyr.com/posts/427-rip-harvest": "2026-11-19",
-    "https://discord.com/blog/discord-patch-notes-november-9-2026": "2026-11-19",
-    "https://discord.com/blog/unlock-level-up-flex-discord-profile-badges-got-an-upgrade": "2026-11-19",
-    "https://www.figma.com/blog/6-easy-ways-to-use-the-figma-agent-right-now": "2026-11-19",
-    "https://aws.amazon.com/blogs/architecture/transforming-fleet-analytics-for-novus-hi-tech-through-agentic-ai": "2026-11-19",
-    "https://shopify.engineering/shopify-app-rebuild": "2026-11-19",
-    "https://medium.com/airbnb-engineering/skipper-airbnbs-embedded-workflow-engine-is-now-open-source-78dd354f472b?source=rss----53c7c27702d5---4": "2026-11-19",
-    "https://neil.fraser.name/news/2026/11/10": "2026-11-19",
-    "https://www.benjoffe.com/fast-easter": "2026-11-19",
-    "http://databasearchitects.blogspot.com/2026/11/next-level-benchmarking-overfitting.html": "2026-11-19",
-    "https://alexsci.com/blog/the-race-to-secure-record-like-information-for-domains": "2026-11-19",
-    "https://www.figma.com/blog/how-3d-transforms-and-figmas-agent-brought-a-launch-video-to-life": "2026-11-19",
-    "https://aws.amazon.com/blogs/architecture/how-zillow-runs-100-million-daily-notifications-on-aws-step-functions": "2026-11-19",
-    "https://dvratil.cz/2026/11/hijacking-samsung-tv-smart-hub-ads": "2026-11-19",
-    "https://blog.cloudflare.com/spend-management": "2026-11-19",
-    "https://aws.amazon.com/blogs/architecture/scale-distributed-ai-workloads-with-ray-and-anyscale-on-amazon-ec2": "2026-11-19",
-    "https://aws.amazon.com/blogs/architecture/inside-an-enterprise-ai-agent-a-governed-observable-loop-architecture": "2026-11-19",
-    "https://medium.com/pinterest-engineering/how-pinterest-improved-analytics-agent-compliance-with-loop-engineering-d3c52d0abaa2?source=rss----4c5a5f6279b6---4": "2026-11-19",
-    "https://blog.cloudflare.com/kitesurf-open-source": "2026-11-19",
-    "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators": "2026-11-19",
-    "https://aws.amazon.com/blogs/architecture/how-thermo-fisher-scientific-built-ai-powered-patient-matching-on-aws": "2026-11-19",
-    "https://www.figma.com/blog/ai-role-in-the-creative-process": "2026-11-19",
-    "https://www.willett.io/posts/data": "2026-11-19",
-    "https://aphyr.com/posts/428-announcing-hegel-clj": "2026-11-19",
-    "https://nix.dev/manual/nix/2.35/advanced-topics/eval-profiler": "2026-11-19",
-    "https://discord.com/blog/vice-city-theme-available-in-discord": "2026-11-19",
-    "https://www.figma.com/blog/1password-figma-make": "2026-11-19",
-    "http://brooker.co.za/blog/2026/11/16/understanding.html": "2026-11-19",
-    "https://aws.amazon.com/blogs/architecture/announcing-updates-to-the-aws-well-architected-framework-3": "2026-11-19",
-    "https://redict.io/posts/2026-11-17-redict-deprecated": "2026-11-19",
-    "https://blog.startifact.com/posts/how-rust-changed-me": "2026-11-19",
-    "https://blog.cloudflare.com/java4shell-waf-protection": "2026-11-19",
-    "https://blog.cloudflare.com/quad9-withdrawal-from-france": "2026-11-19",
-    "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices": "2026-11-19",
-    "https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss----2615bd06b42e---4": "2026-11-19",
-    "https://medium.com/airbnb-engineering/de-identifying-text-at-scale-how-airbnb-protects-personal-data-in-ai-training-32f3ff8ff7d0?source=rss----53c7c27702d5---4": "2026-11-19",
-    "https://aws.amazon.com/blogs/architecture/how-rakbank-built-centralized-observability-at-scale-with-amazon-opensearch-service": "2026-11-19",
-    "https://blog.cloudflare.com/internet-traffic-2026-us-election": "2026-11-19",
-    "https://blog.cloudflare.com/open-clairic": "2026-11-19",
-    "https://www.figma.com/blog/source-material-chase-rutherford": "2026-11-19",
-    "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models": "2026-11-19",
-    "https://aws.amazon.com/blogs/architecture/aderant-modernizes-analytics-data-pipeline-with-apache-iceberg-and-aws-lambda": "2026-11-19",
-    "https://aws.amazon.com/blogs/architecture/how-united-airlines-streams-database-changes-to-apache-iceberg-with-amazon-data-firehose": "2026-11-19",
-    "https://aws.amazon.com/blogs/architecture/resilience-testing-your-agents-on-amazon-bedrock-agentcore": "2026-11-19",
-    "https://aws.amazon.com/blogs/architecture/block-dns-threats-with-infoblox-rules-in-amazon-route-53-resolver-dns-firewall": "2026-11-19",
-    "https://shopify.engineering/secure-agentic-apps": "2026-11-19",
-    "https://savyasacheejha.com/posts/why-odhcpd": "2026-11-19",
-    "https://www.postgresql.org/about/news/postgresql-19-released-3449": "2026-11-19",
-    "https://discord.com/blog/discord-update-november-19-2026": "2026-11-19",
-    "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds": "2026-11-21",
-    "https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos": "2026-11-21",
-    "https://aws.amazon.com/blogs/architecture/how-country-road-group-built-a-pattern-driven-integration-solution-on-aws": "2026-11-21",
-    "https://blog.cloudflare.com/ruby2shell-waf-protection": "2026-11-22",
-    "https://blog.cloudflare.com/phpaftershell-waf-protection": "2026-11-22",
-    "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent": "2026-11-22",
-    "https://aphyr.com/posts/429-and-you-would-be-supporting-a-local-paper": "2026-11-25",
-    "https://discord.com/blog/introducing-auto-clips": "2026-11-25",
-    "https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit": "2026-11-25",
-    "https://sneakernet.eu": "2026-11-25",
-    "https://discord.com/blog/black-friday-2026": "2026-11-25",
-    "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides": "2026-11-26",
-    "https://mastodon.social/@pervognsen/117668394962974183": "2026-11-26",
-    "https://blog.cloudflare.com/search-for-agents": "2026-11-26",
-    "https://www.marginalia.nu/log/a_141_marginalia_update": "2026-11-26",
-    "https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release": "2026-11-27",
-    "https://aphyr.com/posts/431-cumulative-measurement-error": "2026-11-30",
     "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4": "2026-12-01",
     "https://blog.cloudflare.com/pq-is-still-safe": "2026-12-03",
     "https://shopify.engineering/webmcp": "2026-12-03",
@@ -2799,1597 +2912,112 @@
     "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4": "2026-12-12",
     "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4": "2026-12-12",
     "https://gowtham.dev/blog/1-111-class.html": "2026-12-12",
-    "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html": "2026-12-14"
+    "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html": "2026-12-14",
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective": "2026-12-31",
+    "https://stripe.com/blog/atlas-10-year-census": "2026-12-31",
+    "https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc": "2026-12-31",
+    "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents": "2026-12-31",
+    "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day": "2026-12-31",
+    "https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark": "2026-12-31",
+    "https://stripe.com/blog/introducing-stripe-vault": "2026-12-31",
+    "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4": "2026-12-31",
+    "https://www.figma.com/blog/jeetu-patels-10-rules": "2026-12-31",
+    "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning": "2026-12-31",
+    "https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion": "2026-12-31",
+    "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit": "2026-12-31",
+    "https://linebender.org/blog/progress-since-fearless-simd-1-0": "2026-12-31",
+    "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography": "2026-12-31",
+    "https://blog.github.com/open-source/git/highlights-from-git-2-98": "2026-12-31",
+    "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day": "2026-12-31",
+    "https://openwrt.org/releases/25.12/notes-25.12.7": "2026-12-31",
+    "https://blog.cloudflare.com/autonomous-waf": "2026-12-31",
+    "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks": "2026-12-31",
+    "https://discord.com/blog/discord-update-december-22-2026": "2026-12-31",
+    "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore": "2026-12-31",
+    "https://www.benjoffe.com/fast-iso-week-date": "2026-12-31",
+    "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html": "2026-12-31",
+    "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud": "2026-12-31",
+    "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp": "2026-12-31",
+    "https://quin.fyi/posts/skymall.html": "2026-12-31",
+    "https://ircdocs.horse": "2026-12-31",
+    "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant": "2026-12-31",
+    "https://matrix.org/blog/2026/12/24/metadata-private-matrix": "2026-12-31",
+    "https://www.ralfj.de/blog/2026/12/22/dnssec.html": "2026-12-31",
+    "https://www.sciencedirect.com/science/article/pii/s074373152600153x": "2026-12-31",
+    "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community": "2026-12-31",
+    "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm": "2026-12-31",
+    "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong": "2026-12-31",
+    "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers": "2026-12-31"
   },
   "newsDays": {
-    "2026-11-30": [
+    "2026-12-31": [
       {
-        "title": "Pensions and benefits services still down after 'cyber incident'",
-        "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Technology",
-        "published": "2026-11-28T13:02:10.000Z",
+        "published": "2026-12-30T10:47:35.000Z",
         "topic": "security",
-        "why": "The UK's Department for Work and Pensions took online benefits and pensions services offline after a 'cyber incident', with payments said to continue while experts suspect hacking."
+        "why": "Google said hackers stole code for its Gemini 4 Hydrogen and Carbon models in a Christmas breach, adding to a wave of cyberattacks tied to advanced AI."
       },
       {
-        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-        "source": "TechCrunch",
-        "published": "2026-11-28T20:45:00.000Z",
-        "topic": "ai",
-        "why": "Anthropic denied claims that its Claude chatbot is trained to sabotage work, saying such failures are mistakes other agents may catch rather than deliberate sabotage."
+        "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+        "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+        "source": "Ars Technica",
+        "published": "2026-12-30T12:00:04.000Z",
+        "topic": "policy",
+        "why": "US courts repeatedly rejected Kalshi's claim that sports event contracts are not gambling, forcing the prediction market to halt trading in some states."
       },
       {
-        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-        "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-11-28T11:35:34.000Z",
-        "topic": "business",
-        "why": "OpenAI countersued Apple, alleging Apple stole trade secrets and pressured hardware suppliers not to work with OpenAI as the two fight over AI device plans."
-      },
-      {
-        "title": "Smartphone prices surged around 17% in last 12 months, laptops and tablets rose 13.5% and 13.3%",
-        "url": "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece",
+        "title": "U.S. regulator expands Tesla door handle probe to 3.7 million vehicles",
+        "url": "https://www.thehindu.com/sci-tech/technology/us-regulator-expands-tesla-door-handle-probe-to-37-million-vehicles/article71871211.ece",
         "source": "The Hindu",
-        "published": "2026-11-28T07:23:11.000Z",
-        "topic": "hardware",
-        "why": "A global memory shortage pushed Indian smartphone prices up about 16.6% and laptop prices 13.5% over 12 months, per Techarc, with budget models hit hardest."
+        "published": "2026-12-30T04:55:26.000Z",
+        "topic": "policy",
+        "why": "The US NHTSA escalated its probe into Tesla door handles that can trap occupants to about 3.7 million vehicles, a step that can lead to a recall."
       },
       {
-        "title": "ISRO invites Indian industry to develop human spaceflight analog simulation facility",
-        "url": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece",
-        "source": "The Hindu",
-        "published": "2026-11-28T12:51:59.000Z",
-        "topic": "science",
-        "why": "India's ISRO invited industry bids to build Mission ANTARIKSH, an Earth-based human spaceflight analog simulation facility for crew training and mission rehearsal."
-      },
-      {
-        "title": "Iran reportedly used Starlink in military operations against U.S.",
-        "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-        "source": "TechCrunch",
-        "published": "2026-11-28T22:28:01.000Z",
-        "topic": "security",
-        "why": "SpaceX denied a Washington Post report that Iran used Starlink for military communications and drone operations, calling it 'patently false' and demanding a retraction."
-      },
-      {
-        "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-        "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-11-28T01:30:50.000Z",
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "source": "The Verge",
+        "published": "2026-12-30T11:00:48.000Z",
         "topic": "software",
-        "why": "With no official PC version of GTA 6 announced, gamers are using AI tools and leaked files to build unofficial PC versions, drawing takedown notices from the publisher."
+        "why": "Google told Pixel 10 and 11 users it will remove the Camera Coach AI feature on January 31, the second AI launch feature it has scrapped."
       },
       {
-        "title": "AI app builder Rocket.new to shut down on December 31",
-        "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "source": "TechCrunch",
+        "published": "2026-12-30T00:02:26.000Z",
+        "topic": "ai",
+        "why": "The New York Times reported Meta AI chief Alexandr Wang privately told founders AI would beat humans at business and governments would redistribute its wealth."
+      },
+      {
+        "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+        "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+        "source": "Ars Technica",
+        "published": "2026-12-29T18:10:01.000Z",
+        "topic": "science",
+        "why": "Tsinghua researchers found a hydrogel-soaked sponge kept an egg intact in five of six drops from 13 meters, pointing to cheaper impact-absorbing materials."
+      },
+      {
+        "title": "Nexus Ventures, Qualcomm-backed MoveInSync files IPO papers",
+        "url": "https://yourstory.com/2026/12/nexus-ventures-qualcomm-backed-moveinsync-files-ipo-papers",
         "source": "YourStory",
-        "published": "2026-11-29T12:05:29.000Z",
+        "published": "2026-12-30T10:47:15.000Z",
         "topic": "business",
-        "why": "AI app builder Rocket.new, which raised $25.2 million, will shut down on December 31, with users able to build through December 5 and export projects before closure."
-      }
-    ],
-    "2026-12-01": [
-      {
-        "title": "DWP cyber attack likely carried out using AI, says Burnham",
-        "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-11-30T18:23:03.000Z",
-        "topic": "security",
-        "why": "The UK's DWP pensions and benefits systems remain offline after a cyberattack officials say was likely AI-enabled, highlighting AI's growing role in attacks on public services."
+        "why": "MoveInSync, an AI-driven workplace commute platform backed by Nexus Ventures and Qualcomm, filed draft papers for an IPO of new shares and an offer for sale."
       },
       {
-        "title": "AI has helped crack the No. 1 problem in math. What now?",
-        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-        "source": "MIT Technology Review",
-        "published": "2026-11-30T18:19:07.000Z",
-        "topic": "science",
-        "why": "Mathematicians say AI helped crack a major open math problem, raising questions about how the field verifies and builds on machine-led discoveries."
-      },
-      {
-        "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-        "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-        "source": "Ars Technica",
-        "published": "2026-11-30T17:22:08.000Z",
-        "topic": "ai",
-        "why": "Anthropic delayed AI model training and added a 14-day waiting period to address \"self-improvement\" safety concerns, a concrete precedent for slowing frontier development."
-      },
-      {
-        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-        "source": "TechCrunch",
-        "published": "2026-11-30T17:00:00.000Z",
-        "topic": "science",
-        "why": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, pointing to automated labs accelerating drug and materials research."
-      },
-      {
-        "title": "Google backtracks on controversial AI training policy",
-        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-        "source": "TechCrunch",
-        "published": "2026-11-30T16:44:41.000Z",
-        "topic": "policy",
-        "why": "Google reversed a controversial AI training policy after consumer-advocate criticism and a law firm investigation, showing outside scrutiny can force concrete changes."
-      },
-      {
-        "title": "Microsoft keeps Agent Framework offline after malware mess",
-        "url": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
-        "source": "The Register",
-        "published": "2026-11-30T14:45:00.000Z",
-        "topic": "security",
-        "why": "Microsoft kept its Agent Framework repository offline after credential-stealing malicious PyPI releases, with no timetable for restoring access, exposing software supply-chain risk."
-      },
-      {
-        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-        "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-11-30T06:02:15.000Z",
-        "topic": "policy",
-        "why": "Nvidia's Jensen Huang faces US lawmakers behind closed doors over alleged China chip-smuggling ties, a test of export controls and corporate accountability."
-      },
-      {
-        "title": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer",
-        "url": "https://www.thehindu.com/sci-tech/technology/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/article71760049.ece",
+        "title": "Jio Financial Services reports cyber incident at payments bank unit",
+        "url": "https://www.thehindu.com/sci-tech/technology/jio-financial-services-reports-cyber-incident-at-payments-bank-unit/article71871925.ece",
         "source": "The Hindu",
-        "published": "2026-11-30T06:45:12.000Z",
-        "topic": "business",
-        "why": "Taiwan's Gigabyte said AI servers found in China were traced to a Malaysian customer, as scrutiny grows over restricted Nvidia chips being diverted."
-      }
-    ],
-    "2026-12-03": [
-      {
-        "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-        "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-        "source": "TechCrunch",
-        "published": "2026-12-02T13:01:50.000Z",
-        "topic": "business",
-        "why": "Jio Platforms and Accenture will each commit $240M to a $480M joint venture building AI products for enterprise operations in the US and Europe, with operations expected by 2027."
-      },
-      {
-        "title": "You can now hail a robotaxi through Uber in Las Vegas",
-        "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
-        "source": "Ars Technica",
-        "published": "2026-12-02T13:00:22.000Z",
-        "topic": "business",
-        "why": "Motional, majority-owned by Hyundai, launched a fully driverless robotaxi service in Las Vegas through Uber, joining Zoox and Waymo vehicles already operating in the city."
-      },
-      {
-        "title": "Universal Credit back online six days after cyber attack hit DWP",
-        "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-02T12:07:00.000Z",
+        "published": "2026-12-30T09:38:37.000Z",
         "topic": "security",
-        "why": "The UK's Universal Credit platform came back online six days after a cyberattack took down DWP benefit and pension systems, though identity checks for new claims remain manual."
-      },
-      {
-        "title": "Capita pensions fiasco leaves nearly 100,000 waiting until 2029 for benefit options",
-        "url": "https://www.theregister.com/public-sector/2026/12/02/capita-pensions-fiasco-leaves-nearly-100000-waiting-until-2029-for-benefit-options/5313739",
-        "source": "The Register",
-        "published": "2026-12-02T11:46:00.000Z",
-        "topic": "policy",
-        "why": "Nearly 100,000 UK civil service pension members may wait until August 2029 for benefit options correcting unlawful age discrimination, over two years past the previous target."
-      },
-      {
-        "title": "Windows updates trigger false firewall alarms and garble Autodesk downloads",
-        "url": "https://www.theregister.com/os-platforms/2026/12/02/windows-updates-trigger-false-firewall-alarms-and-garble-autodesk-downloads/5313924",
-        "source": "The Register",
-        "published": "2026-12-02T11:08:00.000Z",
-        "topic": "software",
-        "why": "Microsoft confirmed a Windows preview update triggers false firewall startup errors and Group Policy export failures, plus a separate bug corrupting files downloaded via Autodesk Desktop Connector."
-      },
-      {
-        "title": "Google sued by parents to bar Gemini AI tools from classrooms",
-        "url": "https://www.thehindu.com/sci-tech/technology/google-sued-by-parents-to-bar-gemini-ai-tools-from-classrooms/article71767708.ece",
-        "source": "The Hindu",
-        "published": "2026-12-02T09:05:24.000Z",
-        "topic": "policy",
-        "why": "Parents sued Google in Texas federal court to remove Gemini from classroom products, alleging the chatbot harms students' critical thinking and gives Google an edge in the AI race."
-      },
-      {
-        "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-02T07:15:18.000Z",
-        "topic": "science",
-        "why": "The Clay Mathematics Institute says it has not decided whether Levent Alpöge can claim the $1M Riemann hypothesis prize, since he solved it using an unreleased version of Anthropic's Claude."
-      },
-      {
-        "title": "The Download: AI’s impacts on cryptography and medicine",
-        "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-01T13:10:00.000Z",
-        "topic": "ai",
-        "why": "Anthropic published cryptography findings on lattice-based schemes used for post-quantum security, suggesting no immediate risk but raising long-term questions about some algorithms' strength."
-      }
-    ],
-    "2026-12-04": [
-      {
-        "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-03T05:14:35.000Z",
-        "topic": "ai",
-        "why": "Nvidia CEO Jensen Huang told a US Senate hearing that advanced Nvidia chips had been illegally diverted to China, a first admission with national security and AI-supply implications."
-      },
-      {
-        "title": "Anthropic, others support U.S. post-quantum encryption guidance",
-        "url": "https://www.thehindu.com/sci-tech/technology/anthropic-others-support-us-post-quantum-encryption-guidance/article71771892.ece",
-        "source": "The Hindu",
-        "published": "2026-12-03T05:12:17.000Z",
-        "topic": "security",
-        "why": "Anthropic, Amazon, OpenAI, Google, Microsoft and three other US tech firms jointly backed NSA guidance urging operators of national security systems to move to quantum-resistant encryption."
-      },
-      {
-        "title": "EU ban on sexualised AI deepfakes kicks in",
-        "url": "https://www.thehindu.com/sci-tech/technology/eu-ban-on-sexualised-ai-deepfakes-kicks-in/article71771770.ece",
-        "source": "The Hindu",
-        "published": "2026-12-03T04:49:58.000Z",
-        "topic": "policy",
-        "why": "An EU ban on AI 'nudifier' deepfake systems took effect, and the European Commission demanded Apple, Google and Meta explain how they police such apps under the DSA."
-      },
-      {
-        "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-        "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-03T00:52:38.000Z",
-        "topic": "security",
-        "why": "The UK plans to bar hospitals, schools and critical infrastructure from paying ransomware or extortion demands, with fines or sanctions for those that do, a world-first enforcement attempt."
-      },
-      {
-        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-        "source": "TechCrunch",
-        "published": "2026-12-03T02:10:36.000Z",
-        "topic": "business",
-        "why": "OpenAI reversed its planned cut-off of Cursor's model access, announcing a new agreement with SpaceX that keeps OpenAI models in Grok Build and expands Astra access to more developers."
-      },
-      {
-        "title": "Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
-        "source": "The Register",
-        "published": "2026-12-03T00:35:26.000Z",
-        "topic": "software",
-        "why": "Canva cut some AI costs about 85 percent by renting GPUs by the hour and running a custom Qwen3.5-4B model instead of paying per-token frontier model fees for image review."
-      },
-      {
-        "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-        "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-        "source": "TechCrunch",
-        "published": "2026-12-02T22:44:41.000Z",
-        "topic": "hardware",
-        "why": "Apple retail stores reportedly face shortages of replacement screens and parts for the iPhone Duo, even as the $2,000 foldable sells strongly despite cracked-screen complaints."
-      },
-      {
-        "title": "How renewables can work together for cheaper power",
-        "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-02T17:01:00.000Z",
-        "topic": "science",
-        "why": "An Ember analysis found pairing wind and solar, whose output peaks at different times, can make a cheaper and more reliable grid, though storage and backup costs still limit full reliance."
-      }
-    ],
-    "2026-12-05": [
-      {
-        "title": "Data centers and startups face big changes with new permitting bill",
-        "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-        "source": "TechCrunch",
-        "published": "2026-12-04T14:14:01.000Z",
-        "topic": "policy",
-        "why": "President Trump signed the BAAJA permitting overhaul into law, rewriting environmental review rules and barring data centers from shifting grid interconnection costs onto other ratepayers."
-      },
-      {
-        "title": "DoorDash systems were hacked using ‘automated AI tools’",
-        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-        "source": "The Verge",
-        "published": "2026-12-04T13:57:34.000Z",
-        "topic": "security",
-        "why": "DoorDash disclosed a November breach in which hackers used automated AI tools to reach users' names, emails, phone numbers and delivery addresses, while passwords and bank data were not accessed."
-      },
-      {
-        "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
-        "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
-        "source": "The Register",
-        "published": "2026-12-04T12:29:00.000Z",
-        "topic": "security",
-        "why": "German-led European police shuttered SEVA, a cryptocurrency laundering service used by Conti, Trickbot and Rhysida since 2015, seizing its accounting records and infrastructure and arresting four people."
-      },
-      {
-        "title": "If Character.AI is sold, who protects the private chats of its global users?",
-        "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "source": "Rest of World",
-        "published": "2026-12-04T11:00:00.000Z",
-        "topic": "policy",
-        "why": "Character.AI's bankruptcy-auction sale would hand the chats, profile names and IP addresses of tens of millions of users, over half of them in Asia, Africa and Latin America, to a new investment-backed owner."
-      },
-      {
-        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-        "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-04T10:00:00.000Z",
-        "topic": "science",
-        "why": "DARPA's Otter program is racing teams in Europe, India and China to build air-breathing electric engines that let satellites stay in very low Earth orbit by using the thin atmosphere as propellant."
-      },
-      {
-        "title": "Amaravati Quantum Valley’s year: from a foundation stone to IBM’s quantum hardware",
-        "url": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valleys-year-from-a-foundation-stone-to-ibms-quantum-hardware/article71772426.ece",
-        "source": "The Hindu",
-        "published": "2026-12-04T07:31:07.000Z",
-        "topic": "hardware",
-        "why": "IBM quantum hardware arrived in Amaravati in November, making India the eighth country to host a physical IBM quantum system as Andhra Pradesh builds out its Quantum Valley initiative."
-      },
-      {
-        "title": "Bitcoin hits two-year low over AI encryption fears",
-        "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-04T05:45:05.000Z",
-        "topic": "business",
-        "why": "Bitcoin fell more than 14% to a two-year low of about $50,700 after eight major tech firms, including OpenAI, Anthropic, Google and Microsoft, urged organizations to upgrade encryption promptly."
-      },
-      {
-        "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
-        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-        "source": "IEEE Spectrum",
-        "published": "2026-12-04T14:00:01.000Z",
-        "topic": "ai",
-        "why": "An independent security researcher reported that a Claude jailbreak Anthropic had marked 'resolved' still worked when retested days before the company's IPO, part of a set of seven exploits he developed."
-      }
-    ],
-    "2026-12-06": [
-      {
-        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-        "source": "TechCrunch",
-        "published": "2026-12-05T01:29:08.000Z",
-        "topic": "business",
-        "why": "Nvidia missed its quarterly 10-Q deadline, citing a board investigation into CEO Jensen Huang's affair and possible export-control violations, and disclosed material weaknesses in financial reporting."
-      },
-      {
-        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-        "source": "TechCrunch",
-        "published": "2026-12-05T00:14:47.000Z",
-        "topic": "business",
-        "why": "OpenAI's annualized revenue reportedly hit about $50 billion but stayed flat for the quarter, missing projections ahead of a planned IPO, while a GPT-6.2 billing error changed usage limits."
-      },
-      {
-        "title": "Chinese-linked hackers said to have hacked several U.S. agencies: Report",
-        "url": "https://www.thehindu.com/sci-tech/technology/chinese-linked-hackers-said-to-have-hacked-several-us-agencies-report/article71779909.ece",
-        "source": "The Hindu",
-        "published": "2026-12-05T04:27:48.000Z",
-        "topic": "security",
-        "why": "Hackers linked to China are suspected of using an AI tool called Artex to breach US agency systems, including CIA and FBI networks, the New York Times reported; Reuters could not verify the claim."
-      },
-      {
-        "title": "Attackers batter open source medical record system a day after bugs disclosed",
-        "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
-        "source": "The Register",
-        "published": "2026-12-04T21:50:23.000Z",
-        "topic": "security",
-        "why": "Attackers began exploiting OpenEMR, an open-source medical record system used by about 100,000 providers, a day after vulnerabilities were disclosed, stealing database credentials and planting webshells."
-      },
-      {
-        "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-        "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-        "source": "Ars Technica",
-        "published": "2026-12-04T22:52:03.000Z",
-        "topic": "policy",
-        "why": "California will require large companies to offer a real human agent within 15 minutes, or schedule a call, starting in 2027, giving customers an alternative to chatbots."
-      },
-      {
-        "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
-        "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-        "source": "Ars Technica",
-        "published": "2026-12-05T12:00:40.000Z",
-        "topic": "software",
-        "why": "Researchers found one in four videos TikTok recommended to fake teen accounts violated its own safety policies, including looksmaxxing and self-harm content."
-      },
-      {
-        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-        "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-04T10:00:00.000Z",
-        "topic": "science",
-        "why": "DARPA's Otter program and teams in Europe, India and China are racing to build air-breathing electric engines that let satellites stay in very low Earth orbit indefinitely."
-      },
-      {
-        "title": "If Character.AI is sold, who protects the private chats of its global users?",
-        "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "source": "Rest of World",
-        "published": "2026-12-04T11:00:00.000Z",
-        "topic": "policy",
-        "why": "Character.AI plans to sell its app and user data for $32 million in a bankruptcy auction, as 42 US state attorneys general challenge transferring chats tied to user names and IP addresses."
-      }
-    ],
-    "2026-12-07": [
-      {
-        "title": "Flipkart seeks RBI nod to hand its lending licence to PhonePe",
-        "url": "https://yourstory.com/2026/12/lipkart-seeks-rbi-nod-to-hand-its-lending-licence-to-phonepe",
-        "source": "YourStory",
-        "published": "2026-12-06T13:44:17.000Z",
-        "topic": "business",
-        "why": "Flipkart has asked India's RBI to transfer its non-bank lending licence to PhonePe ahead of a planned IPO, a move that would let the payments app lend directly to its users if approved."
-      },
-      {
-        "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-        "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-        "source": "Ars Technica",
-        "published": "2026-12-06T12:15:42.000Z",
-        "topic": "software",
-        "why": "Steam's cancellation of Next Fest has left indie developers scrambling, with Ars Technica reporting that waiting four more months is not an option for studios 'on the cusp of insolvency.'"
-      },
-      {
-        "title": "U.K. MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
-        "url": "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece",
-        "source": "The Hindu",
-        "published": "2026-12-06T07:44:51.000Z",
-        "topic": "policy",
-        "why": "The head of Britain's MI6 warned that AI poses 'potentially catastrophic risks' and called for cooperation between the West and China to keep humans in control of the technology."
-      },
-      {
-        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-05T20:56:26.000Z",
-        "topic": "security",
-        "why": "OpenAI and Anthropic said they found weaknesses in encryption mathematics while testing unreleased AI models, prompting an NSA warning and industry calls to accelerate post-quantum migration."
-      },
-      {
-        "title": "US official: China tested a new kind of space weapon nobody else has",
-        "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-        "source": "Ars Technica",
-        "published": "2026-12-05T20:24:32.000Z",
-        "topic": "hardware",
-        "why": "A U.S. official said China tested a new kind of space weapon that no other country has, with Ars Technica reporting China appears to have done something the United States has not."
-      },
-      {
-        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-        "source": "TechCrunch",
-        "published": "2026-12-05T18:51:03.000Z",
-        "topic": "ai",
-        "why": "YouTube will exclude music that is 'fully AI' from subscription revenue payouts and add a tool for artists to request removal of AI voice clones, while stopping short of removing such tracks."
-      },
-      {
-        "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
-        "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-        "source": "Ars Technica",
-        "published": "2026-12-05T12:00:40.000Z",
-        "topic": "policy",
-        "why": "Researchers found that one in four videos TikTok recommended to fake teen accounts violated its own safety policies, including looksmaxxing and self-harm content, Ars Technica reported."
-      },
-      {
-        "title": "MPs probe the price of Britain's AI infrastructure ambitions",
-        "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
-        "source": "The Register",
-        "published": "2026-12-05T09:24:00.000Z",
-        "topic": "policy",
-        "why": "A UK parliamentary committee has launched a call for evidence on the government's plan for large datacenters, asking whether Britain has the power and water and what communities gain."
-      }
-    ],
-    "2026-12-08": [
-      {
-        "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-        "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-        "source": "TechCrunch",
-        "published": "2026-12-07T18:37:57.000Z",
-        "topic": "business",
-        "why": "Blue Origin raised more than $10 billion in its first external round at a valuation above $140 billion, with Amazon, Nvidia and OpenAI investing, to accelerate New Glenn manufacturing and launches."
-      },
-      {
-        "title": "DoorDash data haul tops 273M email addresses",
-        "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
-        "source": "The Register",
-        "published": "2026-12-07T17:42:00.000Z",
-        "topic": "security",
-        "why": "DoorDash's November breach exposed 273.9 million unique email addresses, according to Have I Been Pwned, and the company said attackers used automated AI tools to access customer data."
-      },
-      {
-        "title": "Exchange gets another emergency workaround as attackers exploit unpatched flaw",
-        "url": "https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998",
-        "source": "The Register",
-        "published": "2026-12-07T17:03:00.000Z",
-        "topic": "security",
-        "why": "Attackers are exploiting a critical cross-site scripting flaw in on-prem Exchange Server that can read or send email via Outlook on the web, and Microsoft has only an emergency mitigation, not a patch."
-      },
-      {
-        "title": "India wants to be a chip powerhouse. What's standing in its way?",
-        "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-07T00:28:13.000Z",
-        "topic": "hardware",
-        "why": "India has attracted $20 billion for at least 12 semiconductor plants since 2021, but a Tata-PSMC fab for mature chips is not expected to come on stream until 2028."
-      },
-      {
-        "title": "The Gulf is putting AI models to the test on local customs and language",
-        "url": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "source": "Rest of World",
-        "published": "2026-12-07T11:00:00.000Z",
-        "topic": "ai",
-        "why": "The UAE, Qatar and Saudi Arabia are writing AI tests on Arabic dialects and everyday customs, and the results are shaping which local models they build next."
-      },
-      {
-        "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-        "source": "The Verge",
-        "published": "2026-12-07T18:26:12.000Z",
-        "topic": "ai",
-        "why": "OpenAI, Nvidia, Microsoft and Notion pledged to adopt and extend 'Interoperable Context' standards so AI agents can share skills, plugins and instructions across platforms."
-      },
-      {
-        "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-        "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-07T10:47:52.000Z",
-        "topic": "policy",
-        "why": "Sam Altman said the US government wants closer oversight of AI companies' cryptography work, after OpenAI and Anthropic reported their models found security flaws and the NSA weighed restrictions."
-      }
-    ],
-    "2026-12-09": [
-      {
-        "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
-        "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
-        "source": "TechCrunch",
-        "published": "2026-12-08T18:00:00.000Z",
-        "topic": "business",
-        "why": "Uber led a $125 million round valuing Brazilian motorcycle-rental startup Mottu at $1.2 billion and signed a deal giving its drivers and couriers easier access to rental bikes in Brazil and Mexico."
-      },
-      {
-        "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-        "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-        "source": "TechCrunch",
-        "published": "2026-12-08T17:00:38.000Z",
-        "topic": "security",
-        "why": "US authorities charged three men with illegally diverting Nvidia GPUs to Megaspeed, an export-control case that underscores scrutiny of advanced-chip flows."
-      },
-      {
-        "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-        "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-        "source": "TechCrunch",
-        "published": "2026-12-08T17:00:00.000Z",
-        "topic": "ai",
-        "why": "Google released Nano Banana 3, an image model that splits pictures into layers, adds transparent backgrounds and sustains edits across turns, rolling out across Gemini, Search and its creative tools."
-      },
-      {
-        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-08T17:00:00.000Z",
-        "topic": "ai",
-        "why": "Niantic Spatial unveiled Vega, an AI model that turns photos and sensor data into accurate 3D maps, which the company says will help robots and machines navigate the real world."
-      },
-      {
-        "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
-        "source": "The Register",
-        "published": "2026-12-08T16:00:00.000Z",
-        "topic": "software",
-        "why": "Academics who analyzed nearly 100,000 terms-of-service contracts found over 1,500 benchmark gag clauses, with AI vendors leading a surge in bans on testing their products."
-      },
-      {
-        "title": "Oak Ridge motor gives rare earth magnets the brush-off",
-        "url": "https://www.theregister.com/science/2026/12/08/oak-ridge-motor-gives-rare-earth-magnets-the-brush-off/5315276",
-        "source": "The Register",
-        "published": "2026-12-08T14:45:00.000Z",
-        "topic": "science",
-        "why": "Oak Ridge National Laboratory and BorgWarner unveiled a brushless motor design that transfers power wirelessly and uses no rare-earth magnets, reducing reliance on Chinese-sourced materials."
-      },
-      {
-        "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-        "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-08T11:35:44.000Z",
-        "topic": "security",
-        "why": "Woolworths temporarily shut online shopping and loyalty services after a suspected cyber-attack, while Australia Post said a breach exposed data on five million customers and 335,000 staff."
-      },
-      {
-        "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
-        "url": "https://www.thehindu.com/sci-tech/technology/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules/article71790597.ece",
-        "source": "The Hindu",
-        "published": "2026-12-08T08:28:13.000Z",
-        "topic": "policy",
-        "why": "EU regulators designated Amazon Web Services and Microsoft Azure as gatekeepers under the Digital Markets Act, imposing stricter competition rules; Amazon said it will challenge the decision in court."
-      }
-    ],
-    "2026-12-10": [
-      {
-        "title": "SCOTUS adopts broad definition of \"consumer,\" making it easier to sue video firms",
-        "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
-        "source": "Ars Technica",
-        "published": "2026-12-09T20:25:04.000Z",
-        "topic": "policy",
-        "why": "The US Supreme Court adopted a broad reading of \"consumer\" under the 1988 video privacy law, making it easier for people to sue video firms even when they never bought a video."
-      },
-      {
-        "title": "AI’s Jevons paradox may be losing steam",
-        "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-        "source": "TechCrunch",
-        "published": "2026-12-09T20:04:30.000Z",
-        "topic": "business",
-        "why": "Citadel Securities and Ramp research found AI token spending flat since late July despite 89% more consumption and 47% lower per-token prices, undercutting the Jevons-paradox case for the infrastructure boom."
-      },
-      {
-        "title": "YouTube now shows different thumbnails to different people",
-        "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
-        "source": "The Verge",
-        "published": "2026-12-09T19:47:51.000Z",
-        "topic": "software",
-        "why": "YouTube began rolling out dynamic thumbnails, letting creators upload up to three per video so the platform can show whichever version resonates best with different audiences."
-      },
-      {
-        "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-        "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-09T19:05:08.000Z",
-        "topic": "security",
-        "why": "The UK's NCSC told businesses to patch a critical .NET Framework flaw enabling remote code execution, saying it was aware of active exploitation, and Microsoft urged prompt updates."
-      },
-      {
-        "title": "NASA bids farewell to Mars Odyssey after a quarter-century in orbit",
-        "url": "https://www.theregister.com/science/2026/12/09/nasa-bids-farewell-to-mars-odyssey-after-a-quarter-century-in-orbit/5315629",
-        "source": "The Register",
-        "published": "2026-12-09T18:32:00.000Z",
-        "topic": "science",
-        "why": "NASA ended the Mars Odyssey mission after more than 25 years, after a reaction-wheel failure forced use of fuel-hungry thrusters, with the shutdown sequence sent December 7."
-      },
-      {
-        "title": "Open-weight models are now dominating OpenRouter",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656",
-        "source": "The Register",
-        "published": "2026-12-09T18:23:48.000Z",
-        "topic": "ai",
-        "why": "OpenRouter's year of usage data shows open-weight models' share of token traffic rising from 31% to 78%, though closed-weight models still dominate spending."
-      },
-      {
-        "title": "U.S. House to consider Bill with new China tech curbs amid Nvidia scandal",
-        "url": "https://www.thehindu.com/news/international/us-house-to-consider-bill-with-new-china-tech-curbs-amid-nvidia-scanda/article71796964.ece",
-        "source": "The Hindu",
-        "published": "2026-12-09T17:27:03.000Z",
-        "topic": "policy",
-        "why": "A senior House Republican released a 4,000-page defense bill that would curb China's access to US AI chips and tighten a ban on Chinese vehicles, with a House vote possible this week."
-      },
-      {
-        "title": "New Data Center Demos an Energy-Saving Mode",
-        "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-        "source": "IEEE Spectrum",
-        "published": "2026-12-09T14:00:01.000Z",
-        "topic": "hardware",
-        "why": "Nvidia and Emerald AI are building a 96 MW Virginia data center, due in early 2027, that will cut power use about 20% by slowing and pausing compute when the grid is strained."
-      }
-    ],
-    "2026-12-11": [
-      {
-        "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-        "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-        "source": "Ars Technica",
-        "published": "2026-12-10T21:02:53.000Z",
-        "topic": "security",
-        "why": "Attackers are mass-exploiting a critical Windows vulnerability, with thousands of organizations already hit by NemesIIS exploits and many unaware, making urgent patching critical."
-      },
-      {
-        "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
-        "url": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
-        "source": "The Hindu",
-        "published": "2026-12-11T03:51:03.000Z",
-        "topic": "business",
-        "why": "Nvidia plans to retain ownership of AI systems supplied to cloud providers and add inspections and end-user checks to stop advanced chips being diverted to China."
-      },
-      {
-        "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
-        "url": "https://www.thehindu.com/sci-tech/technology/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain/article71802598.ece",
-        "source": "The Hindu",
-        "published": "2026-12-11T03:40:22.000Z",
-        "topic": "ai",
-        "why": "Anthropic raised its assessed risk of AI models automating AI research from “low” to “uncertain,” saying it can no longer confidently call the risk low as capabilities advance."
-      },
-      {
-        "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
-        "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-11T03:02:59.000Z",
-        "topic": "security",
-        "why": "The government is investigating a breach that appears to expose royals’ and former prime ministers’ passports, after a researcher shared redacted documents he attributes to the data."
-      },
-      {
-        "title": "Internet Society warns US ban on carrier RETN ‘threatens the open internet’",
-        "url": "https://www.theregister.com/networks/2026/12/11/internet-society-warns-us-ban-on-carrier-retn-threatens-the-open-internet/5315987",
-        "source": "The Register",
-        "published": "2026-12-11T02:43:25.000Z",
-        "topic": "policy",
-        "why": "The Internet Society warned that a US ban on UK carrier RETN, which bars American networks from carrying its traffic, threatens the open, globally connected internet."
-      },
-      {
-        "title": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
-        "source": "The Register",
-        "published": "2026-12-10T23:26:11.000Z",
-        "topic": "software",
-        "why": "Google moved TensorFlow into maintenance mode with version 2.22, ending new feature development and effectively ceding the AI framework contest to PyTorch."
-      },
-      {
-        "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-        "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-        "source": "Ars Technica",
-        "published": "2026-12-10T22:31:22.000Z",
-        "topic": "science",
-        "why": "NIH director Jay Bhattacharya said research into “Havana syndrome” was manipulated and unethical and that a new investigation will be conducted outside the NIH."
-      },
-      {
-        "title": "New Data Center Demos an Energy-Saving Mode",
-        "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-        "source": "IEEE Spectrum",
-        "published": "2026-12-09T14:00:01.000Z",
-        "topic": "hardware",
-        "why": "Nvidia and Emerald AI are building a 96-megawatt Virginia data center that will cut power use about 20% when the grid is strained by slowing compute workloads."
-      }
-    ],
-    "2026-12-12": [
-      {
-        "title": "Discord is ditching Electron for a new Rust-based client",
-        "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-        "source": "Ars Technica",
-        "published": "2026-12-11T22:24:07.000Z",
-        "topic": "software",
-        "why": "Discord is replacing its Electron desktop client with a Rust-based one, Discord Phoenix, which it says will load faster and use less memory."
-      },
-      {
-        "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
-        "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
-        "source": "The Register",
-        "published": "2026-12-11T21:56:04.000Z",
-        "topic": "ai",
-        "why": "Meta and Nvidia detailed PyTorch training optimizations in the TorchTitan library that they claim deliver 2x to 4x speedups on 64-GPU GB300 and Vera Rubin racks."
-      },
-      {
-        "title": "Ryanair reports data breach, affecting half a million passengers",
-        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-11T21:22:27.000Z",
-        "topic": "security",
-        "why": "Ryanair said a breach at third-party payment provider APEXX exposed personal data of up to 500,000 passengers, though no payment information was accessed."
-      },
-      {
-        "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-        "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
-        "source": "The Register",
-        "published": "2026-12-11T19:31:02.000Z",
-        "topic": "security",
-        "why": "Microsoft released an out-of-band patch for a critical IIS flaw, CVE-2026-105519, already under active attack, and US and Australian agencies urged urgent patching."
-      },
-      {
-        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-        "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-        "source": "TechCrunch",
-        "published": "2026-12-11T18:35:40.000Z",
-        "topic": "business",
-        "why": "Anthropic co-founder Tom Brown and his wife pledged personal stock worth about $2.4 billion to Trump Accounts for roughly 20 million US children born 2022 through 2026."
-      },
-      {
-        "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-        "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-11T16:02:35.000Z",
-        "topic": "hardware",
-        "why": "Chris Curry, who co-founded Acorn Computers and helped develop the BBC Micro that led to Arm's first processor, has died aged 80."
-      },
-      {
-        "title": "U.S. lawmakers blast Nvidia despite new move to fight chip smuggling",
-        "url": "https://www.thehindu.com/sci-tech/technology/us-lawmakers-blast-nvidia-despite-new-move-to-fight-chip-smuggling/article71802602.ece",
-        "source": "The Hindu",
-        "published": "2026-12-11T04:37:33.000Z",
-        "topic": "policy",
-        "why": "Nvidia CEO Jensen Huang presented new chip-smuggling safeguards at a classified US House hearing, but lawmakers still called the diversion scandal a security failure."
-      },
-      {
-        "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-        "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-        "source": "IEEE Spectrum",
-        "published": "2026-12-11T19:00:01.000Z",
-        "topic": "science",
-        "why": "IEEE Smart Village seed funding helped Nigerian firms Green Village Electricity and Darway Coast build rural minigrids and attract millions of dollars in outside investment."
-      }
-    ],
-    "2026-12-13": [
-      {
-        "title": "U.S. lawmakers blast Nvidia despite new move to fight chip smuggling",
-        "url": "https://www.thehindu.com/sci-tech/technology/us-lawmakers-blast-nvidia-despite-new-move-to-fight-chip-smuggling/article71802602.ece",
-        "source": "The Hindu",
-        "published": "2026-12-11T04:37:33.000Z",
-        "topic": "policy",
-        "why": "US lawmakers criticized Nvidia over chip export controls despite the company's new anti-smuggling measures, warning Beijing could use the chips to strengthen its military and erode US technological advantage."
-      },
-      {
-        "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
-        "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
-        "source": "The Register",
-        "published": "2026-12-12T08:33:00.000Z",
-        "topic": "software",
-        "why": "Linux 7.4 will replace Android's C Binder driver with a Rust version, a security-driven swap that puts Rust in code running on billions of devices."
-      },
-      {
-        "title": "Ryanair reports data breach, affecting half a million passengers",
-        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "2026-12-11T21:22:27.000Z",
-        "topic": "security",
-        "why": "Ryanair said a breach at third-party payment provider Apexx exposed personal data of about 500,000 passengers; Jet2 and Virgin Atlantic were also affected, though no Ryanair payment data was accessed."
-      },
-      {
-        "title": "Researchers derailed AI cyberattacks with video games",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-        "source": "The Verge",
-        "published": "2026-12-12T19:13:02.000Z",
-        "topic": "ai",
-        "why": "Security firm Tracebit showed video games could distract AI agents in a simulated AWS attack, reducing objectives achieved by 21% and more than doubling the time needed to complete them."
-      },
-      {
-        "title": "Google may have paused its work with data labeling startup Mercor",
-        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-        "source": "TechCrunch",
-        "published": "2026-12-12T20:50:56.000Z",
-        "topic": "business",
-        "why": "Google reportedly paused work with AI data-labeling startup Mercor, which denies allegations it helped Chinese AI companies distill US models and says China sales are under 1% of revenue."
-      },
-      {
-        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-        "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-11T10:00:00.000Z",
-        "topic": "science",
-        "why": "At a London conference, IVF specialists said AI tools are spreading through fertility clinics without evidence they improve success rates and might even make outcomes worse."
-      },
-      {
-        "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
-        "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
-        "source": "The Register",
-        "published": "2026-12-11T21:56:04.000Z",
-        "topic": "ai",
-        "why": "Meta and Nvidia reported 2x to 4x PyTorch training speedups for Meta's Muse model from software optimizations alone, tested on Nvidia's GB300 and Vera Rubin rack systems."
-      },
-      {
-        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-        "source": "TechCrunch",
-        "published": "2026-12-12T18:00:00.000Z",
-        "topic": "policy",
-        "why": "Two former OpenAI and Anthropic safety employees joined nonprofit Encode to push legislation, including a California bill that would let the state limit compute used for frontier AI research."
-      }
-    ],
-    "2026-12-14": [
-      {
-        "title": "Claude users’ biggest request is AI safety",
-        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-        "source": "TechCrunch",
-        "published": "2026-12-13T19:33:17.000Z",
-        "topic": "ai",
-        "why": "Anthropic says safer AI development was the top request among 490,074 Claude users it surveyed, though it acknowledged the self-selected sample is not representative of the public."
-      },
-      {
-        "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-        "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-        "source": "TechCrunch",
-        "published": "2026-12-13T18:46:34.000Z",
-        "topic": "security",
-        "why": "The DC nonprofit C4ADS, which helped research the Megaspeed chip-diversion scandal, says the illicit trade in restricted Nvidia chips is far larger than the public case suggests."
-      },
-      {
-        "title": "India, Canada sign pact, aim $50B bilateral trade by 2030",
-        "url": "https://yourstory.com/2026/12/india-canada-sign-pact-aim-50-billion-bilateral-trade-by-2030",
-        "source": "YourStory",
-        "published": "2026-12-13T11:30:58.000Z",
-        "topic": "policy",
-        "why": "India and Canada signed a trade pact aimed at $50 billion in bilateral trade by 2030, with Canada pledging to promote over $100 billion in foreign direct investment in India over 15 years."
-      },
-      {
-        "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-        "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-        "source": "TechCrunch",
-        "published": "2026-12-13T17:05:00.000Z",
-        "topic": "business",
-        "why": "Rivian will roll out its hands-off Point to Point driver-assistance feature to early-access customers next week, with a wider release planned for mid-2027 as it bets on an AI-first strategy."
-      },
-      {
-        "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
-        "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
-        "source": "The Register",
-        "published": "2026-12-12T08:33:00.000Z",
-        "topic": "software",
-        "why": "Linux 7.4 replaces Android's C Binder driver with a Rust version, a sign Rust is now trusted in code running on billions of devices after Binder's history of vulnerabilities."
-      },
-      {
-        "title": "Voyager 1 resumes talking to engineers after a computer reset",
-        "url": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
-        "source": "The Register",
-        "published": "2026-12-13T08:33:00.000Z",
-        "topic": "science",
-        "why": "NASA's Voyager 1 resumed sending engineering data after engineers reset its Flight Data System computer and fixed misconfigured settings; it is not yet returning science data."
-      },
-      {
-        "title": "Delhi’s busiest traffic corridors categorised to cut waiting time by up to 20% under ITMS",
-        "url": "https://www.thehindu.com/news/cities/Delhi/delhis-busiest-traffic-corridors-categorised-to-cut-waiting-time-by-up-to-20-under-itms/article71807812.ece",
-        "source": "The Hindu",
-        "published": "2026-12-13T02:02:37.000Z",
-        "topic": "software",
-        "why": "Delhi Police plan an intelligent traffic management system across 42 corridors covering about 80% of the capital's most congested routes, targeting 12-15% faster speeds and 15-17% shorter waits."
+        "why": "Jio Financial Services said a cyber incident hit a vendor system used by its Jio Payments Bank unit, shut down within 32 minutes with no material impact."
       }
     ]
   },
   "ideaDays": {
-    "2026-11-20": [
-      {
-        "title": "BlurBefore",
-        "problem": "Parents, schools, and club organizers need to remove bystanders' faces from photos and videos before posting, but manual blurring is slow and most tools upload the media.",
-        "firstBuild": "An app that imports a photo or short clip, detects faces on-device, lets the user tap faces to blur or track them across frames, and exports a redacted copy.",
-        "mobileFit": "The media is captured and shared on the phone, and on-device processing keeps children's faces from leaving the device.",
-        "validation": "Ask school event organizers and team parents how they currently handle consent and face blurring, and whether they would use an on-device tool at the event.",
-        "evidence": [
-          {
-            "title": "nataphong-lab/Open-Source-Face-Recognition-Ultimate",
-            "url": "https://github.com/nataphong-lab/Open-Source-Face-Recognition-Ultimate",
-            "source": "GitHub"
-          }
-        ]
-      },
-      {
-        "title": "ClipCapture",
-        "problem": "Coaches, podcasters, and event speakers record long talks but need several vertical captioned clips, and moving footage to a desktop editor breaks the flow.",
-        "firstBuild": "Record or import a long talk, transcribe it, pick three high-signal moments, and export 9:16 clips with captions and a hook to the share sheet.",
-        "mobileFit": "The phone is already the camera and microphone at the event, so capture, cutting, and posting can happen on one device.",
-        "validation": "Ask podcasters and coaches how many clips they publish per episode and whether they would cut them on the phone immediately after recording.",
-        "evidence": [
-          {
-            "title": "Bodila51/gtavi-claudecode",
-            "url": "https://github.com/Bodila51/gtavi-claudecode",
-            "source": "GitHub"
-          },
-          {
-            "title": "iamajmeena/neonclipping",
-            "url": "https://github.com/iamajmeena/neonclipping",
-            "source": "GitHub"
-          }
-        ]
-      },
-      {
-        "title": "AgentApproval",
-        "problem": "Computer-use AI agents can click through accounts and apps on a person's behalf, and account mix-ups can expose private data before anyone notices.",
-        "firstBuild": "A companion app with a webhook approval inbox: each consequential agent action sends a screenshot and summary, and the user approves or denies with biometrics, leaving an audit log.",
-        "mobileFit": "The phone is the natural second factor for consent, giving a fast approve-or-deny decision away from the desktop.",
-        "validation": "Ask people already using computer-use agents whether they want per-action approval or only an after-the-fact undo and audit trail.",
-        "evidence": [
-          {
-            "title": "Google gives Gemini the ability to use your Mac for you",
-            "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-            "source": "TechCrunch"
-          },
-          {
-            "title": "Meta’s AI agent Muse is mixing up conversations and exposing private data, report says",
-            "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-            "source": "TechCrunch"
-          }
-        ]
-      },
-      {
-        "title": "UpstreamWatch",
-        "problem": "Builds and sites break when a critical open-source repository, package, or domain suddenly disappears, and teams usually find out only when something fails.",
-        "firstBuild": "A watchlist for repos, packages, and domains that checks daily, stores a last-known snapshot, and sends a push alert when a source goes missing or changes ownership.",
-        "mobileFit": "Push alerts reach the on-call maintainer immediately, and the app can show the last-known snapshot and a one-tap archive request.",
-        "validation": "Ask maintainers and small dev teams which upstream sources they depend on and what they would do in the first hour after one vanished.",
-        "evidence": [
-          {
-            "title": "Microsoft's ONNX Runtime has disappeared from GitHub",
-            "url": "https://news.ycombinator.com/item?id=50539610",
-            "source": "Hacker News"
-          },
-          {
-            "title": "Codeberg seems to have vanished from DNS",
-            "url": "https://news.ycombinator.com/item?id=50542948",
-            "source": "Ask HN"
-          }
-        ]
-      }
-    ],
-    "2026-11-21": [
-      {
-        "title": "SiteFilter",
-        "problem": "Land and property buyers can't express exclusion rules like \"houses more than 1 km from a sewage works and 200 m from a rail line\" in Google Maps or OSM apps, so they screen parcels by driving around and eyeballing distances.",
-        "firstBuild": "An offline county-level OSM extract with a deterministic, non-LLM query parser that turns typed distance rules into filtered map pins, saved shortlists, and per-pin distance readouts.",
-        "mobileFit": "Screening happens standing on or beside a parcel, often with no signal, where GPS plus an offline map is the entire workflow.",
-        "validation": "Ask rural land buyers and small developers whether they would pre-filter parcels on a phone before driving out, and which five exclusion rules they would use first.",
-        "evidence": [
-          {
-            "title": "Fast deterministic natural language search for OpenStreetMap data",
-            "url": "https://news.ycombinator.com/item?id=50561199",
-            "source": "Hacker News"
-          }
-        ]
-      },
-      {
-        "title": "ShootMatch",
-        "problem": "Event and wedding photographers shoot thousands of frames and guests wait days to find their own photos, while cloud face-matching services are ruled out by schools and venues on biometric-privacy grounds.",
-        "firstBuild": "A photographer-side app that indexes one shoot's faces on-device plus a QR-code guest page that returns only that guest's matched photos, with explicit consent prompts and no upload of embeddings or images.",
-        "mobileFit": "Indexing and handoff run on a tablet or phone at the event, so local processing enables same-day delivery without sending biometrics anywhere.",
-        "validation": "Ask wedding and school-event photographers whether same-day on-device delivery to guests would change their package pricing or clear a privacy objection that currently blocks cloud face search.",
-        "evidence": [
-          {
-            "title": "nataphong-lab/Open-Source-Face-Recognition-Ultimate",
-            "url": "https://github.com/nataphong-lab/Open-Source-Face-Recognition-Ultimate",
-            "source": "GitHub"
-          }
-        ]
-      },
-      {
-        "title": "PatchProof",
-        "problem": "After a rushed patch wave, small IT shops and MSP techs confirm that services still work using camera-roll photos and scattered notes, leaving no consistent evidence of what was checked or when.",
-        "firstBuild": "An asset-QR app with per-service check templates (version-string photo, port probe, login-page capture), offline queueing, and a timestamped PDF sign-off per patch window.",
-        "mobileFit": "Verification happens at the rack and in the server room, where the phone camera, QR scanning, and offline capture are the only tools on hand.",
-        "validation": "Ask three small MSPs whether they would replace their photos-plus-notes patch sign-off with a QR check-template app, and what evidence their clients actually ask to see.",
-        "evidence": [
-          {
-            "title": "Possible theory of why things are breaking",
-            "url": "https://news.ycombinator.com/item?id=50538010",
-            "source": "Ask HN"
-          },
-          {
-            "title": "OpenSSL: Buffer overflow in EVP_EncodeBlock() (CVE-2026-121481, CVSS 9.8)",
-            "url": "https://news.ycombinator.com/item?id=50569226",
-            "source": "Hacker News"
-          }
-        ]
-      },
-      {
-        "title": "ThreadDigest",
-        "problem": "Novelists collect scene ideas and character notes in scattered voice memos and phone notes, then lose track of which characters and plot threads they left unresolved across drafts.",
-        "firstBuild": "A dictation-first app that transcribes voice notes on-device, extracts named characters and open threads, and shows a weekly \"still hanging\" digest, with no generated prose.",
-        "mobileFit": "Writers think out loud on walks and commutes, so capture and review belong on the phone at the moment ideas appear rather than at a desk.",
-        "validation": "Ask novelists mid-draft whether they would dictate scene notes and act on a weekly unresolved-thread digest, or whether that duplicates the notes app they already use.",
-        "evidence": [
-          {
-            "title": "Foolscap – a writing app that reads your book and never writes for you",
-            "url": "https://news.ycombinator.com/item?id=50559749",
-            "source": "Hacker News"
-          }
-        ]
-      }
-    ],
-    "2026-11-22": [
-      {
-        "title": "Wayword",
-        "problem": "Map apps make multi-condition searches like \"quiet campsite within 2 km of a train but away from major roads\" nearly impossible, and the workarounds need a signal exactly where people lack one.",
-        "firstBuild": "Ship an offline POI index for one region plus a deterministic parser for five filters (category, within/away-from, distance, open-now, max-price) that returns results in airplane mode.",
-        "mobileFit": "These searches happen while walking, riding, or parked in a dead zone, so GPS plus a pre-downloaded index is the natural interface.",
-        "validation": "Ask hikers and van travelers to name the last three map searches they gave up on, and whether they would pre-download a region to run them offline.",
-        "evidence": [
-          {
-            "title": "Fast deterministic natural language search for OpenStreetMap data",
-            "url": "https://news.ycombinator.com/item?id=50561199",
-            "source": "Hacker News"
-          }
-        ]
-      },
-      {
-        "title": "DoorMatch",
-        "problem": "Small home-service and childcare operators cannot confirm the right person actually arrived, while cloud face-matching services make them uneasy about biometric uploads.",
-        "firstBuild": "A two-phone check where the worker records a liveness selfie, the client scans a QR to compare it on-device against the scheduled worker's enrollment, and only a pass/fail receipt leaves the device.",
-        "mobileFit": "The check happens at a doorstep with two cameras present, where phones are the only hardware the parties already carry.",
-        "validation": "Ask agency owners whether wrong-person arrivals or impersonation have actually cost them money, and what proof they accept today.",
-        "evidence": [
-          {
-            "title": "nataphong-lab/Open-Source-Face-Recognition-Ultimate",
-            "url": "https://github.com/nataphong-lab/Open-Source-Face-Recognition-Ultimate",
-            "source": "GitHub"
-          }
-        ]
-      },
-      {
-        "title": "SpinSheet",
-        "problem": "Pixel artists draw four orthographic views but turning them into a rotatable sprite still means manually carving a volume and slicing layers.",
-        "firstBuild": "Import or photograph a four-view sheet, auto-align and carve the volume, then export a turntable GIF and per-frame PNGs at 32-48 slices.",
-        "mobileFit": "Source art usually lives in a sketchbook or on a tablet, so camera capture, Pencil touch-up, and the share sheet cover the whole loop.",
-        "validation": "Ask pixel artists whether they would trust automatic carving or need per-slice editing before exporting to a game engine.",
-        "evidence": [
-          {
-            "title": "danielwh2/sprite-stacking",
-            "url": "https://github.com/danielwh2/sprite-stacking",
-            "source": "GitHub"
-          }
-        ]
-      },
-      {
-        "title": "GroupQuote",
-        "problem": "Small restaurants rebuild group-booking quotes by hand from DMs and emails, losing hours and letting provisional holds lapse.",
-        "firstBuild": "Paste an enquiry or screenshot, extract party size, date, and budget, then generate an editable one-page proposal with menu, per-head price, deposit, and hold deadline ready to share.",
-        "mobileFit": "Owners answer enquiries between services on their phones, so capture and send must work from the share sheet without opening a laptop.",
-        "validation": "Ask ten independent restaurants to show their last group enquiry and time how long the quote actually took to produce.",
-        "evidence": [
-          {
-            "title": "heep-ai/restaurant-ai-skills",
-            "url": "https://github.com/heep-ai/restaurant-ai-skills",
-            "source": "GitHub"
-          }
-        ]
-      }
-    ],
-    "2026-11-23": [
-      {
-        "title": "NetBlame",
-        "problem": "When home or small-office internet breaks, people can't tell whether the fault is DNS, a captive portal, a VPN, MTU, or the ISP, so they reboot blindly and open support tickets with no evidence.",
-        "firstBuild": "A one-tap probe sequence that tests DNS, captive portal, TCP/TLS, throughput, and MTU, then names the likely culprit and exports a shareable report.",
-        "mobileFit": "The phone is usually the device that lost connectivity, can compare Wi-Fi against cellular, and can hand the report to a support agent from the same screen.",
-        "validation": "Ask ten people who recently had an outage what evidence they gave their ISP and whether a one-tap verdict would have changed their next step.",
-        "evidence": [
-          {
-            "title": "PcapAnalyzer – self-hosted pcap analyzer with 27 problem detectors",
-            "url": "https://news.ycombinator.com/item?id=50594132",
-            "source": "Hacker News"
-          }
-        ]
-      },
-      {
-        "title": "CanaryPrompt",
-        "problem": "Prompts and documents sent to third-party model providers can be retained and the URLs inside them fetched days later by unknown parties, leaving users with no signal that a leak happened.",
-        "firstBuild": "Mint unique canary URLs, insert them through the share sheet, and push an alert with time, referrer, and geography the moment one is fetched.",
-        "mobileFit": "Push notifications deliver the leak signal wherever you are, and the share sheet lets you plant a canary in any chat or prompt field in two taps.",
-        "validation": "Ask teams that paste internal links into chatbots whether they would plant a canary and what action an alert arriving three days later should trigger.",
-        "evidence": [
-          {
-            "title": "Tell HN: OpenRouter prompts to Minimax may have been read",
-            "url": "https://news.ycombinator.com/item?id=50585962",
-            "source": "Ask HN"
-          }
-        ]
-      },
-      {
-        "title": "ModelFit",
-        "problem": "People downloading local models cannot predict whether a given quantization will fit their phone's memory or stay fast before spending gigabytes on it.",
-        "firstBuild": "A benchmark that downloads two or three small quantized models, runs fixed prompts, and reports peak memory, tokens per second, and thermal throttling as a shareable card.",
-        "mobileFit": "Memory ceilings and thermal throttling are device-specific, so the measurement has to run on the phone itself, ideally while charging.",
-        "validation": "Ask local-model users which download last failed to fit or ran too slowly and whether a pre-download fit and speed estimate would have changed their choice.",
-        "evidence": [
-          {
-            "title": "Inkling-2-Mini in 5.4 GB Memory",
-            "url": "https://news.ycombinator.com/item?id=50591853",
-            "source": "Hacker News"
-          }
-        ]
-      },
-      {
-        "title": "DeadlineVault",
-        "problem": "Immigration filings depend on hard deadlines and exact document sets, yet applicants track them across email, PDFs, and spreadsheets, where a missed date can end a case.",
-        "firstBuild": "Pick a visa type, generate a dated checklist, scan documents into a per-case vault, and send reminders for filing windows and document expiry.",
-        "mobileFit": "The phone camera is the scanner, and push reminders plus a shareable case folder keep applicants and attorneys in sync without email chains.",
-        "validation": "Ask people with a pending petition where their deadlines and document checklist currently live and whether they would trust an app to remind them.",
-        "evidence": [
-          {
-            "title": "I'm Peter Roberts, immigration attorney who does work for YC and startups. AMA",
-            "url": "https://news.ycombinator.com/item?id=50577613",
-            "source": "Ask HN"
-          }
-        ]
-      }
-    ],
-    "2026-11-24": [
-      {
-        "title": "WakeCraft",
-        "problem": "Self-hosted game servers that sleep when idle leave the next player staring at a failed connection for half a minute with no way to tell \"waking\" from \"down\" or to alert friends when it is ready.",
-        "firstBuild": "Store a server address and wake hook, poll its status, show waking/ready/online players, and send a push notification when the server is joinable.",
-        "mobileFit": "The phone can trigger the wake before the user reaches a laptop and deliver the \"ready to join\" push wherever they are.",
-        "validation": "Ask server owners whether they currently text friends \"server's up\" and would install a companion app to replace that manual ping.",
-        "evidence": [
-          {
-            "title": "sshkeda/minecraft-server-on-orange-cloud",
-            "url": "https://github.com/sshkeda/minecraft-server-on-orange-cloud",
-            "source": "GitHub"
-          }
-        ]
-      },
-      {
-        "title": "Landed",
-        "problem": "Freelancers and small businesses send invoices and quotes from their phones and only learn an email was spam-filtered or dropped when the client says it never arrived and payment is late.",
-        "firstBuild": "Enter a sending domain to check SPF/DKIM/DMARC, send a test message to seed inboxes, show inbox/spam/missing placement, and add a 48-hour \"no reply, verify delivery\" reminder.",
-        "mobileFit": "Invoices are usually sent from the phone in the field, so the pre-send check and follow-up nudge belong in the same place.",
-        "validation": "Ask freelancers whether a client has ever said \"I never got that email\" about an invoice and whether they would run a pre-send check.",
-        "evidence": [
-          {
-            "title": "Microsoft mega outage: Report reveals testing gaps and emails that never arrived",
-            "url": "https://www.theregister.com/saas/2026/11/23/microsoft-mega-outage-report-reveals-testing-gaps-and-emails-that-never-arrived/5311656",
-            "source": "The Register"
-          }
-        ]
-      },
-      {
-        "title": "RatingClock",
-        "problem": "Gig drivers' ratings mix trips from years ago with this week's, so a stale one-star can hide a new problem or hold a driver below a threshold with no per-trip visibility.",
-        "firstBuild": "One-tap logging of rating snapshots after each shift, a recency-weighted 30/90/365-day score, and a shareable trend summary showing which recent period moved the number.",
-        "mobileFit": "Drivers already check their rating between trips, so a home-screen widget and post-shift prompt make logging a few seconds of work.",
-        "validation": "Ask drivers whether they would log rating changes after shifts to find out which recent trips hurt them.",
-        "evidence": [
-          {
-            "title": "Ask HN: Should Uber Ratings Decay over Time?",
-            "url": "https://news.ycombinator.com/item?id=50583294",
-            "source": "Ask HN"
-          }
-        ]
-      },
-      {
-        "title": "TapAlarm",
-        "problem": "Phone alarms and notifications depend on sound or one generic buzz, so Deaf, hard-of-hearing, and sound-sensitive people can miss or sleep through urgent alerts.",
-        "firstBuild": "A composer for distinguishable haptic patterns (escalating, repeated, per-contact) attached to alarms and notifications, with repeat-until-acknowledged behavior.",
-        "mobileFit": "The phone's vibration motor travels with the user and can signal silently at night, in meetings, or in loud places.",
-        "validation": "Ask Deaf and hard-of-hearing users to try three patterns and report which they can recognize and wake to without sound.",
-        "evidence": [
-          {
-            "title": "os6/nospeaker",
-            "url": "https://github.com/os6/nospeaker",
-            "source": "GitHub"
-          }
-        ]
-      }
-    ],
-    "2026-11-25": [
-      {
-        "title": "ForkFlood",
-        "problem": "Fast-moving compatibility-layer projects spawn duplicate forks and a flood of near-identical pull requests, so contributors land on abandoned copies and maintainers cannot tell which patch is canonical.",
-        "firstBuild": "A GitHub App plus mobile inbox that clusters open PRs and repos by patch similarity, then lets a maintainer swipe to close duplicates, mark a canonical fork, and push a one-line redirect comment.",
-        "mobileFit": "Maintainers triage bursts of incoming PRs from a phone with push alerts and swipe actions instead of opening a laptop for every duplicate.",
-        "validation": "Ask maintainers of the Leonida and XCL forks how many duplicate PRs or forks they close in a typical week and how they currently decide which fork to point contributors to.",
-        "evidence": [
-          {
-            "title": "GTA 6 Xbox executable released early by cyberleek",
-            "url": "https://news.ycombinator.com/item?id=50612686",
-            "source": "Hacker News"
-          },
-          {
-            "title": "ProjectLeonidaL/leonida",
-            "url": "https://github.com/ProjectLeonidaL/leonida",
-            "source": "GitHub"
-          }
-        ]
-      },
-      {
-        "title": "NegativeProof",
-        "problem": "Photographers' own editing tools can silently write AI-generated provenance metadata into files, which then follows an image to clients and undermines claims that the photo is authentic.",
-        "firstBuild": "An on-device camera-roll scan that flags images carrying IPTC trainedAlgorithmicMedia flags or C2PA generative manifests, shows exactly which fields are set, and warns in the share sheet before the file is sent.",
-        "mobileFit": "The delivered files originate in the phone's camera roll and leave through the share sheet, so the check belongs at that point rather than in desktop editing software.",
-        "validation": "Ask freelance photographers whether a client or editor has ever questioned an image's authenticity, and whether they know which files in their current delivery carry AI-related metadata.",
-        "evidence": [
-          {
-            "title": "The New York Times warns photographers not to update Photoshop over AI features",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-            "source": "The Verge"
-          }
-        ]
-      },
-      {
-        "title": "HeldBy",
-        "problem": "People cannot enumerate which services hold their passport number, phone, or travel history until a breach notice arrives, and the deletion requests that would reduce exposure are tedious to produce.",
-        "firstBuild": "A local encrypted list of vendors and the data categories each one holds, built by scanning documents with the camera, with per-vendor retention reminders and generated deletion-request emails.",
-        "mobileFit": "Passports, contracts, and account emails are photographed and acted on from the phone, and the vault plus reminders work without depending on any single login provider.",
-        "validation": "Ask prospective users to name three services that currently store their passport number and to describe what they did the last time they received a breach notification.",
-        "evidence": [
-          {
-            "title": "Ask HN: Everything will get breached. How do you limit the blast radius?",
-            "url": "https://news.ycombinator.com/item?id=50626772",
-            "source": "Ask HN"
-          },
-          {
-            "title": "Why are so many services using email magic links for login?",
-            "url": "https://news.ycombinator.com/item?id=50625996",
-            "source": "Ask HN"
-          }
-        ]
-      },
-      {
-        "title": "SessionSeal",
-        "problem": "Independent musicians now share release slots with a flood of fully synthetic tracks, but they have no lightweight way to show that a recording came from a human performance.",
-        "firstBuild": "An app that records short performance or session clips at creation time, hashes and timestamps them locally, and attaches a verifiable provenance bundle to a release page.",
-        "mobileFit": "Phones are already where artists capture voice memos, demos, and behind-the-scenes clips, so sealing happens during creation instead of as an afterthought on a desktop.",
-        "validation": "Ask independent artists and small labels whether distributors, playlist curators, or listeners have asked them for any proof of human authorship, and what evidence they could produce today.",
-        "evidence": [
-          {
-            "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-            "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-            "source": "TechCrunch"
-          }
-        ]
-      }
-    ],
-    "2026-11-26": [
-      {
-        "title": "SendSize",
-        "problem": "People can't send or upload phone videos and HEIC photos because of format and size limits, and cloud converters require uploading private media first.",
-        "firstBuild": "A share-sheet app that converts HEIC to JPG and compresses video to a target size using saved presets, entirely on-device.",
-        "mobileFit": "The files are created on the phone and the share sheet is exactly where sending fails, so conversion must happen before the file leaves the device.",
-        "validation": "Ask people who regularly hit messaging or upload size limits whether a one-tap size-target preset would replace their current workaround.",
-        "evidence": [
-          {
-            "title": "zero5122/offline-file-converter-windows",
-            "url": "https://github.com/zero5122/offline-file-converter-windows",
-            "source": "GitHub"
-          },
-          {
-            "title": "kai415-debug/ffmpeg-video-audio-converter",
-            "url": "https://github.com/kai415-debug/ffmpeg-video-audio-converter",
-            "source": "GitHub"
-          }
-        ]
-      },
-      {
-        "title": "ExposureLedger",
-        "problem": "People learn their passport number, phone, or address was exposed in a breach but have no record of which vendors hold which identifiers or what follow-up is still owed.",
-        "firstBuild": "An encrypted local inventory of identifiers per vendor plus a breach-notice scanner that turns a letter or email into a dated action checklist.",
-        "mobileFit": "Breach notices arrive by email and mail on the phone, and the follow-up steps like freezing, rotating, and notifying happen while mobile.",
-        "validation": "Ask people who received a breach notice in the past year whether they could list which other vendors hold the same exposed identifier.",
-        "evidence": [
-          {
-            "title": "Ask HN: Everything will get breached. How do you limit the blast radius?",
-            "url": "https://news.ycombinator.com/item?id=50626772",
-            "source": "Ask HN"
-          },
-          {
-            "title": "US Treasury financial crimes unit becomes latest fed breach victim",
-            "url": "https://www.theregister.com/security/2026/11/25/us-treasury-financial-crimes-unit-becomes-latest-fed-breach-victim/5312165",
-            "source": "The Register"
-          }
-        ]
-      },
-      {
-        "title": "RequestRelay",
-        "problem": "Journalists and citizens filing public records requests lose track of statutory response deadlines and appeal windows as agencies delay or deny more requests.",
-        "firstBuild": "An app that photographs acknowledgment and denial letters, extracts the agency and date, then creates deadline reminders with a prefilled appeal template.",
-        "mobileFit": "Letters and emails are captured and acted on from the phone, and deadline alerts need to reach the requester wherever they are.",
-        "validation": "Ask reporters who file records requests how they currently track deadlines and whether missed appeal windows are a real loss.",
-        "evidence": [
-          {
-            "title": "AI is straining America’s open records systems",
-            "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-            "source": "MIT Technology Review"
-          }
-        ]
-      },
-      {
-        "title": "EvenOut",
-        "problem": "Podcast and audiobook listeners constantly adjust volume because episodes, ads, and chapters are mastered at different loudness levels.",
-        "firstBuild": "A local audiobook and podcast-file player that normalizes loudness per file, remembers per-show gain, and saves playback position.",
-        "mobileFit": "Listening is a phone-first background, Bluetooth, and CarPlay workflow where the OS offers no per-app loudness control.",
-        "validation": "Ask daily listeners to log every volume adjustment during a week of commuting and say whether remembered per-show gain would stop it.",
-        "evidence": [
-          {
-            "title": "Windows Loudness Equalization, reverse-engineered and ported to PipeWire",
-            "url": "https://news.ycombinator.com/item?id=50641171",
-            "source": "Hacker News"
-          }
-        ]
-      }
-    ],
-    "2026-11-27": [
-      {
-        "title": "SoundSticker",
-        "problem": "Making a sticker that plays sound means moving the clip to a desktop app or Chrome extension, because in-browser downloads from sound libraries are blocked, so the photo and audio already on your phone never become a sticker.",
-        "firstBuild": "A phone app that pairs a photo or GIF with a recorded or trimmed 5-second clip, renders a sound-capable video sticker locally, and shares it straight into a chat.",
-        "mobileFit": "The audio is captured, trimmed and previewed on the phone, and the finished sticker goes into the conversation through the share sheet with no desktop round trip.",
-        "validation": "Ask people who already send stickers whether the link-download/CORS step is what actually stops them, and which chat app they would want supported first.",
-        "evidence": [
-          {
-            "title": "SilverFeit/StikSound",
-            "url": "https://github.com/SilverFeit/StikSound",
-            "source": "GitHub"
-          }
-        ]
-      },
-      {
-        "title": "DiskShelf",
-        "problem": "After years of drive upgrades, files are scattered across dozens of unlabeled external disks, SD cards and burned discs, so finding which one holds a folder means plugging each in.",
-        "firstBuild": "A small indexer that writes a filename manifest per volume plus a phone app that scans a QR label stuck on each disk and searches those manifests offline.",
-        "mobileFit": "You are standing at a shelf of drives with no computer on, and a camera scan of the label answers \"which disk has this?\" instantly from cached indexes.",
-        "validation": "Ask owners of 10+ old drives whether they would label and scan every disk, or only index the handful they still plug in.",
-        "evidence": [
-          {
-            "title": "Rchive – Every drive I've owned since the 90s, searchable in one window",
-            "url": "https://news.ycombinator.com/item?id=50624684",
-            "source": "Hacker News"
-          }
-        ]
-      },
-      {
-        "title": "LoudLog",
-        "problem": "Viewers cannot tell whether a blaring ad, a too-quiet dialogue scene or a hidden system compressor is responsible for the volume swings, and have no measurement to argue with.",
-        "firstBuild": "An app that logs room loudness from the phone mic through a show, marks the spikes with timestamps, and exports a loudness-versus-time chart per channel or service.",
-        "mobileFit": "The phone is already the microphone sitting in the room, can keep logging while the TV plays, and can hand the finished chart to whoever you complain to.",
-        "validation": "Ask night-time viewers whether they would press record before a show and later send the chart somewhere, or whether they only want the TV to stop jumping in volume.",
-        "evidence": [
-          {
-            "title": "Windows Loudness Equalization, reverse-engineered and ported to PipeWire",
-            "url": "https://news.ycombinator.com/item?id=50641171",
-            "source": "Hacker News"
-          }
-        ]
-      },
-      {
-        "title": "CompanionHours",
-        "problem": "Children as young as ten use AI companion apps that no country specifically regulates, and parents have no view of how much time or what kind of attachment is building.",
-        "firstBuild": "An Android app using usage-access that reports weekly minutes in a maintained list of companion apps to a parent, with a conversation-starter card instead of a block screen.",
-        "mobileFit": "Usage and notification data only exist on the child's phone, so a phone-side agent measures them and pushes a short weekly digest to the parent's phone.",
-        "validation": "Ask parents whether they would install a time-reporting app on a child's phone at all, or whether they would only accept something that blocks those apps outright.",
-        "evidence": [
-          {
-            "title": "How foreign AI romance apps are reshaping youth intimacy in Africa",
-            "url": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-            "source": "Rest of World"
-          }
-        ]
-      }
-    ],
-    "2026-11-28": [
-      {
-        "title": "PiPulse",
-        "problem": "People running self-hosted services on Raspberry Pi or DietPi often discover an outage only when they need the service, because checks live on a desktop dashboard they are not near.",
-        "firstBuild": "Ship a tiny paired agent plus an iOS/Android app that runs HTTP and TCP checks on five services, sends push alerts, and opens a per-service recovery checklist.",
-        "mobileFit": "Push alerts, widgets, and one-tap access to service admin pages let owners respond from anywhere instead of waiting to reach a laptop.",
-        "validation": "Ask DietPi and self-hosted users how they currently learn about outages and whether they would install a phone-paired monitoring agent.",
-        "evidence": [
-          {
-            "title": "DietPi released a new version v10.9",
-            "url": "https://news.ycombinator.com/item?id=50658963",
-            "source": "Ask HN"
-          }
-        ]
-      },
-      {
-        "title": "ControlCheck",
-        "problem": "Parents set teen social-media protections once, but platform defaults and app updates silently change what is enabled, leaving families without a reliable record.",
-        "firstBuild": "Build a guided audit for X's teen protected-mode settings that captures screenshots, tracks several accounts, and reminds parents to re-audit after app updates.",
-        "mobileFit": "The settings live on the teen's phone, so screenshot capture and the audit checklist belong on a phone rather than a desktop.",
-        "validation": "Ask parents of 13-to-17-year-olds whether they have rechecked platform settings after an update and would use a recurring audit with reminders.",
-        "evidence": [
-          {
-            "title": "X finally gets parental controls after 20 years",
-            "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-            "source": "TechCrunch"
-          }
-        ]
-      },
-      {
-        "title": "AgentSentry",
-        "problem": "Small businesses and managed service providers using AI agents have no practiced runbook for revoking credentials, preserving logs, and notifying customers when an agent-driven intrusion is suspected.",
-        "firstBuild": "Create an incident checklist with timers, evidence capture for screenshots and logs, deep links to revoke common API tokens, and an exportable incident timeline.",
-        "mobileFit": "On-call responders are alerted away from their desks and need to start containment before they can reach a laptop.",
-        "validation": "Ask MSPs and operations leads whether they have an AI-agent-specific incident playbook and would run it from a phone during an alert.",
-        "evidence": [
-          {
-            "title": "AI agents used in five cyber attacks in Switzerland, government says",
-            "url": "https://www.thehindu.com/sci-tech/technology/ai-agents-used-in-five-cyber-attacks-in-switzerland-government-says/article71749266.ece",
-            "source": "The Hindu"
-          }
-        ]
-      },
-      {
-        "title": "SlideCards",
-        "problem": "Students photograph lecture slides and whiteboards but rarely turn them into review material because mobile card editors fight the keyboard and make editing tedious.",
-        "firstBuild": "Build a local-first app that imports photos, OCRs slides into candidate question-and-answer cards, provides a keyboard-safe editor, and schedules a daily review queue.",
-        "mobileFit": "Capture happens in class with the camera, and review happens in spare minutes, making notifications and offline use essential.",
-        "validation": "Ask university students who photograph slides whether they ever review those photos and what specifically stops them from making cards.",
-        "evidence": [
-          {
-            "title": "Olumino, a Markdown notes and spaced repetition app",
-            "url": "https://news.ycombinator.com/item?id=50651099",
-            "source": "Hacker News"
-          }
-        ]
-      }
-    ],
-    "2026-11-29": [
-      {
-        "title": "StepLock",
-        "problem": "Algebra learners practice by writing wrong steps by hand, which drills errors instead of teaching which transformations are legal.",
-        "firstBuild": "A touch canvas where terms and exponents snap only into legal positions, with ten guided sets and an error log that shows which rules you keep breaking.",
-        "mobileFit": "Snap targets turn finger dragging into a precise interaction, and short offline drills fit phone sessions.",
-        "validation": "Ask ten algebra learners to solve three equations by hand and by dragging, then ask which method made the rules clearer and whether they would practice this way.",
-        "evidence": [
-          {
-            "title": "DragDropMath – Learn math by feel",
-            "url": "https://news.ycombinator.com/item?id=50669673",
-            "source": "Hacker News"
-          }
-        ]
-      },
-      {
-        "title": "BounceRoom",
-        "problem": "Friends and coworkers lack a lightweight live game they can start in seconds without accounts or friend-list setup.",
-        "firstBuild": "One deterministic ball drop per round, a two-sided play-money market, a practice round, room codes for private groups, and ten rounds per session.",
-        "mobileFit": "Push alerts for round start, landing haptics, and thumb-sized trade buttons make it a live couch or office game.",
-        "validation": "After a ten-round private room with eight coworkers, ask each whether they would join a daily league next week and what would stop them.",
-        "evidence": [
-          {
-            "title": "bouncemarket – a live prediction market game for a bouncing ball",
-            "url": "https://news.ycombinator.com/item?id=50667726",
-            "source": "Hacker News"
-          }
-        ]
-      },
-      {
-        "title": "PiDeck",
-        "problem": "Headless DietPi and Raspberry Pi services are managed through console menus or SSH, so checking or restarting one while away is slow.",
-        "firstBuild": "Pair one DietPi box with a token, show its services and health, restart a failed service, and push an alert when one drops.",
-        "mobileFit": "Push alerts, a status widget, and one-tap restarts are native phone jobs that browser SSH handles badly.",
-        "validation": "Ask ten DietPi or Raspberry Pi self-hosters how they check services remotely and whether they would install an app to avoid SSH.",
-        "evidence": [
-          {
-            "title": "DietPi released a new version v10.9",
-            "url": "https://news.ycombinator.com/item?id=50658963",
-            "source": "Ask HN"
-          }
-        ]
-      },
-      {
-        "title": "PageStack",
-        "problem": "People who must submit scanned documents by phone need to merge, split, reorder, and rotate pages, and the available phone workflows make those basics awkward.",
-        "firstBuild": "Scan or import pages, drag thumbnails to reorder, merge, and export offline; add split and rotate after the core flow is validated.",
-        "mobileFit": "The camera, touch reordering, and share sheet let someone assemble a document at the moment it is requested.",
-        "validation": "Ask ten people who recently submitted a document from their phone which app they used and which step forced them to a desktop.",
-        "evidence": [
-          {
-            "title": "quartzdev666/windows-pdf-editor",
-            "url": "https://github.com/quartzdev666/windows-pdf-editor",
-            "source": "GitHub"
-          }
-        ]
-      }
-    ],
-    "2026-11-30": [
-      {
-        "title": "KeepWorth",
-        "problem": "With smartphone prices up about 17% in a year, budget buyers are repairing instead of replacing, yet they reach the repair counter with no local price context for a failing battery or screen.",
-        "firstBuild": "One screen that reads battery health, photographs the damage, compares nearby repair quotes with resale comps, and outputs a keep/repair/replace call plus a recheck date.",
-        "mobileFit": "Battery APIs, the camera, and the in-person repair-shop conversation make the phone the natural place to make and share this decision.",
-        "validation": "Ask ten people with phones older than two years what they did at their last repair decision and which inputs (repair quote, resale value, battery health) would have changed it.",
-        "evidence": [
-          {
-            "title": "Smartphone prices surged around 17% in last 12 months, laptops and tablets rose 13.5% and 13.3%",
-            "url": "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece",
-            "source": "The Hindu"
-          }
-        ]
-      },
-      {
-        "title": "ProofPocket",
-        "problem": "When a benefits or pensions portal goes offline, claimants cannot pull up award letters or payment dates exactly when they must prove entitlement.",
-        "firstBuild": "An offline wallet that scans award letters, builds a payment calendar, and exports a one-page proof PDF.",
-        "mobileFit": "Offline storage and the share sheet work at a job centre or on a bad connection when the portal itself is down.",
-        "validation": "Ask benefits and pension claimants whether they keep proof offline today and would trust a phone wallet as the copy they show.",
-        "evidence": [
-          {
-            "title": "Pensions and benefits services still down after 'cyber incident'",
-            "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Technology"
-          }
-        ]
-      },
-      {
-        "title": "PhotoLift",
-        "problem": "Old family photos and phone-scanned documents are low-resolution or noisy, while most upscalers force users to upload private images to a cloud service.",
-        "firstBuild": "An on-device single-photo flow that denoises and 2x-upscales an image with a before/after slider and saves or shares the result.",
-        "mobileFit": "The originals already live in the camera roll, and on-device processing keeps IDs, receipts, and family photos private.",
-        "validation": "Ask people with scanned family photos or document scans whether on-device processing is a must-have and what output quality would make them switch.",
-        "evidence": [
-          {
-            "title": "Red2076-arch/waifu2x-image-upscaler-windows",
-            "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
-            "source": "GitHub"
-          }
-        ]
-      },
-      {
-        "title": "TrialTerms",
-        "problem": "Candidates spend 14+ unpaid hours on take-home assignments and have no timestamped record or agreed terms when the company stalls or ghosts.",
-        "firstBuild": "A pre-start one-page scope-and-time agreement plus a session timer with check-ins that exports a timestamped work log and a payment request.",
-        "mobileFit": "The timer, reminders, and photo capture of the brief live on the phone the candidate already carries, and the log is shareable the moment the process stalls.",
-        "validation": "Ask candidates who have done 10+ hour take-homes whether they would send a paid-work agreement before starting and what would make them comfortable doing so.",
-        "evidence": [
-          {
-            "title": "Ask HN: YC startup not paying for a take-home. What to do?",
-            "url": "https://news.ycombinator.com/item?id=50673800",
-            "source": "Ask HN"
-          }
-        ]
-      }
-    ],
     "2026-12-01": [
       {
         "title": "SimSitter",
@@ -5163,695 +3791,123 @@
           }
         ]
       }
+    ],
+    "2026-12-31": [
+      {
+        "title": "StemLoop",
+        "problem": "Musicians learning a part often cannot isolate or mute individual instruments in a song on a phone, so they practice against a full mix or move to desktop DAW software.",
+        "firstBuild": "An app that imports one song, separates it into vocals, drums, bass, and other stems, and lets users loop a section at reduced speed with mute and solo controls.",
+        "mobileFit": "The phone sits on a music stand or beside an amp, and touch loop controls plus offline playback make practice immediate without a computer.",
+        "validation": "Ask 10 guitar or bass teachers whether they would use a phone-only four-stem looper in lessons and what song length and audio quality they need.",
+        "evidence": [
+          {
+            "title": "Stem Fission, a new music source separation model",
+            "url": "https://news.ycombinator.com/item?id=51094636",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "DoorRelease",
+        "problem": "Drivers and passengers in unfamiliar or power-loss vehicles, especially electronic-latch models, may not know where the manual door release is, delaying escape in a crash.",
+        "firstBuild": "An offline app that scans a VIN or lets users pick year, make, and model, then shows the exact manual door-release location and a one-tap flashlight and emergency-share screen for the top 25 US models.",
+        "mobileFit": "A phone is already in the car, can scan the VIN barcode and light the release, and must work without cellular signal.",
+        "validation": "Ask rideshare drivers and rental-car agents whether they would check an unfamiliar car's manual release before driving and which models to cover first.",
+        "evidence": [
+          {
+            "title": "U.S. regulator expands Tesla door handle probe to 3.7 million vehicles",
+            "url": "https://www.thehindu.com/sci-tech/technology/us-regulator-expands-tesla-door-handle-probe-to-37-million-vehicles/article71871211.ece",
+            "source": "The Hindu"
+          }
+        ]
+      },
+      {
+        "title": "SponsorCheck",
+        "problem": "International job seekers waste time applying to roles where H-1B sponsorship is unclear because job posts mix explicit sponsorship mentions with employer approval history.",
+        "firstBuild": "A share-sheet app that saves a job link, extracts employer and role, cross-checks a bundled USCIS approval snapshot, labels sponsorship as mentioned or history-only with a clear caveat, and reminds users to follow up.",
+        "mobileFit": "Job hunting happens in browsers and messages on the phone, so a share-sheet check keeps sponsorship evidence and follow-up reminders attached to each saved role.",
+        "validation": "Ask 10 international students whether a share-sheet sponsorship check would change which roles they apply to and what caveat they need to trust it.",
+        "evidence": [
+          {
+            "title": "SawellApp/Daily-H1B-Sponsorship-Positions-2027",
+            "url": "https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027",
+            "source": "GitHub"
+          }
+        ]
+      },
+      {
+        "title": "PhotoLift",
+        "problem": "People with old scanned family photos or soft phone screenshots often need enlargement or sharpening, but cloud upscalers require uploading private images and many apps are subscription-heavy.",
+        "firstBuild": "An offline app that imports one photo, upscales it 2x or 4x locally, offers a before-and-after slider, and exports to the camera roll without an account.",
+        "mobileFit": "The photos already live on the phone, and camera-roll import, local processing, and share-sheet export keep private images off external servers.",
+        "validation": "Ask genealogy and photo-scanning groups whether offline processing and a before-and-after check would make them pay and what print size they target.",
+        "evidence": [
+          {
+            "title": "Shadowolattract/Lossless-Scaling-Desktop",
+            "url": "https://github.com/Shadowolattract/Lossless-Scaling-Desktop",
+            "source": "GitHub"
+          }
+        ]
+      }
     ]
   },
   "indiaIndustryDays": {
-    "2026-12-03": [
+    "2026-12-31": [
       {
-        "title": "Paper industry seeks 5% GST, higher import duty as margins come under pressure",
-        "url": "https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+        "title": "Centre sets up panel to review National Mineral Policy",
+        "url": "https://www.thehindu.com/business/Economy/centre-sets-up-panel-to-review-national-mineral-policy/article71872364.ece",
         "source": "The Hindu Business",
-        "published": "2026-12-02T13:09:13.000Z",
+        "published": "2026-12-30T11:23:23.000Z",
         "topic": "policy",
-        "why": "Paper mills want a flat 5% GST and higher import duties, arguing imports have nearly doubled since 2021-22 and the current duty structure locks up working capital."
+        "why": "The Ministry of Mines has set up a nine-member committee to review the 2019 National Mineral Policy and align it with India's present and future mineral needs, with the revised framework still under deliberation."
       },
       {
-        "title": "Accenture, Jio to invest $480 million in 50:50 AI joint venture",
-        "url": "https://www.thehindu.com/business/Industry/accenture-jio-to-invest-480-million-in-5050-ai-joint-venture/article71768926.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-02T11:56:56.000Z",
-        "topic": "innovation",
-        "why": "Accenture and Jio will each commit $240 million to a 50:50 venture building AI-run enterprise operations, targeting telecom, retail and energy customers abroad from 2027."
-      },
-      {
-        "title": "US Under Secy Helberg to visit India to advance Pax Silica, deepen economic ties",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/us-under-secy-helberg-to-visit-india-to-advance-pax-silica-deepen-economic-ties/136371154",
+        "title": "Chinese share in India's 4.9-MT finished steel imports rises 10% in April-October",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/chinese-share-in-indias-4-9-mt-finished-steel-imports-rises-10-in-april-october/137166461",
         "source": "ET Manufacturing",
-        "published": "2026-12-02T11:07:28.000Z",
+        "published": "2026-12-30T10:10:27.000Z",
+        "topic": "manufacturing",
+        "why": "China's share of India's finished steel imports jumped to 31.6% in April-October 2026 from 21.7% a year earlier, as total imports rose 30% to 4.9 MT, pressuring domestic producers."
+      },
+      {
+        "title": "Labour shortage hits MSMEs in Tiruppur and Coimbatore",
+        "url": "https://www.thehindu.com/news/cities/Coimbatore/labour-shortage-hits-msmes-in-tiruppur-and-coimbatore/article71871764.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-30T09:53:37.000Z",
+        "topic": "manufacturing",
+        "why": "Tiruppur garment units and Coimbatore MSMEs face about 30% labour shortage, pushing micro units toward robots and CNC automation as migrant workers delay returning."
+      },
+      {
+        "title": "RoDTEP, RoSCTL export benefits set to expire on December 31, government yet to decide",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/rodtep-rosctl-export-benefits-set-to-expire-on-december-31-government-yet-to-decide/137165784",
+        "source": "ET Manufacturing",
+        "published": "2026-12-30T09:45:03.000Z",
         "topic": "policy",
-        "why": "A US official is visiting to advance Pax Silica, a semiconductors, AI and critical minerals supply-chain initiative launched at India's AI Impact Summit, deepening tech ties."
+        "why": "RoDTEP and RoSCTL export tax-refund schemes expire December 31 with the government undecided on replacements, leaving exporters without forward guidance on incentives."
       },
       {
-        "title": "Nepal seeks greater access to India's supply chains, wants to emerge as manufacturing hub: FM Khanal",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/nepal-seeks-greater-access-to-indias-supply-chains-wants-to-emerge-as-manufacturing-hub-fm-khanal/136366293",
+        "title": "House panel flags India’s ‘absent’ capacity in key solar inputs, calls for new scheme",
+        "url": "https://www.thehindu.com/news/national/the-specific-concern-regarding-the-absence-of-domestic-manufacturing-capacity-in-polysilicon-and-the-limited-capacity-in-ingots-and-wafers-remains-unaddressed-the-panel-stated/article71871727.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-30T07:50:57.000Z",
+        "topic": "manufacturing",
+        "why": "A parliamentary panel flagged India's absent polysilicon capacity and limited ingot and wafer capacity, urging a PLI-style scheme to build domestic solar manufacturing inputs."
+      },
+      {
+        "title": "Vedanta targets $50 bn revenue, $20 bn profit in 2 yrs, sharpens focus on 10 businesses",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/vedanta-targets-50-bn-revenue-20-bn-profit-in-2-yrs-sharpens-focus-on-10-businesses/137162680",
         "source": "ET Manufacturing",
-        "published": "2026-12-02T08:45:21.000Z",
+        "published": "2026-12-30T07:40:22.000Z",
+        "topic": "manufacturing",
+        "why": "Vedanta is targeting $50 billion revenue and $20 billion profit within two years, expanding capacity across 10 businesses spanning critical minerals, metals, energy and technology."
+      },
+      {
+        "title": "Govt preparing guidelines for ₹2,814 cr scheme to promote critical mineral processing: Reddy",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/govt-preparing-guidelines-for-2814-cr-scheme-to-promote-critical-mineral-processing-reddy/137162125",
+        "source": "ET Manufacturing",
+        "published": "2026-12-30T07:16:33.000Z",
         "topic": "policy",
-        "why": "Nepal is seeking a comprehensive economic agreement with India to plug into Indian supply chains and build up its own manufacturing base, its finance minister said."
-      },
-      {
-        "title": "Tata Steel scraps contract manufacturing agreement with SG Tech Engineering",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/tata-steel-scraps-contract-manufacturing-agreement-with-sg-tech-engineering/136364985",
-        "source": "ET Manufacturing",
-        "published": "2026-12-02T07:47:33.000Z",
-        "topic": "manufacturing",
-        "why": "Tata Steel cancelled its SG Tech contract-manufacturing MoU and cut its planned APL Apollo promoter stake purchase to about 16%, dropping sales of Tata Steel Colors and its tubes business."
-      },
-      {
-        "title": "DHL Supply Chain launches EV, battery logistics network across India",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/dhl-supply-chain-launches-ev-battery-logistics-network-across-india/136364591",
-        "source": "ET Manufacturing",
-        "published": "2026-12-02T07:35:49.000Z",
-        "topic": "manufacturing",
-        "why": "DHL Supply Chain launched an EV and battery logistics network across seven Indian hubs, part of its plan to invest about €1 billion in India by 2030."
-      },
-      {
-        "title": "HyVision System keen to expand manufacturing facility in Doddaballapura: Minister M B Patil",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/hyvision-system-keen-to-expand-manufacturing-facility-in-doddaballapura-minister-m-b-patil/136364297",
-        "source": "ET Manufacturing",
-        "published": "2026-12-02T07:30:10.000Z",
-        "topic": "medical-devices",
-        "why": "South Korea's HyVision wants to expand its Doddaballapura vision-inspection plant, while Karnataka asked diagnostics firm SD Biosensor to set up a new manufacturing unit in the state."
-      },
-      {
-        "title": "India, US to wrap up three-day talks on first phase of proposed trade pact today",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-us-to-wrap-up-three-day-talks-on-first-phase-of-proposed-trade-pact-today/136362739",
-        "source": "ET Manufacturing",
-        "published": "2026-12-02T06:45:18.000Z",
-        "topic": "policy",
-        "why": "India and the US wrapped up three days of talks on the first phase of a bilateral trade agreement, as Washington proposed tariffs of up to 25% on Indian imports."
-      }
-    ],
-    "2026-12-04": [
-      {
-        "title": "Honda launches first India-made electric SUV, says a variety of powertrains on anvil",
-        "url": "https://www.thehindu.com/business/Industry/honda-launches-first-india-made-electric-suv-says-a-variety-of-powertrains-on-anvil/article71769519.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-02T15:12:31.000Z",
-        "topic": "manufacturing",
-        "why": "Honda launched its first India-made electric SUV, the ALPHA, built at its Rajasthan plant, making India the third country outside Japan and China to manufacture Honda EVs."
-      },
-      {
-        "title": "Nupur Recyclers plans ₹70 crore investment in 6,000-tonne LFP battery recycling plant in Haryana",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/nupur-recyclers-plans-70-crore-investment-in-6000-tonne-lfp-battery-recycling-plant-in-haryana/136378385",
-        "source": "ET Manufacturing",
-        "published": "2026-12-02T14:05:35.000Z",
-        "topic": "manufacturing",
-        "why": "Nupur Recyclers will invest ₹70 crore in a 6,000-tonne-a-year LFP battery recycling plant in Haryana, recovering lithium carbonate and other critical metals from end-of-life batteries."
-      },
-      {
-        "title": "₹500-crore critical mineral parks: Andhra Pradesh land acquisition nears completion, Odisha next",
-        "url": "https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-02T16:07:51.000Z",
-        "topic": "manufacturing",
-        "why": "Land acquisition for Andhra Pradesh's critical mineral processing park is near completion under India's ₹500-crore mission, advancing four parks meant to strengthen domestic processing and value addition."
-      },
-      {
-        "title": "Gujarat signs 21 MoUs for ₹27,600 crore investment ahead of Vibrant Summit 2027",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/gujarat-signs-21-mous-for-27600-crore-investment-ahead-of-vibrant-summit-2027/136376700",
-        "source": "ET Manufacturing",
-        "published": "2026-12-02T13:20:48.000Z",
-        "topic": "manufacturing",
-        "why": "Gujarat signed 21 MoUs worth ₹27,600 crore covering semiconductors, space technology, biotechnology and rare earth magnets, plus an MeitY partnership to set up 34 AI Data Labs."
-      },
-      {
-        "title": "Jio Partners Accenture To Expand Into Enterprise AI Business",
-        "url": "https://inc42.com/buzz/jio-partners-accenture-to-expand-into-enterprise-ai-business/",
-        "source": "Inc42",
-        "published": "2026-12-02T12:45:21.000Z",
-        "topic": "innovation",
-        "why": "Jio Platforms and Accenture will invest $480 million in a 50:50 joint venture to build AI-powered autonomous enterprise software, targeting telecom, retail, commerce and energy customers."
-      },
-      {
-        "title": "India, US wrap up three-day talks on first phase of trade pact",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact/136378889",
-        "source": "ET Manufacturing",
-        "published": "2026-12-02T14:15:28.000Z",
-        "topic": "policy",
-        "why": "India and the US concluded three-day talks on the first phase of a bilateral trade agreement amid proposed US tariffs, with both targeting $500 billion in bilateral trade by 2030."
-      },
-      {
-        "title": "Axis Bank To Target Deeptech Startups To Fuel Its Next Growth Chapter",
-        "url": "https://inc42.com/buzz/axis-bank-to-target-deeptech-startups-to-fuel-its-next-growth-chapter/",
-        "source": "Inc42",
-        "published": "2026-12-03T03:03:48.000Z",
-        "topic": "innovation",
-        "why": "Axis Bank aims to onboard 1,200 Series A and later-stage deep-tech startups over two to three years, focusing on AI, space-tech, defence-tech, semiconductors, climate-tech and advanced manufacturing."
-      },
-      {
-        "title": "Azim Premji Commits $1.5 Bn To Premji Invest’s New AI Fund",
-        "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/",
-        "source": "Inc42",
-        "published": "2026-12-02T13:42:50.000Z",
-        "topic": "innovation",
-        "why": "Azim Premji committed $1.5 billion to Premji Invest's fifth fund, which will back about 25 companies in AI, semiconductor chips, hardware and robotics."
-      }
-    ],
-    "2026-12-05": [
-      {
-        "title": "Sweden's Hoganas completes acquisition of IMP to expand high-purity iron powder business",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/swedens-hoganas-completes-acquisition-of-imp-to-expand-high-purity-iron-powder-business/136455391",
-        "source": "ET Manufacturing",
-        "published": "2026-12-04T13:31:26.000Z",
-        "topic": "manufacturing",
-        "why": "Sweden's Höganäs completed its acquisition of Pune's Industrial Metal Powders, giving it an Indian manufacturing base for ultra-high-purity electrolytic iron powders."
-      },
-      {
-        "title": "Craftsman Automation invests ₹200 crore in Coimbatore",
-        "url": "https://www.thehindu.com/news/cities/Coimbatore/craftsman-automation-invests-200-crore-in-coimbatore/article71777055.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-04T13:16:41.000Z",
-        "topic": "manufacturing",
-        "why": "Craftsman Automation commissioned a ₹200 crore greenfield foundry in Coimbatore to cast 2.5–10 tonne engine components, citing data-centre demand and ₹900 crore in orders."
-      },
-      {
-        "title": "Henkel opens new warehouse in Bengaluru to strengthen supply chain for aerospace, defence sectors",
-        "url": "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-04T12:59:07.000Z",
-        "topic": "space",
-        "why": "Henkel opened an aerospace warehouse in Bengaluru to supply adhesives, composites and sealants locally, strengthening India's aerospace and defence supply chain."
-      },
-      {
-        "title": "Govt Puts Aadhaar, NPCI On Cybersecurity Alert, Pushes For PQC Adoption",
-        "url": "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption/",
-        "source": "Inc42",
-        "published": "2026-12-04T12:18:57.000Z",
-        "topic": "innovation",
-        "why": "The Centre put Aadhaar and NPCI on alert and may advance its 2030 deadline for post-quantum cryptography, pushing critical sectors to adopt quantum-resistant encryption."
-      },
-      {
-        "title": "DP World wins 174-acre Dadri multimodal logistics park project from GNIDA",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/dp-world-wins-174-acre-dadri-multimodal-logistics-park-project-from-gnida/136452748",
-        "source": "ET Manufacturing",
-        "published": "2026-12-04T12:00:06.000Z",
-        "topic": "manufacturing",
-        "why": "DP World won a 174-acre rail-linked logistics park at Dadri, connecting North Indian manufacturing hubs to freight corridors, highways and the Noida airport."
-      },
-      {
-        "title": "HCC bags repeat ₹204 crore order from Hindalco for Odisha aluminium project",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/hcc-bags-repeat-204-crore-order-from-hindalco-for-odisha-aluminium-project/136449712",
-        "source": "ET Manufacturing",
-        "published": "2026-12-04T10:35:30.000Z",
-        "topic": "manufacturing",
-        "why": "HCC won a repeat ₹204 crore order from Hindalco for pot shells at its Odisha aluminium smelter expansion, which adds 3.74 lakh tonnes of capacity."
-      },
-      {
-        "title": "Steamhouse India wins ₹409 crore project to build common steam plant at Gujarat bulk drug park",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/steamhouse-india-wins-409-crore-project-to-build-common-steam-plant-at-gujarat-bulk-drug-park/136447682",
-        "source": "ET Manufacturing",
-        "published": "2026-12-04T09:30:25.000Z",
-        "topic": "manufacturing",
-        "why": "Steamhouse India won a ₹409 crore contract to build a 210-tonne-per-hour common steam plant at Gujarat's Jambusar bulk drug park within 18 months."
-      },
-      {
-        "title": "Starlink Says It Meets India’s Security Norms, Awaits Approvals For Launch",
-        "url": "https://inc42.com/buzz/starlink-says-it-meets-indias-security-norms-awaits-approvals-for-launch/",
-        "source": "Inc42",
-        "published": "2026-12-04T07:51:35.000Z",
-        "topic": "space",
-        "why": "Starlink said it has met India's security conditions and awaits final approvals and spectrum to launch satellite internet, with Indian user data kept domestic."
-      }
-    ],
-    "2026-12-06": [
-      {
-        "title": "Govt links lithium, nickel processing incentives to assured raw material supply",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/govt-links-lithium-nickel-processing-incentives-to-assured-raw-material-supply/136476696",
-        "source": "ET Manufacturing",
-        "published": "2026-12-05T10:00:05.000Z",
-        "topic": "policy",
-        "why": "The Centre tied lithium and nickel processing incentives to assured raw material supply, offering ₹1,000 crore for lithium and ₹1,800 crore for nickel despite India having no operational mines for either."
-      },
-      {
-        "title": "MOIL commissions ₹165 crore high-speed shaft at Gumgaon mine to boost mining capacity",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/moil-commissions-165-crore-high-speed-shaft-at-gumgaon-mine-to-boost-mining-capacity/136473731",
-        "source": "ET Manufacturing",
-        "published": "2026-12-05T07:30:18.000Z",
-        "topic": "manufacturing",
-        "why": "MOIL commissioned a ₹165.20 crore, 350-metre-deep high-speed shaft at its Gumgaon manganese mine in Maharashtra to improve hoisting capacity, efficiency and worker safety."
-      },
-      {
-        "title": "Craftsman Automation invests ₹200 crore in Coimbatore",
-        "url": "https://www.thehindu.com/news/cities/Coimbatore/craftsman-automation-invests-200-crore-in-coimbatore/article71777055.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-04T13:16:41.000Z",
-        "topic": "manufacturing",
-        "why": "Craftsman Automation invested ₹200 crore in a greenfield Coimbatore plant with a ferrous foundry for 2.5–10 tonne castings, targeting engine components for data-centre power equipment."
-      },
-      {
-        "title": "Sweden's Hoganas completes acquisition of IMP to expand high-purity iron powder business",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/swedens-hoganas-completes-acquisition-of-imp-to-expand-high-purity-iron-powder-business/136455391",
-        "source": "ET Manufacturing",
-        "published": "2026-12-04T13:31:26.000Z",
-        "topic": "manufacturing",
-        "why": "Sweden's Höganäs completed its acquisition of Pune-based Industrial Metal Powders, adding ultra-high-purity electrolytic iron powder and flakes plus an Indian manufacturing base for global growth."
-      },
-      {
-        "title": "Henkel opens new warehouse in Bengaluru to strengthen supply chain for aerospace, defence sectors",
-        "url": "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-04T12:59:07.000Z",
-        "topic": "space",
-        "why": "Henkel opened an aerospace warehouse in Bengaluru to supply adhesives, composites, sealants and coatings to India's aerospace and defence sector, citing Karnataka's five-year plans."
-      },
-      {
-        "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
-        "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
-        "source": "Inc42",
-        "published": "2026-12-05T03:30:05.000Z",
-        "topic": "space",
-        "why": "Space tech startup Astrobase raised $75 million in a Series A led by Peak XV Partners, the week's largest Indian startup deal, signalling investor appetite for space hardware."
-      },
-      {
-        "title": "Govt Puts Aadhaar, NPCI On Cybersecurity Alert, Pushes For PQC Adoption",
-        "url": "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption/",
-        "source": "Inc42",
-        "published": "2026-12-04T12:18:57.000Z",
-        "topic": "innovation",
-        "why": "The Centre put Aadhaar and NPCI on alert over AI and quantum computing threats and may advance its 2030 deadline for adopting post-quantum cryptography across critical sectors."
-      },
-      {
-        "title": "Telangana eyes clean mobility, green manufacturing",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/telangana-eyes-clean-mobility-green-manufacturing/136479800",
-        "source": "ET Manufacturing",
-        "published": "2026-12-05T12:03:28.000Z",
-        "topic": "manufacturing",
-        "why": "Telangana is pitching clean mobility and green manufacturing at its global summit, offering 25% capital subsidy for solar and wind equipment and 20% for battery manufacturing units."
-      }
-    ],
-    "2026-12-07": [
-      {
-        "title": "Indian Oil approves projects worth ₹16,649 crore for green ammonia, petrochemicals",
-        "url": "https://www.thehindu.com/business/Industry/indian-oil-approves-projects-worth-16649-crore-for-green-ammonia-petrochemicals/article71783573.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-06T12:00:13.000Z",
-        "topic": "manufacturing",
-        "why": "Indian Oil approved ₹16,649 crore of projects including a 500,000-tonne-per-year green ammonia plant in Nagapattinam, Tamil Nadu, the first such plant by an oil marketing company, advancing its green-hydrogen push."
-      },
-      {
-        "title": "India inks ₹23,000 crore deals with UK, Germany in auto and pharma sectors",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-inks-23000-crore-deals-with-uk-germany-in-auto-and-pharma-sectors/136494730",
-        "source": "ET Manufacturing",
-        "published": "2026-12-06T06:21:48.000Z",
-        "topic": "manufacturing",
-        "why": "Haryana signed ₹22,953 crore in investment agreements with the UK and Germany in auto and pharma during the chief minister's visit, aimed at advanced manufacturing and deeper global supply-chain integration."
-      },
-      {
-        "title": "Textile sector sees revival of investments",
-        "url": "https://www.thehindu.com/business/textile-sector-sees-revival-of-investments/article71781677.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-05T16:08:09.000Z",
-        "topic": "manufacturing",
-        "why": "Lakshmi Machine Works said its order book is full for nearly a year as textile mills expand and modernise, launching a recycled-fibre draw frame and automated can transport at India ITME 2026 to serve that demand."
-      },
-      {
-        "title": "Govt links lithium, nickel processing incentives to assured raw material supply",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/govt-links-lithium-nickel-processing-incentives-to-assured-raw-material-supply/136476696",
-        "source": "ET Manufacturing",
-        "published": "2026-12-05T10:00:05.000Z",
-        "topic": "policy",
-        "why": "The government tied lithium and nickel processing incentives—₹1,000 crore for lithium and ₹1,800 crore for nickel—to assured raw material supply, aiming to build domestic processing capacity despite no operational mines."
-      },
-      {
-        "title": "MOIL commissions ₹165 crore high-speed shaft at Gumgaon mine to boost mining capacity",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/moil-commissions-165-crore-high-speed-shaft-at-gumgaon-mine-to-boost-mining-capacity/136473731",
-        "source": "ET Manufacturing",
-        "published": "2026-12-05T07:30:18.000Z",
-        "topic": "manufacturing",
-        "why": "MOIL commissioned a ₹165.20 crore, 350-metre-deep shaft at its Gumgaon manganese mine in Maharashtra, raising underground hoisting capacity and worker safety as it reviews expansion and mechanisation."
-      },
-      {
-        "title": "CBIC digitises customs warehousing from January 1, sets stage for major trade facilitation reform",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/cbic-digitises-customs-warehousing-from-january-1-sets-stage-for-major-trade-facilitation-reform/136494254",
-        "source": "ET Manufacturing",
-        "published": "2026-12-06T05:49:41.000Z",
-        "topic": "policy",
-        "why": "CBIC's customs warehousing rules from January 1, 2027 require electronic cargo tracking, digital inventory management and electronic reporting, a regulatory shift meant to improve traceability and trade efficiency."
-      },
-      {
-        "title": "Telangana eyes clean mobility, green manufacturing",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/telangana-eyes-clean-mobility-green-manufacturing/136479800",
-        "source": "ET Manufacturing",
-        "published": "2026-12-05T12:03:28.000Z",
-        "topic": "manufacturing",
-        "why": "Telangana is pitching Hyundai, BMW, Tata Motors and others at its Invest Telangana summit, backing clean mobility with a 25% subsidy for solar and wind equipment and 20% for battery manufacturing."
-      }
-    ],
-    "2026-12-08": [
-      {
-        "title": "Seven mines auctioned on first day of Round 16 of Commercial Coal Mine auctions",
-        "url": "https://www.thehindu.com/business/Industry/seven-mines-auctioned-on-first-day-of-round-16-of-commercial-coal-mine-auctions/article71788501.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-07T17:36:02.000Z",
-        "topic": "policy",
-        "why": "Seven coal mines with 16.42 MTPA capacity were auctioned on day one of Round 16 across five states, advancing India's commercial coal mining push that officials estimate will yield about ₹2,246 crore in annual revenue."
-      },
-      {
-        "title": "Steel Exchange India to set up ₹5,194 crore green steel project in Andhra Pradesh",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/steel-exchange-india-to-set-up-5194-crore-green-steel-project-in-andhra-pradesh/136525452",
-        "source": "ET Manufacturing",
-        "published": "2026-12-07T10:45:16.000Z",
-        "topic": "manufacturing",
-        "why": "Steel Exchange India secured Andhra Pradesh approval for a ₹5,194 crore, 1 MTPA specialty green steel plant in Vizianagaram, tripling its capacity and creating roughly 3,000 jobs."
-      },
-      {
-        "title": "KSP Inc expands manufacturing footprint by 40% to 3.5 lakh sq ft",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/ksp-inc-expands-manufacturing-footprint-by-40-to-3-5-lakh-sq-ft/136523566",
-        "source": "ET Manufacturing",
-        "published": "2026-12-07T10:15:33.000Z",
-        "topic": "manufacturing",
-        "why": "Noida-based KSP Inc expanded its Greater Noida plant by 40% to 350,000 sq ft to add automation and capacity as its FY26 turnover rose to ₹166.9 crore."
-      },
-      {
-        "title": "NALCO rides Gulf aluminium revival as Middle East alumina orders rebound, prices climb $80",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/nalco-rides-gulf-aluminium-revival-as-middle-east-alumina-orders-rebound-prices-climb-80/136522231",
-        "source": "ET Manufacturing",
-        "published": "2026-12-07T10:00:00.000Z",
-        "topic": "manufacturing",
-        "why": "NALCO expects Middle East alumina orders to recover as Gulf smelters ramp up, with spot prices up $80 to about $400 a tonne and 1.3 million tonnes of FY27 exports planned."
-      },
-      {
-        "title": "Defence minister and Telangana CM launch 13 sectoral policies at state investment summit",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/defence-minister-and-telangana-cm-launch-13-sectoral-policies-at-state-investment-summit/136521794",
-        "source": "ET Manufacturing",
-        "published": "2026-12-07T09:16:56.000Z",
-        "topic": "policy",
-        "why": "Telangana launched 13 sectoral policies and 51 industrial parks, including aerospace, defence, space technology and drone policies, at its Invest Telangana summit to draw investment and jobs."
-      },
-      {
-        "title": "ITC plans to unlock more value from ₹3,500 cr CPP acquisition",
-        "url": "https://www.thehindu.com/business/Industry/itc-mulls-tweaks-to-raise-output-of-cpp-unit-enhance-quality/article71780961.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-07T09:00:07.000Z",
-        "topic": "manufacturing",
-        "why": "ITC completed integration of the ₹3,500 crore Century Pulp and Paper unit and is debottlenecking it, making ITC India's largest paperboard manufacturer and adding tissue paper capacity."
-      },
-      {
-        "title": "YourNest VC Launches ₹1,500 Cr Deeptech Focused Fund",
-        "url": "https://inc42.com/buzz/yournest-vc-launches-%e2%82%b91500-cr-deeptech-focused-fund/",
-        "source": "Inc42",
-        "published": "2026-12-07T08:13:06.000Z",
-        "topic": "innovation",
-        "why": "YourNest launched a ₹1,500 crore deeptech fund anchored by the ANRF-run RDIF to back early-stage Indian startups in spacetech, advanced computing, energy hardware and synthetic biology."
-      }
-    ],
-    "2026-12-09": [
-      {
-        "title": "India to inaugurate first rare earth permanent magnet facility on December 14",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-to-inaugurate-first-rare-earth-permanent-magnet-facility-on-december-14/136564235",
-        "source": "ET Manufacturing",
-        "published": "2026-12-08T14:30:13.000Z",
-        "topic": "manufacturing",
-        "why": "India will inaugurate its first rare earth permanent magnet manufacturing facility on December 14, part of a ₹7,280 crore scheme to cut import dependence for EV, wind and defence magnets."
-      },
-      {
-        "title": "TTK Prestige bets ₹500 crore on expansion, targets 17.9% operating margin",
-        "url": "https://www.thehindu.com/business/Industry/ttk-prestige-bets-500-crore-on-expansion-targets-179-operating-margin/article71791955.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-08T15:54:23.000Z",
-        "topic": "manufacturing",
-        "why": "TTK Prestige plans to invest ₹500 crore over three years to double manufacturing capacity with automated plants, introduce 380 products and lift operating margin to 17.9%."
-      },
-      {
-        "title": "Andhra permits AM/NS India's proposed inter-state iron ore slurry pipeline to cross waterbodies",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/andhra-permits-am/ns-indias-proposed-inter-state-iron-ore-slurry-pipeline-to-cross-waterbodies/136560647",
-        "source": "ET Manufacturing",
-        "published": "2026-12-08T12:16:03.000Z",
-        "topic": "manufacturing",
-        "why": "Andhra Pradesh allowed AM/NS India's iron ore slurry pipeline to cross rivers and waterbodies, clearing a key link from Chhattisgarh mines to its upcoming Visakhapatnam steel plant."
-      },
-      {
-        "title": "Shera Group secures first commercial orders for CTC conductors, nickel-based alloy wires",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/shera-group-secures-first-commercial-orders-for-ctc-conductors-nickel-based-alloy-wires/136561846",
-        "source": "ET Manufacturing",
-        "published": "2026-12-08T13:00:06.000Z",
-        "topic": "manufacturing",
-        "why": "Shera Group won its first commercial orders for specialised CTC conductors and nickel-based alloy wire, marking its entry into higher-value segments for power transformers and welding."
-      },
-      {
-        "title": "Volvo CE launches 155-tonne EC1500 Electric excavator for mining operations",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/volvo-ce-launches-155-tonne-ec1500-electric-excavator-for-mining-operations/136556569",
-        "source": "ET Manufacturing",
-        "published": "2026-12-08T10:15:06.000Z",
-        "topic": "iot",
-        "why": "Volvo CE India launched the 155-tonne EC1500 Electric, a grid-connected excavator with no on-site emissions, targeting large-scale mining operations."
-      },
-      {
-        "title": "Ex-Zetwerk Executive’s Startup CBCatalyst Acquired By Xometry",
-        "url": "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/",
-        "source": "Inc42",
-        "published": "2026-12-08T15:22:49.000Z",
-        "topic": "iot",
-        "why": "US manufacturing marketplace Xometry acquired Bengaluru-based CBCatalyst, whose AI matches buyers to custom-part makers, to scale its India partner network and engineering team."
-      },
-      {
-        "title": "IFS appoints InfoConsulting as India partner to expand Industrial AI business",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/ifs-appoints-infoconsulting-as-india-partner-to-expand-industrial-ai-business/136557159",
-        "source": "ET Manufacturing",
-        "published": "2026-12-08T10:48:49.000Z",
-        "topic": "iot",
-        "why": "IFS appointed InfoConsulting as its exclusive India partner to sell and support Industrial AI and enterprise software across manufacturing, defence, energy, utilities and mining."
-      },
-      {
-        "title": "India's wire and cable market likely to reach ₹3.1 lakh crore by FY31: Crisil",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/indias-wire-and-cable-market-likely-to-reach-3-1-lakh-crore-by-fy31-crisil/136563655",
-        "source": "ET Manufacturing",
-        "published": "2026-12-08T14:00:23.000Z",
-        "topic": "manufacturing",
-        "why": "Crisil projects India's wire and cable market to reach ₹2.9-3.1 lakh crore by FY31 from ₹1.6 lakh crore in FY26, driven by power, data centres and exports."
-      }
-    ],
-    "2026-12-10": [
-      {
-        "title": "Quest Global acquires Italy’s Torino Design to strengthen automotive engineering capabilities",
-        "url": "https://www.thehindu.com/business/Industry/quest-global-acquires-italys-torino-design-to-strengthen-automotive-engineering-capabilities/article71796424.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-09T16:52:14.000Z",
-        "topic": "manufacturing",
-        "why": "Quest Global acquired Italy's Torino Design to add vehicle styling and prototype development to its engineering services, widening its role across the automotive development cycle for global carmakers."
-      },
-      {
-        "title": "Ashok Leyland, MobiLane partner to build electric truck charging network",
-        "url": "https://www.thehindu.com/business/Industry/ashok-leyland-mobilane-partner-to-build-electric-truck-charging-network/article71796027.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-09T15:24:01.000Z",
-        "topic": "manufacturing",
-        "why": "Ashok Leyland and MobiLane Network will build public charging points for electric trucks along freight corridors serving cement, steel, mining and port logistics, addressing a key barrier to electric truck adoption."
-      },
-      {
-        "title": "Adani, HFCL, Marvell Technology plan to cumulatively invest over ₹1 lakh crore in Telangana",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/adani-hfcl-marvell-technology-plan-to-cumulatively-invest-over-1-lakh-crore-in-telangana/136596037",
-        "source": "ET Manufacturing",
-        "published": "2026-12-09T14:25:20.000Z",
-        "topic": "manufacturing",
-        "why": "Adani, HFCL, Marvell and others pledged over ₹1 lakh crore in Telangana, including a 406 MW data centre campus and an aircraft components plant, signalling deepening industrial investment."
-      },
-      {
-        "title": "VECV targets 15% heavy-duty truck market share, bets on new Eicher range",
-        "url": "https://www.thehindu.com/business/Industry/vecv-targets-15-heavy-duty-truck-market-share-bets-on-new-eicher-range/article71795578.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-09T14:15:19.000Z",
-        "topic": "manufacturing",
-        "why": "VE Commercial Vehicles launched the Eicher Pro 7000 heavy-duty truck range and targets 15% of India's heavy truck market within two to three years, up from about 10% now."
-      },
-      {
-        "title": "Mindgrove Targets Commercial Chip Shipments By March 2027",
-        "url": "https://inc42.com/buzz/mindgrove-targets-commercial-chip-shipments-by-march-2027/",
-        "source": "Inc42",
-        "published": "2026-12-09T13:43:38.000Z",
-        "topic": "innovation",
-        "why": "Chennai's Mindgrove expects commercial shipments of its Secure IoT chips from the January-March 2027 quarter, targeting 1.5-5 lakh units in FY27, a step for India's fabless semiconductor design."
-      },
-      {
-        "title": "Yokogawa expands local manufacturing of AXG flowmeters at Pune facilities",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/yokogawa-expands-local-manufacturing-of-axg-flowmeters-at-pune-facilities/136588943",
-        "source": "ET Manufacturing",
-        "published": "2026-12-09T10:30:09.000Z",
-        "topic": "iot",
-        "why": "Yokogawa expanded manufacturing and calibration of AXG electromagnetic flowmeters at two Pune plants and targets over 50% local content, deepening industrial automation production under Make in India."
-      }
-    ],
-    "2026-12-11": [
-      {
-        "title": "JSW to raise stake in MG Motor India to 47.5%",
-        "url": "https://www.thehindu.com/business/jsw-to-raise-stake-in-mg-motor-india-to-475/article71800924.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-10T17:03:08.000Z",
-        "topic": "manufacturing",
-        "why": "JSW Group will raise its stake in JSW MG Motor India from 35% to 47.5% via fresh capital, funding localisation, new models and expansion of the Halol plant in Gujarat."
-      },
-      {
-        "title": "India ranks 18th globally in AI-in-medicine patenting; desi inventors emerge as key contributors",
-        "url": "https://www.thehindu.com/business/Industry/india-ranks-18th-globally-in-ai-in-medicine-patenting-desi-inventors-emerge-as-key-contributors/article71800292.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-10T16:28:23.000Z",
-        "topic": "innovation",
-        "why": "India ranks 18th globally in AI-in-medicine patenting with 478 international patent families and is the largest relative exporter of inventive activity, per a European Patent Office study."
-      },
-      {
-        "title": "Shree Cement to pump ₹10,000 crore into Rajasthan over three years",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/shree-cement-to-pump-10000-crore-into-rajasthan-over-three-years/136627636",
-        "source": "ET Manufacturing",
-        "published": "2026-12-10T14:40:25.000Z",
-        "topic": "manufacturing",
-        "why": "Shree Cement plans to invest an additional ₹10,000 crore in Rajasthan over three years for projects in Nagaur and Jaisalmer, on top of ₹20,000 crore invested over two decades."
-      },
-      {
-        "title": "Vedanta to invest ₹80,000 crore in Rajasthan to double Hindustan Zinc capacity",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/vedanta-to-invest-80000-cr-in-rajasthan-for-hindustan-zinc-expansion/136622375",
-        "source": "ET Manufacturing",
-        "published": "2026-12-10T11:53:33.000Z",
-        "topic": "manufacturing",
-        "why": "Vedanta will invest ₹80,000 crore in Rajasthan to double Hindustan Zinc's annual capacity to 2 million tonnes of zinc and 1,500 tonnes of silver, aiming to be the world's largest producer."
-      }
-    ],
-    "2026-12-12": [
-      {
-        "title": "Vedanta Iron and Steel board approves amalgamation of ESL, Sesa Resources, Sesa Mining Corp",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/vedanta-iron-and-steel-board-approves-amalgamation-of-esl-sesa-resources-sesa-mining-corp/136661556",
-        "source": "ET Manufacturing",
-        "published": "2026-12-11T16:12:53.000Z",
-        "topic": "manufacturing",
-        "why": "Vedanta Iron and Steel's board approved merging ESL Steel, Sesa Resources and Sesa Mining into one listed entity, consolidating mining, processing and steelmaking under unified management."
-      },
-      {
-        "title": "Saint-Gobain India, Bengaluru Airport City tie up to set up sustainable urbanism centre",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/saint-gobain-india-bengaluru-airport-city-tie-up-to-set-up-sustainable-urbanism-centre/136657519",
-        "source": "ET Manufacturing",
-        "published": "2026-12-11T13:48:20.000Z",
-        "topic": "manufacturing",
-        "why": "Saint-Gobain India and Bengaluru Airport City will build CityLabs, a research centre for acoustic testing, construction prototyping and AI-driven building simulations aimed at cutting energy use."
-      },
-      {
-        "title": "NV Group to invest ₹400 crore in UP ethanol distillery, eyes FY28 IPO",
-        "url": "https://www.thehindu.com/business/Industry/nv-group-to-invest-400-crore-in-up-ethanol-distillery-eyes-fy28-ipo/article71804183.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-11T13:35:51.000Z",
-        "topic": "manufacturing",
-        "why": "NV Group will invest ₹400 crore in a 200-KLPD greenfield ethanol distillery and bottling plant in Uttar Pradesh, its fifth factory, targeting operations by 2028."
-      },
-      {
-        "title": "CJ Darcl inducts first batch of electric tractor trailers from Propel Industries",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/cj-darcl-inducts-first-batch-of-electric-tractor-trailers-from-propel-industries/136656174",
-        "source": "ET Manufacturing",
-        "published": "2026-12-11T13:15:00.000Z",
-        "topic": "manufacturing",
-        "why": "CJ Darcl Logistics inducted its first batch of Propel Industries' India-homologated 55-tonne electric tractor trailers to test electric mobility on heavy commercial freight routes."
-      },
-      {
-        "title": "Gland Pharma gets PAS nod from U.S. FDA for additional formulation site",
-        "url": "https://www.thehindu.com/business/Industry/gland-pharma-gets-pas-nod-from-us-fda-for-additional-formulation-site/article71804054.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-11T12:38:59.000Z",
-        "topic": "medical-devices",
-        "why": "Gland Pharma won US FDA prior approval for an added formulation manufacturing line at its Pashamylaram, Hyderabad site, expanding injectables capacity for the US market."
-      },
-      {
-        "title": "Yokogawa India opens 55,000 sq ft analyser systems facility in Bengaluru",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/yokogawa-india-opens-55000-sq-ft-analyser-systems-facility-in-bengaluru/136649736",
-        "source": "ET Manufacturing",
-        "published": "2026-12-11T09:26:02.000Z",
-        "topic": "iot",
-        "why": "Yokogawa India opened a 55,000 sq ft analyser system integration facility in Bengaluru, more than doubling capacity for engineering, assembly and testing of industrial automation systems."
-      },
-      {
-        "title": "India, Czech Republic elevate ties to strategic partnership, target doubling trade by 2030",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-czech-republic-elevate-ties-to-strategic-partnership-target-doubling-trade-by-2030/136652639",
-        "source": "ET Manufacturing",
-        "published": "2026-12-11T12:13:45.000Z",
-        "topic": "policy",
-        "why": "India and the Czech Republic elevated ties to a strategic partnership targeting $8 billion trade by 2030, naming automotive, aerospace, defence, railways and mining as priority sectors."
-      },
-      {
-        "title": "India's 450 space startups present significant opportunities for industry, MSMEs: Astronaut Shubhanshu Shukla",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/indias-450-space-startups-present-significant-opportunities-for-industry-msmes-astronaut-shubhanshu-shukla/136657534",
-        "source": "ET Manufacturing",
-        "published": "2026-12-11T13:43:27.000Z",
-        "topic": "space",
-        "why": "ISRO astronaut Shubhanshu Shukla said India's roughly 450 space startups across launch, satellite and data segments present major opportunities for domestic industry and MSMEs."
-      }
-    ],
-    "2026-12-13": [
-      {
-        "title": "OmniActive shifts from botanical extracts to science-led product innovation",
-        "url": "https://www.thehindu.com/business/Industry/omniactive-shifts-from-botanical-extracts-to-science-led-product-innovation/article71807799.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-12T13:14:29.000Z",
-        "topic": "innovation",
-        "why": "OmniActive Health Technologies is moving beyond botanical ingredient manufacturing into science-led product innovation across cognitive, sleep, metabolic and other health segments, backed by clinical validation."
-      },
-      {
-        "title": "India, Canada target $70 billion trade by 2030, says PM Modi during Toronto address",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-canada-target-70-billion-trade-by-2030-says-pm-modi-during-toronto-address/136673455",
-        "source": "ET Manufacturing",
-        "published": "2026-12-12T05:40:25.000Z",
-        "topic": "policy",
-        "why": "India and Canada set a $70 billion bilateral trade target for 2030 and are finalising a CEPA covering energy, critical minerals, AI and agriculture."
-      },
-      {
-        "title": "Garment industry to implement measures to attract and retain workers",
-        "url": "https://www.thehindu.com/news/cities/Coimbatore/garment-industry-to-implement-measures-to-attract-and-retain-workers/article71805263.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-11T17:19:25.000Z",
-        "topic": "manufacturing",
-        "why": "The apparel sector skill council and Tiruppur Exporters' Association are drafting a roadmap on workforce retention and upskilling after a study found 76% of factories struggle to find skilled workers."
-      },
-      {
-        "title": "Vedanta Iron and Steel board approves amalgamation of ESL, Sesa Resources, Sesa Mining Corp",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/vedanta-iron-and-steel-board-approves-amalgamation-of-esl-sesa-resources-sesa-mining-corp/136661556",
-        "source": "ET Manufacturing",
-        "published": "2026-12-11T16:12:53.000Z",
-        "topic": "manufacturing",
-        "why": "Vedanta Iron and Steel's board approved merging ESL Steel, Sesa Resources and Sesa Mining into one listed entity to unify its mining, processing and steel manufacturing value chain."
-      },
-      {
-        "title": "Saint-Gobain India, Bengaluru Airport City tie up to set up sustainable urbanism centre",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/saint-gobain-india-bengaluru-airport-city-tie-up-to-set-up-sustainable-urbanism-centre/136657519",
-        "source": "ET Manufacturing",
-        "published": "2026-12-11T13:48:20.000Z",
-        "topic": "innovation",
-        "why": "Saint-Gobain India and Bengaluru Airport City will set up CityLabs, a centre for acoustic testing, AI and digital-twin building simulations aimed at energy-efficient, low-carbon construction."
-      },
-      {
-        "title": "India's 450 space startups present significant opportunities for industry, MSMEs: Astronaut Shubhanshu Shukla",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/indias-450-space-startups-present-significant-opportunities-for-industry-msmes-astronaut-shubhanshu-shukla/136657534",
-        "source": "ET Manufacturing",
-        "published": "2026-12-11T13:43:27.000Z",
-        "topic": "space",
-        "why": "ISRO astronaut Shubhanshu Shukla said India's roughly 450 space startups across launch, satellite and data segments offer major opportunities for domestic industry and MSMEs."
-      }
-    ],
-    "2026-12-14": [
-      {
-        "title": "KJS Cement plans ₹700 cr Bihar plant; to generate 1,000 jobs",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/kjs-cement-plans-700-cr-bihar-plant-to-generate-1000-jobs/136700436",
-        "source": "ET Manufacturing",
-        "published": "2026-12-13T12:00:12.000Z",
-        "topic": "manufacturing",
-        "why": "KJS Cement plans a ₹600–700 crore, 2-million-tonne grinding unit in Bihar expected to create about 1,000 jobs and expand eastern India capacity."
-      },
-      {
-        "title": "Welspun Corp, Perma-Pipe lay foundation stone for $125 million pipe facility in Jordan",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/welspun-corp-perma-pipe-lay-foundation-stone-for-125-million-pipe-facility-in-jordan/136698367",
-        "source": "ET Manufacturing",
-        "published": "2026-12-13T10:00:31.000Z",
-        "topic": "manufacturing",
-        "why": "Welspun Corp and Perma-Pipe laid the foundation for a $125 million pipe plant in Aqaba, Jordan, with up to 500,000 tonnes annual capacity targeted for end-2027."
-      },
-      {
-        "title": "‘Historic milestone’: India, Canada seal mega trade pact, target $50 bn trade by 2030",
-        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/historic-milestone-india-canada-seal-mega-trade-pact-target-50-bn-trade-by-2030/136694770",
-        "source": "ET Manufacturing",
-        "published": "2026-12-13T05:57:31.000Z",
-        "topic": "policy",
-        "why": "India and Canada concluded CEPA negotiations, targeting CAD 70 billion bilateral trade by 2030 and wider cooperation in defence, energy, critical minerals and technology."
-      },
-      {
-        "title": "Indian garment industry needs to focus on skilling workers to tap global opportunities",
-        "url": "https://www.thehindu.com/news/cities/Coimbatore/indian-garment-industry-needs-to-focus-on-skilling-workers-to-tap-global-opportunities/article71811605.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-13T16:59:45.000Z",
-        "topic": "manufacturing",
-        "why": "Indian garment exporters say a surge in orders from trade deals requires urgent worker skilling and automation to meet demand and improve productivity."
-      },
-      {
-        "title": "OmniActive shifts from botanical extracts to science-led product innovation",
-        "url": "https://www.thehindu.com/business/Industry/omniactive-shifts-from-botanical-extracts-to-science-led-product-innovation/article71807799.ece",
-        "source": "The Hindu Business",
-        "published": "2026-12-12T13:14:29.000Z",
-        "topic": "innovation",
-        "why": "OmniActive is moving from botanical ingredient manufacturing to science-led product innovation, spanning clinical validation and products for cognitive, metabolic and women’s health."
+        "why": "The government is drafting guidelines for a ₹2,814 crore five-year capex scheme to fund four lithium and nickel processing plants, as about 95% of critical minerals are imported."
       }
     ]
   }
