@@ -1055,9 +1055,29 @@
     "https://news.ycombinator.com/item?id=51102137": {
       "why": "Deterministic honeynet with no shell or real services: it lures agents with plausible leaks and endless fake hosts, and runs on bare Node 20 with no dependencies.",
       "pickedOn": "2026-12-31"
+    },
+    "WindySha/WinDroid": {
+      "why": "A user-mode NT kernel from PocketNT answers Windows syscalls inside an Android app so unmodified ARM64 binaries run natively; still a rough, study-oriented prototype.",
+      "pickedOn": "2027-01-01"
+    },
+    "s-kris/transfuse": {
+      "why": "Relies on the system's own curl instead of bundling an HTTP stack, keeping the app at 2.3 MB; v0.1.0 on the pre-1.0 Blood language, so expect bugs.",
+      "pickedOn": "2027-01-01"
+    },
+    "https://news.ycombinator.com/item?id=51104266": {
+      "why": "Plain C99 with no memory allocation and 24 kHz output, but only the 254 KB model is available today; the 5.4 MB weights are still training and it is English-only.",
+      "pickedOn": "2027-01-01"
+    },
+    "https://news.ycombinator.com/item?id=51105330": {
+      "why": "Keeps reasoning short via recurrent KV memory with no extra parameters, released as an Apache-2.0 PyTorch library, eval suite and 2.6 GB weights; its own table still shows Gemma 4 12B ahead.",
+      "pickedOn": "2027-01-01"
+    },
+    "https://news.ycombinator.com/item?id=51129845": {
+      "why": "Combines object counts, spatial layout, OCR and CLIP filters in one read-only local CLI with an MCP server; counts are per photo and indexing behavior is unverified.",
+      "pickedOn": "2027-01-01"
     }
   },
-  "updatedAt": "2026-12-31T06:36:43.255Z",
+  "updatedAt": "2027-01-01T06:32:21.682Z",
   "deepdives": {
     "https://blog.cloudflare.com/voidzero-update": {
       "title": "Four months of VoidZero at Cloudflare: making the open-source JavaScript toolchain faster for all humans and agents",
@@ -2852,7 +2872,6 @@
     }
   },
   "deepdiveSkips": {
-    "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4": "2026-12-01",
     "https://blog.cloudflare.com/pq-is-still-safe": "2026-12-03",
     "https://shopify.engineering/webmcp": "2026-12-03",
     "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": "2026-12-03",
@@ -2947,7 +2966,11 @@
     "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community": "2026-12-31",
     "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm": "2026-12-31",
     "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong": "2026-12-31",
-    "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers": "2026-12-31"
+    "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers": "2026-12-31",
+    "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3": "2027-01-01",
+    "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2": "2027-01-01",
+    "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1": "2027-01-01",
+    "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": "2027-01-01"
   },
   "newsDays": {
     "2026-12-31": [
@@ -3015,67 +3038,75 @@
         "topic": "security",
         "why": "Jio Financial Services said a cyber incident hit a vendor system used by its Jio Payments Bank unit, shut down within 32 minutes with no material impact."
       }
+    ],
+    "2027-01-01": [
+      {
+        "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+        "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+        "source": "Ars Technica",
+        "published": "2026-12-31T13:00:55.000Z",
+        "topic": "science",
+        "why": "Archaeologists analyzed 44 soil-buried lumps from the Amazon and confirmed they are loaves of bread, some made as early as the 13th century, filling a gap in tropical archaeology."
+      },
+      {
+        "title": "Ruby 4.1.0 addresses the RAMpocalypse",
+        "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+        "source": "The Register",
+        "published": "2026-12-31T12:30:00.000Z",
+        "topic": "software",
+        "why": "Ruby 4.1.0 cuts memory use 16% on railsbench, adds per-Ractor garbage collection, readies a second JIT compiler and expands post-quantum crypto support as RAM costs soar."
+      },
+      {
+        "title": "2026’s biggest power play",
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "source": "The Verge",
+        "published": "2026-12-31T12:00:00.000Z",
+        "topic": "ai",
+        "why": "Meta's Louisiana AI data center has grown to a $50 billion project needing four times New Orleans' peak power, with utility Entergy now planning 10 new gas plants instead of three."
+      },
+      {
+        "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+        "url": "https://www.thehindu.com/sci-tech/technology/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says/article71875665.ece",
+        "source": "The Hindu",
+        "published": "2026-12-31T08:06:12.000Z",
+        "topic": "security",
+        "why": "Anthropic says it detected and foiled intrusion attempts around the time Google disclosed an attacker stole code from two of its recently released AI models."
+      },
+      {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-31T05:26:06.000Z",
+        "topic": "policy",
+        "why": "Trump signed the Connected Vehicle Security Act, banning Chinese cars and related technology from the US market until at least 2042, a move Beijing called protectionist."
+      },
+      {
+        "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-31T01:52:39.000Z",
+        "topic": "business",
+        "why": "Woolworths says a cyberattack that forced it to shut online services cost it A$1bn ($647m) in sales this month, with online shopping not due back until late January."
+      },
+      {
+        "title": "Is Kalshi stacked against the little guy?",
+        "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+        "source": "TechCrunch",
+        "published": "2026-12-30T18:49:46.000Z",
+        "topic": "business",
+        "why": "A WSJ investigation found big trading firms on prediction market Kalshi can refuse to bet against winning users and get fast data, prompting calls for congressional scrutiny."
+      },
+      {
+        "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-30T18:02:06.000Z",
+        "topic": "policy",
+        "why": "Snap agreed to pay up to $500m and add teen screen-time limits, parental controls and age verification to settle claims by 38 US attorneys general that Snapchat was designed to be addictive."
+      }
     ]
   },
   "ideaDays": {
-    "2026-12-01": [
-      {
-        "title": "SimSitter",
-        "problem": "EM and PCB simulations often run 30–60 minutes per small structure, so engineers leave their desks and miss failed or finished runs.",
-        "firstBuild": "A desktop agent that watches KiCad/openEMS jobs and pushes run status, convergence plots, and failure logs to a phone app with a queue view.",
-        "mobileFit": "The phone is what engineers carry away from the workstation; push notifications and a glanceable queue replace refreshing a terminal.",
-        "validation": "Ask five KiCad/openEMS users how they currently monitor long simulations and whether they would install a notifier for one project.",
-        "evidence": [
-          {
-            "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-            "url": "https://news.ycombinator.com/item?id=50698780",
-            "source": "Hacker News"
-          }
-        ]
-      },
-      {
-        "title": "PhoneManual",
-        "problem": "Android's built-in help is online-only and buried in Settings, so users cannot find basic features when offline or when labels differ by manufacturer.",
-        "firstBuild": "An offline Android app for one OEM family that detects the device model, offers 30 searchable how-to tasks, and deep-links to the relevant Settings screen.",
-        "mobileFit": "The problem happens while the user is holding the phone, often without connectivity, and the fix is a deep link into that same device's settings.",
-        "validation": "Watch five non-technical Android users try to complete five common tasks offline, then ask whether the app's deep links saved them time.",
-        "evidence": [
-          {
-            "title": "Ask HN: Android takes 14GB on my phone. Why does it not include a manual?",
-            "url": "https://news.ycombinator.com/item?id=50690208",
-            "source": "Ask HN"
-          }
-        ]
-      },
-      {
-        "title": "PinGuard",
-        "problem": "A malicious package release can force maintainers to take a whole repository offline, but dependency alerts arrive as email or dashboards nobody checks on the go.",
-        "firstBuild": "Connect one GitHub repo, watch its PyPI/npm manifests against malware advisories, and send a push alert with the affected version and a one-tap pin-to-last-safe-version PR.",
-        "mobileFit": "Push notifications and a one-tap remediation action let a maintainer respond before opening a laptop.",
-        "validation": "Ask ten open-source maintainers whether they would install a GitHub app that pages them only for confirmed malicious dependency releases.",
-        "evidence": [
-          {
-            "title": "Microsoft keeps Agent Framework offline after malware mess",
-            "url": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
-            "source": "The Register"
-          }
-        ]
-      },
-      {
-        "title": "MicroInvoice",
-        "problem": "Freelancers paid by automated agents or micro-payment systems can receive thousands of tiny transactions for one invoice, making reconciliation unmanageable.",
-        "firstBuild": "An Android app that reads payment notifications for one wallet or bank, clusters incoming $5-style payments by sender and time window, and produces a single reconciled invoice with fees and duplicates flagged.",
-        "mobileFit": "Payment notifications already land on the phone, so the app can reconcile in real time without asking the user to export bank statements.",
-        "validation": "Find five freelancers or creators who have been paid in many small transactions and ask whether grouping them into one invoice is worth installing an app.",
-        "evidence": [
-          {
-            "title": "I was hired by an AI agent",
-            "url": "https://news.ycombinator.com/item?id=50672702",
-            "source": "Ask HN"
-          }
-        ]
-      }
-    ],
     "2026-12-03": [
       {
         "title": "TetherTag",
@@ -3849,6 +3880,64 @@
           }
         ]
       }
+    ],
+    "2027-01-01": [
+      {
+        "title": "RollFind",
+        "problem": "People with large photo libraries cannot easily find a specific screenshot, receipt, or scene because photo search mostly matches simple labels and dates.",
+        "firstBuild": "An on-device indexer for the camera roll that accepts typed queries like \"two cats on sofa -dog\" or \"receipt total over 50\", combining OCR, object counts, and layout filters with no upload.",
+        "mobileFit": "The photos and screenshots already live on the phone, and on-device indexing lets users search private images without sending them to a server.",
+        "validation": "Would heavy screenshot-takers grant photo-library access if count and exclusion filters beat keyword and date search, and which three queries would they run first?",
+        "evidence": [
+          {
+            "title": "Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+            "url": "https://news.ycombinator.com/item?id=51129845",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "OfflineVoice",
+        "problem": "People on low-end Android phones lose read-aloud when connectivity drops or cloud text-to-speech subscriptions expire.",
+        "firstBuild": "An Android app bundling a tiny CPU-only neural TTS model to read pasted text, EPUBs, and OCR'd photos fully offline, with resume and speed controls.",
+        "mobileFit": "Text-to-speech runs in real time on the phone's CPU, so it works on commutes, flights, and cheap devices without a network call.",
+        "validation": "Do commuters who currently use cloud read-aloud want offline playback and no subscription enough to switch, and what content would they read aloud most?",
+        "evidence": [
+          {
+            "title": "Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+            "url": "https://news.ycombinator.com/item?id=51104266",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "GhostLine",
+        "problem": "Transit riders get stranded when the scheduled tram or bus is cancelled, stuck, or drops off the live map during peak-hour delays.",
+        "firstBuild": "A one-city app where a rider saves a stop or route and gets a push alert when the vehicle due next stops reporting or falls behind schedule, using live vehicle positions plus service alerts.",
+        "mobileFit": "Location, background monitoring, and push notifications let the phone watch a line and warn the rider before they leave.",
+        "validation": "Will riders on one busy route trust and act on vehicle-disappearance alerts compared with their current transit app?",
+        "evidence": [
+          {
+            "title": "Melbourne in 3D, with its real trams, trains and buses moving live",
+            "url": "https://news.ycombinator.com/item?id=51099219",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "PocketReq",
+        "problem": "On-call engineers need to check an API endpoint from a phone, but cloud API clients require accounts and sync tokens off-device.",
+        "firstBuild": "A mobile API client that imports Postman or OpenAPI files, sends requests directly from the phone with tokens stored in the OS keychain, and requires no account.",
+        "mobileFit": "The phone is the device an on-call engineer already has during an outage or commute, and local request execution keeps secrets off shared cloud workspaces.",
+        "validation": "Would on-call engineers run read-only endpoint checks from their phone if tokens never left the device, and which request types would they need first?",
+        "evidence": [
+          {
+            "title": "s-kris/transfuse",
+            "url": "https://github.com/s-kris/transfuse",
+            "source": "GitHub"
+          }
+        ]
+      }
     ]
   },
   "indiaIndustryDays": {
@@ -3908,6 +3997,64 @@
         "published": "2026-12-30T07:16:33.000Z",
         "topic": "policy",
         "why": "The government is drafting guidelines for a ₹2,814 crore five-year capex scheme to fund four lithium and nickel processing plants, as about 95% of critical minerals are imported."
+      }
+    ],
+    "2027-01-01": [
+      {
+        "title": "US decision to impose phased tariffs on refined copper to have minimal impact on India: GTRI",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/us-decision-to-impose-phased-tariffs-on-refined-copper-to-have-minimal-impact-on-india-gtri/137197514",
+        "source": "ET Manufacturing",
+        "published": "2026-12-31T11:05:09.000Z",
+        "topic": "policy",
+        "why": "GTRI said the US's phased 15-30% tariff on refined copper will barely affect India, as India exported only $1.25 million of refined copper to the US in FY26."
+      },
+      {
+        "title": "India steps up domestic steel manufacturing push as finished steel imports surge 33.3%",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-steps-up-domestic-steel-manufacturing-push-as-finished-steel-imports-surge-33-3/137196608",
+        "source": "ET Manufacturing",
+        "published": "2026-12-31T10:32:42.000Z",
+        "topic": "manufacturing",
+        "why": "Finished steel imports rose 33.3% to 5.64 MT in April-November, lifting net imports to 1.36 MT, while the steel ministry deployed automated document-risk checks to curb import dependence."
+      },
+      {
+        "title": "Centre Flags Data Risks From Foreign AI Models, Names Homegrown Alternatives",
+        "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
+        "source": "Inc42",
+        "published": "2026-12-31T08:35:49.000Z",
+        "topic": "innovation",
+        "why": "MeitY named six Indian developers whose open-weight AI models can run on government-owned infrastructure, warning that foreign-hosted models risk exposing sensitive official data."
+      },
+      {
+        "title": "Private capex showing signs of revival, envisaged spends jump to ₹3.2 lakh cr in FY27: RBI",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/private-capex-showing-signs-of-revival-envisaged-spends-jump-to-3-2-lakh-cr-in-fy27-rbi/137193483",
+        "source": "ET Manufacturing",
+        "published": "2026-12-31T08:30:07.000Z",
+        "topic": "manufacturing",
+        "why": "The RBI reported signs of private capex revival, with envisaged spending up to ₹3.2 lakh crore in FY27 and manufacturing capacity utilisation at 76.3% in Q1."
+      },
+      {
+        "title": "Deepinder Goyal’s LAT Aerospace Claims Under-10-Metre Take-Off In New Aircraft Tests",
+        "url": "https://inc42.com/buzz/deepinder-goyals-lat-aerospace-claims-under-10-metre-take-off-in-new-aircraft-tests/",
+        "source": "Inc42",
+        "published": "2026-12-31T07:04:49.000Z",
+        "topic": "space",
+        "why": "LAT Aerospace flew a sub-scale demonstrator that took off in under 10 metres, advancing its plan for short-runway aircraft connecting underserved Indian towns."
+      },
+      {
+        "title": "India begins lithium drilling in Argentina to secure critical mineral supplies: Govt",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/india-begins-lithium-drilling-in-argentina-to-secure-critical-mineral-supplies-govt/137191065",
+        "source": "ET Manufacturing",
+        "published": "2026-12-31T06:45:14.000Z",
+        "topic": "manufacturing",
+        "why": "State-run KABIL began lithium drilling in Argentina's Catamarca province in December under its critical mineral push to cut India's import dependence."
+      },
+      {
+        "title": "Hindustan Copper eyes Chilean mines, targets three-fold production increase by 2030",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/hindustan-copper-eyes-chilean-mines-targets-three-fold-production-increase-by-2030/137189438",
+        "source": "ET Manufacturing",
+        "published": "2026-12-31T05:41:33.000Z",
+        "topic": "manufacturing",
+        "why": "Hindustan Copper aims to triple ore output to 12.2 MTPA by 2029-30 and is exploring Chilean mine acquisitions to secure India's copper supplies."
       }
     ]
   }
