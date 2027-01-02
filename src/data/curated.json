@@ -1075,9 +1075,29 @@
     "https://news.ycombinator.com/item?id=51129845": {
       "why": "Combines object counts, spatial layout, OCR and CLIP filters in one read-only local CLI with an MCP server; counts are per photo and indexing behavior is unverified.",
       "pickedOn": "2027-01-01"
+    },
+    "https://news.ycombinator.com/item?id=51119028": {
+      "why": "Alpha C++20 rebuild of ATen and autograd that reaches PyTorch CPU speed without the indirection, with a blog series comparing both codebases side by side.",
+      "pickedOn": "2027-01-02"
+    },
+    "https://news.ycombinator.com/item?id=51128948": {
+      "why": "Runs real Linux programs recompiled against its own syscalls: ssh, VNC desktop, SQLite and Doom work now, though the desktop-PC port is only planned.",
+      "pickedOn": "2027-01-02"
+    },
+    "alecharmon/smear": {
+      "why": "Written in the Blood language, ships prebuilt macOS/Linux binaries, and passes unsupported flags to your existing ffmpeg so it can be tried without replacing anything.",
+      "pickedOn": "2027-01-02"
+    },
+    "shibten/SOLBE": {
+      "why": "The film engine is a Swift/Metal port of spektrafilm, but lens bokeh needs extra model archives, two of which the author cannot ship for licensing reasons.",
+      "pickedOn": "2027-01-02"
+    },
+    "mino-minomushi/NatuPy": {
+      "why": "Pure-Python stdlib with no numpy, about 1 ms per frame versus minutes of FEM, nine sizes and garment modes, but validated only against FEM, not real measurements.",
+      "pickedOn": "2027-01-02"
     }
   },
-  "updatedAt": "2027-01-01T06:32:21.682Z",
+  "updatedAt": "2027-01-02T06:34:24.911Z",
   "deepdives": {
     "https://blog.cloudflare.com/voidzero-update": {
       "title": "Four months of VoidZero at Cloudflare: making the open-source JavaScript toolchain faster for all humans and agents",
@@ -2970,7 +2990,8 @@
     "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3": "2027-01-01",
     "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2": "2027-01-01",
     "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1": "2027-01-01",
-    "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": "2027-01-01"
+    "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": "2027-01-01",
+    "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025": "2027-01-02"
   },
   "newsDays": {
     "2026-12-31": [
@@ -3103,6 +3124,72 @@
         "published": "2026-12-30T18:02:06.000Z",
         "topic": "policy",
         "why": "Snap agreed to pay up to $500m and add teen screen-time limits, parental controls and age verification to settle claims by 38 US attorneys general that Snapchat was designed to be addictive."
+      }
+    ],
+    "2027-01-02": [
+      {
+        "title": "Meet the new tech laws of 2027",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "source": "The Verge",
+        "published": "2027-01-01T13:00:00.000Z",
+        "topic": "policy",
+        "why": "New state tech laws took effect January 1 in states including California and New York, restricting algorithmic feeds for kids and requiring AI deepfake disclosure and data center transparency."
+      },
+      {
+        "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+        "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+        "source": "The Register",
+        "published": "2026-12-31T17:17:01.000Z",
+        "topic": "security",
+        "why": "NSA, CISA and NIST named four cryptography categories—including DSA and certain elliptic-curve algorithms—weakened by AI advances and urged a faster shift to post-quantum crypto."
+      },
+      {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-31T05:26:06.000Z",
+        "topic": "policy",
+        "why": "Trump signed the Connected Vehicle Security Act, banning US import, manufacture and sale of Chinese cars and related technology until at least 2042, citing security and jobs."
+      },
+      {
+        "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "2026-12-31T01:52:39.000Z",
+        "topic": "security",
+        "why": "Australia's Woolworths reported A$1bn ($647m) in December losses after a cyberattack exposed data of 14 million customers and forced it to shut online operations."
+      },
+      {
+        "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+        "url": "https://www.thehindu.com/sci-tech/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71879385.ece",
+        "source": "The Hindu",
+        "published": "2027-01-01T07:18:32.000Z",
+        "topic": "ai",
+        "why": "Anthropic's CTO apologized for two privacy incidents and said the company will audit its data collection and vendor ties, publish privacy principles, and cut unnecessary data collection."
+      },
+      {
+        "title": "The government squeezes in one more startup stake before 2027",
+        "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+        "source": "TechCrunch",
+        "published": "2027-01-01T00:27:13.000Z",
+        "topic": "business",
+        "why": "The FAA secured a no-cost warrant for up to 10% of Air Space Intelligence, an AI air-traffic software firm it already pays under a 12-year, roughly $875 million contract."
+      },
+      {
+        "title": "AI is coming up with math that even experts find strange",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "source": "TechCrunch",
+        "published": "2026-12-31T19:27:58.000Z",
+        "topic": "science",
+        "why": "OpenAI agents reportedly devised a new 'tensor geometry' approach that produced a Riemann hypothesis proof mathematicians say they don't yet fully understand, the NYT reports."
+      },
+      {
+        "title": "Strange prehistoric squid was the chunkiest of its kind",
+        "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+        "source": "Ars Technica",
+        "published": "2027-01-01T13:00:00.000Z",
+        "topic": "science",
+        "why": "Paleontologists named Wyoteuthis linsterorum, an extinct squid relative from Wyoming fossils, the thickest belemnite yet found, expanding a poorly known family."
       }
     ]
   },
@@ -3938,6 +4025,69 @@
           }
         ]
       }
+    ],
+    "2027-01-02": [
+      {
+        "title": "BeaconCut",
+        "problem": "Apps and AI tools quietly send conversation titles and code diffs to third-party analytics even when users opt out, and phone users have no simple way to see or stop those requests.",
+        "firstBuild": "An on-device DNS/VPN profile that logs domains requested by the phone, flags known analytics and fraud-tracker domains, and lets users block selected categories with one tap.",
+        "mobileFit": "It runs as a local DNS/VPN profile on the phone, covering every app without sending traffic through a company server.",
+        "validation": "Ask 10 privacy-minded phone users to run it for a week: which blocked domains did they recognize, and would they keep the profile installed?",
+        "evidence": [
+          {
+            "title": "Claude Sift Beacon Evidence",
+            "url": "https://news.ycombinator.com/item?id=51134890",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+            "url": "https://news.ycombinator.com/item?id=51143884",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "CubePrint",
+        "problem": "Making a photo cube or origami gift from a phone photo requires desktop image editing and manual cube-map layout.",
+        "firstBuild": "Pick a photo, auto-crop and align it to a printable cube net with fold and cut lines, then export a PDF or AirPrint it.",
+        "mobileFit": "The camera roll, touch cropping, and AirPrint make the phone the natural place to go from photo to printable craft.",
+        "validation": "Ask 10 parents, teachers, or gift-makers to make one cube from their own photo: did it fold correctly, and would they print another for an event?",
+        "evidence": [
+          {
+            "title": "PhotoBomb3D – Print any image and fold it into a 3D cube",
+            "url": "https://news.ycombinator.com/item?id=51143447",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "title": "DiscloseCam",
+        "problem": "New state laws require disclosure of AI-generated or AI-edited media, but creators editing on a phone have no simple way to attach a visible label and provenance metadata before posting.",
+        "firstBuild": "An import and capture flow that adds a configurable AI-generated or AI-edited badge plus embedded provenance metadata to a photo or short video, then exports through the share sheet.",
+        "mobileFit": "Phone cameras and share sheets are where short-form media is captured and posted, so disclosure has to happen on the device before upload.",
+        "validation": "Ask 10 short-form creators or social managers who use AI edits whether they face disclosure requirements and what label or metadata their platforms accept.",
+        "evidence": [
+          {
+            "title": "Meet the new tech laws of 2027",
+            "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+            "source": "The Verge"
+          }
+        ]
+      },
+      {
+        "title": "MacPeek",
+        "problem": "Developers running headless Mac minis for CI still hit GUI-only prompts like keychain and notarization dialogs, and existing remote-screen tools are subscription-heavy.",
+        "firstBuild": "A Mac agent plus phone viewer that connect over Tailscale, stream the Mac screen with hardware video decode, and send keyboard input for dismissing prompts.",
+        "mobileFit": "A phone is always at hand for a quick remote check, and native video decode keeps the view responsive without opening a browser.",
+        "validation": "Ask 10 developers who run headless Macs which GUI prompts forced them to sit at the machine, and whether phone view-plus-keyboard would have solved it.",
+        "evidence": [
+          {
+            "title": "Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+            "url": "https://news.ycombinator.com/item?id=51122864",
+            "source": "Hacker News"
+          }
+        ]
+      }
     ]
   },
   "indiaIndustryDays": {
@@ -4055,6 +4205,72 @@
         "published": "2026-12-31T05:41:33.000Z",
         "topic": "manufacturing",
         "why": "Hindustan Copper aims to triple ore output to 12.2 MTPA by 2029-30 and is exploring Chilean mine acquisitions to secure India's copper supplies."
+      }
+    ],
+    "2027-01-02": [
+      {
+        "title": "Lumax Auto Technologies plans diversification into aerospace, defence and railway sectors",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/lumax-auto-technologies-plans-diversification-into-aerospace-defence-and-railway-sectors/137224737",
+        "source": "ET Manufacturing",
+        "published": "2027-01-01T12:38:38.000Z",
+        "topic": "manufacturing",
+        "why": "Lumax Auto's board approved charter amendments to enter aerospace, aviation, defence and railway manufacturing, moving the auto-parts maker into higher-value precision engineering."
+      },
+      {
+        "title": "Adani Group outlines five generational bets across AI, energy and manufacturing",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/adani-group-outlines-five-generational-bets-across-ai-energy-and-manufacturing/137221497",
+        "source": "ET Manufacturing",
+        "published": "2027-01-01T10:35:46.000Z",
+        "topic": "innovation",
+        "why": "Adani committed $100 billion to 5 GW of green AI data centres by 2035 and over ₹2.5 lakh crore to 10 GW of nuclear power, plus aluminium and aircraft manufacturing plans."
+      },
+      {
+        "title": "From chocolates to cars, foreign stuff could cost less from today",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/from-chocolates-to-cars-foreign-stuff-could-cost-less-from-today/137221556",
+        "source": "ET Manufacturing",
+        "published": "2027-01-01T10:12:08.000Z",
+        "topic": "policy",
+        "why": "Customs notified lower duties and higher quotas for UK cars and Swiss, Australian and New Zealand goods from January 1, opening imports under India's trade deals."
+      },
+      {
+        "title": "Steelmakers face tighter emission targets as govt brings 255 firms under carbon credit market",
+        "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/steelmakers-face-tighter-emission-targets-as-govt-brings-255-firms-under-carbon-credit-market/137220100",
+        "source": "ET Manufacturing",
+        "published": "2027-01-01T09:22:11.000Z",
+        "topic": "policy",
+        "why": "The government set greenhouse gas emission intensity targets for 255 iron and steel firms, expanding the carbon credit compliance market to 745 obligated entities."
+      },
+      {
+        "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
+        "url": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece",
+        "source": "The Hindu Business",
+        "published": "2027-01-01T06:15:15.000Z",
+        "topic": "policy",
+        "why": "The Petroleum Ministry imposed a ₹750 penalty per domestic piped gas connection missed against targets per six-month period, pushing city gas distributors to expand networks."
+      },
+      {
+        "title": "Coimbatore pumpset manufacturers to focus on international business",
+        "url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-pumpset-manufacturers-to-focus-on-international-business/article71877196.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-31T14:49:05.000Z",
+        "topic": "manufacturing",
+        "why": "Coimbatore pumpset makers will target export growth and seek technology collaboration with Italian industry associations, aiming to lift India's roughly 2% share of the global pump market."
+      },
+      {
+        "title": "Coal India output rises 9% to 82.2 MT in December",
+        "url": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece",
+        "source": "The Hindu Business",
+        "published": "2027-01-01T11:06:16.000Z",
+        "topic": "manufacturing",
+        "why": "Coal India's December output rose 9% to 82.2 million tonnes and power-sector supplies rose 19%, lifting thermal plant coal stocks toward its 815 MT annual target."
+      },
+      {
+        "title": "Protect micro enterprises in T.N. with subsidies and incentives: industry associations",
+        "url": "https://www.thehindu.com/news/cities/Coimbatore/protect-micro-enterprises-in-tn-with-subsidies-and-incentives-industry-associations/article71876939.ece",
+        "source": "The Hindu Business",
+        "published": "2026-12-31T14:16:45.000Z",
+        "topic": "policy",
+        "why": "Tamil Nadu industry bodies urged a new industrial policy with subsidies for micro manufacturers, noting only 16.7 lakh of the state's registered micro units are in manufacturing."
       }
     ]
   }
